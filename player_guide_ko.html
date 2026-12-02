@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Pixel Glitch - 매뉴얼</title>
+<meta name="description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta property="og:title" content="Pixel Glitch - 매뉴얼">
+<meta property="og:description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta property="og:image" content="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/assets/header.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="en" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_en.html">
+<link rel="alternate" hreflang="tr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_tr.html">
+<link rel="alternate" hreflang="fr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_fr.html">
+<link rel="alternate" hreflang="it" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_it.html">
+<link rel="alternate" hreflang="de" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_de.html">
+<link rel="alternate" hreflang="es" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_es.html">
+<link rel="alternate" hreflang="es-419" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_es_419.html">
+<link rel="alternate" hreflang="pt-PT" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_pt.html">
+<link rel="alternate" hreflang="pt-BR" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_pt_br.html">
+<link rel="alternate" hreflang="nl" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_nl.html">
+<link rel="alternate" hreflang="da" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_da.html">
+<link rel="alternate" hreflang="nb" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_no.html">
+<link rel="alternate" hreflang="sv" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_sv.html">
+<link rel="alternate" hreflang="fi" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_fi.html">
+<link rel="alternate" hreflang="pl" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_pl.html">
+<link rel="alternate" hreflang="cs" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_cs.html">
+<link rel="alternate" hreflang="hu" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_hu.html">
+<link rel="alternate" hreflang="ro" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ro.html">
+<link rel="alternate" hreflang="bg" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_bg.html">
+<link rel="alternate" hreflang="el" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_el.html">
+<link rel="alternate" hreflang="ru" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ru.html">
+<link rel="alternate" hreflang="uk" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_uk.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_zh_hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_zh_hant.html">
+<link rel="alternate" hreflang="ja" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ja.html">
+<link rel="alternate" hreflang="ko" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ko.html">
+<link rel="alternate" hreflang="th" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_th.html">
+<link rel="alternate" hreflang="vi" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_vi.html">
+<link rel="alternate" hreflang="id" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_id.html">
+<link rel="alternate" hreflang="ms" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ms.html">
+<link rel="alternate" hreflang="ar" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ar.html">
+<style>
+:root {
+  --bg: #050b08;
+  --bg-elevated: #0a140f;
+  --bg-card: #0c1912;
+  --text: #d8f5e2;
+  --text-dim: #8fb89d;
+  --text-faint: #5d7f69;
+  --accent: #3dff7a;
+  --accent-strong: #7dffa6;
+  --agent: #ff4d6d;
+  --amber: #ffb347;
+  --border: #1c3a28;
+  --border-soft: #12261a;
+  --mono: "Cascadia Mono", "SF Mono", "JetBrains Mono", Menlo, Consolas, ui-monospace, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #eef5f0;
+    --bg-elevated: #e2ece5;
+    --bg-card: #f6fbf8;
+    --text: #0f2418;
+    --text-dim: #3f5d4a;
+    --text-faint: #6b8574;
+    --accent: #0e8a3c;
+    --accent-strong: #0a6b2e;
+    --agent: #c4243f;
+    --amber: #a85d00;
+    --border: #c3d6c9;
+    --border-soft: #d6e4da;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--accent); color: #04110a; }
+a { color: var(--accent-strong); text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--accent-strong) 40%, transparent); }
+a:hover { text-decoration-color: var(--accent-strong); }
+a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+img { max-width: 100%; height: auto; }
+.wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
+.narrow { max-width: 760px; }
+.kicker {
+  display: inline-block;
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.74rem;
+  color: var(--accent);
+  margin-bottom: 0.7rem;
+  text-decoration: none;
+}
+h1, h2, h3 { font-family: var(--mono); line-height: 1.15; letter-spacing: 0.01em; text-wrap: balance; }
+h2 { font-size: clamp(1.5rem, 3.4vw, 2rem); margin: 0 0 0.6rem; }
+h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
+
+.topbar {
+  position: sticky; top: 0; z-index: 10;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-soft);
+}
+.topbar-inner { display: flex; align-items: center; gap: 1.2rem; max-width: 1120px; margin: 0 auto; padding: 0.7rem 1.5rem; }
+.brand { font-family: var(--mono); font-weight: 700; color: var(--text); text-decoration: none; letter-spacing: 0.06em; }
+.brand span { color: var(--accent); }
+.topbar nav { display: flex; gap: 1.1rem; margin-left: auto; flex-wrap: wrap; }
+.topbar nav a { color: var(--text-dim); text-decoration: none; font-size: 0.9rem; }
+.topbar nav a:hover { color: var(--accent-strong); }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-family: var(--mono); font-weight: 700; font-size: 0.95rem; letter-spacing: 0.04em;
+  padding: 0.8rem 1.3rem; border-radius: 4px; text-decoration: none;
+  background: var(--accent); color: #04110a; border: 1px solid var(--accent);
+  box-shadow: 0 0 0 0 transparent, 0 0 24px color-mix(in srgb, var(--accent) 28%, transparent);
+}
+.btn:hover { background: var(--accent-strong); }
+.btn.ghost { background: transparent; color: var(--accent-strong); border-color: var(--border); box-shadow: none; }
+.btn.ghost:hover { border-color: var(--accent); }
+.btn.muted { background: var(--bg-card); color: var(--text-dim); border-color: var(--border); box-shadow: none; cursor: default; }
+
+.hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--border-soft); }
+.hero-bg {
+  position: absolute; inset: 0; background-size: cover; background-position: center;
+  opacity: 0.38; filter: saturate(1.1);
+}
+.hero::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    repeating-linear-gradient(0deg, rgba(0,0,0,0.18) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, transparent 40%, var(--bg) 100%);
+}
+.hero .wrap { position: relative; z-index: 1; padding-top: clamp(3rem, 8vw, 6rem); padding-bottom: clamp(3rem, 7vw, 5rem); }
+.hero-logo { display: block; width: min(560px, 90%); margin: 0 0 1.4rem -0.6rem; image-rendering: pixelated; }
+.hero h1.title { font-size: clamp(2.4rem, 7vw, 4rem); margin: 0 0 1rem; color: var(--accent); }
+.lede { font-size: clamp(1.05rem, 2vw, 1.25rem); max-width: 640px; color: var(--text); margin: 0 0 1.8rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-bottom: 1.6rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.chip {
+  font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.05em;
+  padding: 0.25rem 0.6rem; border: 1px solid var(--border); border-radius: 3px; color: var(--text-dim);
+  background: color-mix(in srgb, var(--bg-card) 80%, transparent);
+}
+.chip.hot { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); }
+
+.block { padding: clamp(3rem, 7vw, 5rem) 0; border-bottom: 1px solid var(--border-soft); }
+.block-head { max-width: 720px; margin-bottom: 2rem; }
+.dek { color: var(--text-dim); margin: 0; }
+
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
+.feature { background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 6px; padding: 1.2rem 1.3rem; }
+.feature h3 { color: var(--accent-strong); }
+.feature p { margin: 0; color: var(--text-dim); font-size: 0.96rem; }
+.feature.agent h3 { color: var(--agent); }
+.feature.amber h3 { color: var(--amber); }
+
+.media-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.9rem; }
+.shot { display: block; border: 1px solid var(--border); border-radius: 4px; overflow: hidden; background: #000; line-height: 0; }
+.shot img { width: 100%; transition: transform 0.25s ease; }
+.shot:hover img { transform: scale(1.03); }
+
+.lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0.6rem; }
+.lang-card {
+  display: flex; align-items: center; gap: 0.7rem; padding: 0.7rem 0.9rem;
+  background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 4px;
+  text-decoration: none; color: var(--text);
+}
+.lang-card:hover { border-color: var(--accent); }
+.lang-code {
+  font-family: var(--mono); font-size: 0.72rem; font-weight: 700; color: #04110a; background: var(--accent);
+  padding: 0.15rem 0.35rem; border-radius: 2px; min-width: 3.2rem; text-align: center; text-transform: uppercase;
+}
+.legal-row { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+
+footer.site {
+  display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between;
+  padding: 2rem 0 3rem; color: var(--text-faint); font-size: 0.86rem;
+}
+footer.site a { color: var(--text-dim); }
+
+.doc { padding: clamp(2rem, 5vw, 3.5rem) 0 2rem; }
+.doc h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); margin: 0 0 0.4rem; color: var(--accent); }
+.doc .updated { font-family: var(--mono); font-size: 0.82rem; color: var(--text-faint); margin: 0 0 2rem; }
+.doc .intro {
+  color: var(--text-dim); padding: 1rem 1.2rem; background: var(--bg-card);
+  border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; margin: 0 0 2.4rem;
+}
+.doc section { margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border-soft); }
+.doc section:last-of-type { border-bottom: none; }
+.doc h2 { font-size: 1.35rem; display: flex; gap: 0.7rem; align-items: baseline; color: var(--text); margin-bottom: 1.2rem; }
+.doc h2 .num { color: var(--accent); font-size: 0.85rem; font-weight: 400; }
+.doc p { margin: 0 0 0.9rem; }
+.doc ul { margin: 0.5rem 0 0.9rem; padding-left: 1.3rem; }
+.doc li { margin-bottom: 0.45rem; }
+.doc strong { color: var(--accent-strong); font-weight: 600; }
+.contact {
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.2rem;
+  font-family: var(--mono);
+}
+
+.guide-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 2.4rem; }
+.guide-nav a {
+  font-family: var(--mono); font-size: 0.8rem; text-decoration: none; letter-spacing: 0.05em;
+  padding: 0.3rem 0.7rem; border: 1px solid var(--border); border-radius: 3px; color: var(--text-dim);
+}
+.guide-nav a:hover { color: var(--accent-strong); border-color: var(--accent); }
+.topic { margin-bottom: 1.6rem; }
+.topic h3 { color: var(--accent-strong); font-size: 1.1rem; }
+.topic p { margin: 0 0 0.5rem; }
+dl.entries { display: grid; grid-template-columns: minmax(150px, max-content) 1fr; gap: 0.55rem 1.4rem; margin: 0; }
+dl.entries dt { font-family: var(--mono); font-weight: 700; color: var(--accent-strong); }
+dl.entries.agents dt { color: var(--agent); }
+dl.entries.source dt { color: var(--amber); }
+dl.entries dd { margin: 0; color: var(--text-dim); }
+.achievements { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0.6rem; }
+.achievement {
+  display: flex; gap: 0.8rem; align-items: center; padding: 0.6rem 0.8rem;
+  background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 4px;
+}
+.achievement img { width: 48px; height: 48px; image-rendering: pixelated; border-radius: 3px; flex: none; }
+.achievement strong { display: block; font-family: var(--mono); font-size: 0.92rem; color: var(--text); }
+.achievement span { color: var(--text-dim); font-size: 0.88rem; }
+.boards { margin: 0; padding-left: 1.2rem; }
+.sources { color: var(--text-faint); font-size: 0.85rem; margin-top: 2.4rem; }
+
+[dir="rtl"] .doc .intro { border-left: none; border-right: 3px solid var(--accent); border-radius: 6px 0 0 6px; }
+[dir="rtl"] .topbar nav { margin-left: 0; margin-right: auto; }
+
+@media (max-width: 640px) {
+  .topbar nav { display: none; }
+  dl.entries { grid-template-columns: 1fr; gap: 0.1rem; }
+  dl.entries dd { margin-bottom: 0.7rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .shot img { transition: none; }
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">PIXEL<span>_</span>GLITCH</a>
+    <nav aria-label="Sections"><a href="index.html">Home</a></nav>
+  </div>
+</div>
+<main class="wrap narrow doc">
+  <a class="kicker" href="index.html">&larr; Pixel Glitch</a>
+  <h1>Pixel Glitch &middot; 매뉴얼</h1>
+  <nav class="guide-nav" aria-label="매뉴얼"><a href="#howto">가이드</a><a href="#agents">에이전트</a><a href="#elites">엘리트</a><a href="#exploits">익스플로잇</a><a href="#upgrades">업그레이드</a><a href="#source">소스</a><a href="#achievements">업적</a><a href="#leaderboards">리더보드</a></nav>
+  <section id="howto">
+    <h2>가이드</h2>
+    <div class="topic" id="topic-basics"><h3>패킷과 BIT</h3><p>도시를 클릭하거나 길게 눌러 익스플로잇 패킷을 일제 사격하세요.</p><p>패킷은 건물 사이를 튕겨 다니며 맞힌 모든 셀에 피해를 줍니다.</p><p>부서진 셀은 글리프로 바뀌고, 런의 화폐인 BIT로 분해됩니다.</p><p>영구 패킷은 스스로 계속 튕겨 다니므로, 지켜보기만 해도 도시가 무너집니다.</p></div>
+    <div class="topic" id="topic-bandwidth"><h3>대역폭</h3><p>일제 사격할 때마다 상단 바의 주황색 눈금으로 표시되는 대역폭 충전이 하나씩 소모됩니다.</p><p>충전은 시간이 지나면 회복됩니다. 모두 소모하면 충전이 돌아올 때까지 클릭해도 아무것도 발사되지 않습니다.</p><p>대역폭 업그레이드는 충전 수를 늘리고 회복 속도를 높입니다.</p></div>
+    <div class="topic" id="topic-upgrades"><h3>업그레이드</h3><p>[업그레이드] 탭에서 BIT를 사용하세요. 구매할 때마다 업그레이드의 레벨과 다음 가격이 올라갑니다.</p><p>더 깊은 섹터에 도달하면 새로운 업그레이드가 나타납니다.</p><p>런 업그레이드는 재부팅하면 초기화됩니다.</p></div>
+    <div class="topic" id="topic-corruption"><h3>오염과 섹터</h3><p>오염 막대는 현재 섹터를 얼마나 파괴했는지 보여 줍니다.</p><p>금색 표시를 넘기면 섹터를 돌파하고 다음 섹터로 넘어갑니다.</p><p>뒤의 섹터일수록 더 넓고 단단한 재료로 이루어져 있지만, 더 많은 BIT를 줍니다.</p></div>
+    <div class="topic" id="topic-combo"><h3>콤보</h3><p>짧은 시간에 많은 셀을 무너뜨리면 BIT 수입에 콤보 배율이 쌓입니다.</p><p>파괴 속도가 느려지면 배율이 점점 사라집니다.</p><p>콤보 엔진 업그레이드는 배율을 강화합니다.</p></div>
+    <div class="topic" id="topic-materials"><h3>재료와 장갑</h3><p>건물은 여러 재료로 이루어져 있습니다. 단단한 재료일수록 더 많이 맞혀야 하지만 더 많은 BIT를 줍니다.</p><p>장갑 재료는 약한 패킷을 튕겨 냅니다. 페이로드 피해를 올리거나 장갑 관통을 구매해 뚫어 내세요.</p><p>실드 생성기는 주변 건물을 보호하므로, 생성기부터 파괴하세요.</p><ul><li>장갑 벽 · 매우 단단한 장애물</li><li>거울 벽 · 파괴 불가, 패킷을 튕겨냄</li><li>재생 건물 · 무너진 부분이 한 번 복구됨</li><li>실드 생성기 · 생성기부터 파괴</li></ul></div>
+    <div class="topic" id="topic-agents"><h3>에이전트</h3><p>에이전트 프로그램은 도시를 방어합니다. 부서진 셀을 복구하는 에이전트도 있고, 패킷을 사냥하거나 막는 에이전트도 있습니다.</p><p>에이전트를 패킷으로 맞혀 파괴하면 BIT 현상금을 획득합니다.</p><p>새로운 에이전트 유형이 처음 등장하면 배너로 알려 줍니다.</p><p>상단 바의 카운터에 활동 중인 에이전트 수가 표시됩니다.</p></div>
+    <div class="topic" id="topic-reboot"><h3>재부팅</h3><p>충분히 깊이 들어가면 [소스] 탭에서 재부팅할 수 있습니다.</p><p>재부팅하면 런이 끝납니다. BIT와 런 업그레이드가 초기화되고, 런의 수익이 소스로 바뀝니다.</p><p>런 동안 더 많이 벌수록 더 많은 소스를 얻습니다.</p></div>
+    <div class="topic" id="topic-viruses"><h3>특수 익스플로잇</h3><p>깊은 섹터에 도달하면 [업그레이드] 탭에서 특수 익스플로잇이 공개됩니다.</p><p>패킷을 강화하는 대신 연쇄 반응, 분열하는 패킷, 폭탄, 번개 등 새로운 공격 방식을 더해 줍니다.</p><p>패킷 업그레이드와 조합해 섹터를 더 빠르게 돌파하세요.</p></div>
+    <div class="topic" id="topic-guardian"><h3>가디언</h3><p>레이어의 마지막 섹터를 돌파하면 고유한 스킬을 지닌 보스인 그 레이어의 가디언이 소환됩니다.</p><p>실드 오브가 주위를 도는 동안 가디언은 피해를 입지 않습니다. 먼저 오브를 파괴하세요.</p><p>가디언을 쓰러뜨리면 레이어를 완료합니다.</p></div>
+    <div class="topic" id="topic-layers"><h3>레이어</h3><p>각 레이어는 고유한 구역과 색상을 지닌 새로운 절차적 생성 도시입니다.</p><p>레이어를 완료하면 도시가 녹아내려 더 깊은 다음 레이어가 됩니다.</p><p>깊은 레이어일수록 더 많은 BIT를 주지만, 더 단단한 재료와 더 강한 에이전트가 등장합니다.</p></div>
+    <div class="topic" id="topic-elites"><h3>엘리트 에이전트</h3><p>깊은 레이어에서는 장갑, 재생, 실드, 순간이동 같은 추가 스킬을 지닌 엘리트 에이전트가 등장합니다.</p><p>이름에 스킬이 표시됩니다. 애써 이룬 성과를 되돌리기 전에 집중 사격하세요.</p></div>
+    <div class="topic" id="topic-source"><h3>소스</h3><p>소스로 [소스] 탭에서 영구 업그레이드를 구매할 수 있습니다. 영구 업그레이드는 재부팅해도 유지됩니다.</p><p>소스는 BIT 수입도 늘려 줍니다.</p></div>
+    <div class="topic" id="topic-offline"><h3>오프라인 수익</h3><p>게임이 꺼져 있는 동안에도 도시에서는 BIT가 계속 새어 나옵니다.</p><p>한동안 지나서 돌아오면 수익의 일부가 기다리고 있습니다.</p></div>
+    <div class="topic" id="topic-controls"><h3>키보드 단축키</h3><p>대부분의 패널과 탭은 키보드로도 열 수 있습니다. 같은 키를 다시 누르면 패널이 닫힙니다.</p><p>Esc 키는 맨 위의 패널을 닫습니다.</p><p>텍스트 입력란에 입력하는 동안에는 단축키가 작동하지 않습니다.</p></div>
+  </section>
+  <section id="agents">
+    <h2>에이전트</h2>
+    <dl class="entries agents">
+      <dt>센티넬</dt><dd>오염을 패치하고 빔으로 패킷을 지움</dd>
+      <dt>헌터</dt><dd>패킷을 쫓아가 먹어 치움</dd>
+      <dt>파이어월</dt><dd>빈 공간에 벽을 세워 주입을 막음</dd>
+      <dt>트레이서</dt><dd>가장 최근 흔적을 따라가 되돌림</dd>
+      <dt>봄버</dt><dd>패킷 무리에 돌진해 폭발</dd>
+      <dt>메딕</dt><dd>주변 에이전트를 치유</dd>
+      <dt>스나이퍼</dt><dd>장거리 레이저로 패킷 줄을 지움</dd>
+      <dt>워든</dt><dd>빈틈을 장갑 패치로 봉인</dd>
+      <dt>캐리어</dt><dd>드론 무리를 생산</dd>
+      <dt>팬텀</dt><dd>실체를 지우고 패치함</dd>
+      <dt>이지스</dt><dd>주변 에이전트에게 무적 실드 부여</dd>
+      <dt>재머</dt><dd>주변 패킷을 느리게 함</dd>
+      <dt>리스토어러</dt><dd>무너진 건물을 원래대로 복원</dd>
+      <dt>미러</dt><dd>패킷을 튕겨내고 피해의 80% 흡수</dd>
+      <dt>리치</dt><dd>패킷을 흡수해 성장하고 BIT를 훔침</dd>
+      <dt>앵커</dt><dd>건물에 고정되어 주변을 수리</dd>
+      <dt>드론</dt><dd>캐리어가 내보내는 패킷 사냥 드론</dd>
+      <dt>실드 오브</dt><dd>가디언 주위를 돌며, 오브가 있는 동안 가디언은 무적</dd>
+    </dl>
+  </section>
+  <section id="elites">
+    <h2>엘리트</h2>
+    <dl class="entries agents">
+      <dt>장갑</dt><dd>피해의 65% 흡수</dd>
+      <dt>재생</dt><dd>스스로 수리</dd>
+      <dt>분열</dt><dd>죽으면 둘로 분열</dd>
+      <dt>유령</dt><dd>주기적으로 실체가 사라짐</dd>
+      <dt>신속</dt><dd>매우 빠름</dd>
+      <dt>실드 보유</dt><dd>3회 막는 실드</dd>
+      <dt>폭발성</dt><dd>죽으면 주변 패킷을 폭파</dd>
+      <dt>점멸</dt><dd>순간이동</dd>
+    </dl>
+  </section>
+  <section id="exploits">
+    <h2>익스플로잇</h2>
+    <dl class="entries ">
+      <dt>패킷</dt><dd>기본 익스플로잇 패킷입니다. 끝없이 튕기며 닿는 모든 픽셀을 오염시킵니다.</dd>
+      <dt>주입</dt><dd>빈 공간을 클릭해 패킷을 연사합니다. 정해진 횟수만큼만 튕깁니다.</dd>
+      <dt>백도어</dt><dd>스스로 패킷을 연사하는 숨겨진 발사기입니다.</dd>
+      <dt>웜</dt><dd>픽셀이 녹으면 웜이 오염을 이웃 픽셀로 퍼뜨립니다.</dd>
+      <dt>치명 익스플로잇</dt><dd>일부 공격이 치명적 익스플로잇이 되어 훨씬 큰 피해를 줍니다.</dd>
+      <dt>포크 폭탄</dt><dd>패킷이 충돌하면 둘로 갈라져 화면을 복제본으로 채웁니다.</dd>
+      <dt>논리 폭탄</dt><dd>잠시 후 폭발해 주변의 모든 것을 오염시키는 시한폭탄입니다.</dd>
+      <dt>연쇄 번개</dt><dd>번개가 픽셀에서 픽셀로 튀며 한 줄 전체를 한 번에 오염시킵니다.</dd>
+      <dt>DDoS 레인</dt><dd>하늘에서 패킷 비가 쏟아져 섹터를 뒤덮습니다.</dd>
+      <dt>레이저 라인</dt><dd>위에서 내려오는 광선이 도시의 한 열 전체를 태웁니다.</dd>
+      <dt>데몬 터렛</dt><dd>섹터 꼭대기에서 에이전트를 쏘는 포탑입니다.</dd>
+      <dt>블랙홀</dt><dd>도시를 찢고 주변 픽셀을 삼키는 블랙홀입니다.</dd>
+    </dl>
+  </section>
+  <section id="upgrades">
+    <h2>업그레이드</h2>
+    <dl class="entries ">
+      <dt>패킷</dt><dd>영구 반사 익스플로잇 패킷 +1</dd>
+      <dt>대역폭</dt><dd>주입 충전 +2, 충전 속도 +30%</dd>
+      <dt>주입</dt><dd>클릭 일제 사격 +1 패킷</dd>
+      <dt>TTL</dt><dd>주입 패킷 튕김 +1회</dd>
+      <dt>페이로드</dt><dd>피해 기본 +1 및 x1.15 (장갑 돌파)</dd>
+      <dt>오버클럭</dt><dd>패킷 속도 +10%</dd>
+      <dt>데이터 마이닝</dt><dd>모든 BIT 수입 +25%</dd>
+      <dt>백도어</dt><dd>자동 주입 +1 패킷/s (방치)</dd>
+      <dt>장갑 관통</dt><dd>장갑의 7% 무시</dd>
+      <dt>콤보 엔진</dt><dd>빠른 붕괴 연쇄 BIT 배율 +25%</dd>
+      <dt>섹터 정화</dt><dd>섹터 붕괴 시 BIT +40%</dd>
+      <dt>웜</dt><dd>붕괴하는 픽셀이 이웃을 오염시킬 수 있음 (연쇄)</dd>
+      <dt>에이전트 사냥꾼</dt><dd>에이전트에 대한 피해 +25%</dd>
+      <dt>치명 익스플로잇</dt><dd>3% 확률로 x5 피해, 황금 불꽃</dd>
+      <dt>포크 폭탄</dt><dd>충돌 시 자식 패킷으로 분열할 확률</dd>
+      <dt>치명 과부하</dt><dd>치명타 배율 +0.5x</dd>
+      <dt>논리 폭탄</dt><dd>일제 사격에 시한폭탄 추가, 범위 폭발</dd>
+      <dt>가디언 파괴자</dt><dd>가디언에 대한 피해 +20%</dd>
+      <dt>연쇄 번개</dt><dd>붕괴하는 픽셀이 주변 건물에 번개를 내리침</dd>
+      <dt>코드 정제소</dt><dd>글리프 BIT 가치 +10%</dd>
+      <dt>DDoS 레인</dt><dd>주기적인 패킷 비 (빈도 + 개수)</dd>
+      <dt>스플래시 페이로드</dt><dd>4% 확률로 적중 시 인접 픽셀에 50% 피해</dd>
+      <dt>레이저 라인</dt><dd>하늘에서 건물을 가르는 레이저 기둥</dd>
+      <dt>데몬 터렛</dt><dd>터렛 +1, 에이전트를 자동 사격</dd>
+      <dt>블랙홀</dt><dd>패킷을 끌어당기고 건물을 삼키는 특이점</dd>
+    </dl>
+  </section>
+  <section id="source">
+    <h2>소스 &middot; 영구 업그레이드</h2>
+    <dl class="entries source">
+      <dt>시작 캐시</dt><dd>매 런마다 영구 패킷 +2</dd>
+      <dt>시드 펀드</dt><dd>재부팅 후 시작 BIT (150 · 600 · 2.4K…)</dd>
+      <dt>클럭 속도</dt><dd>패킷 속도 +8%</dd>
+      <dt>광대역</dt><dd>대역폭 충전 +1, 충전 +20%</dd>
+      <dt>코어 페이로드</dt><dd>모든 피해 x1.5</dd>
+      <dt>소스 광산</dt><dd>모든 BIT x1.5</dd>
+      <dt>프래그먼트 자석</dt><dd>프래그먼트 드롭 +15%</dd>
+      <dt>유예 기간</dt><dd>레이어 제한 시간 +5%</dd>
+      <dt>헤드헌터</dt><dd>에이전트·가디언 현상금 +25%</dd>
+      <dt>럭키 드로</dt><dd>희귀 패시브 확률 +15%, 전설 +25%</dd>
+      <dt>선택의 통찰</dt><dd>패시브 선택 시 카드 4장 표시</dd>
+    </dl>
+  </section>
+  <section id="achievements">
+    <h2>업적</h2>
+    <div class="achievements">
+      <div class="achievement"><img src="assets/achievements/ACH_FIRST_BREACH.png" alt="" width="48" height="48" loading="lazy"><div><strong>첫 침투</strong><span>첫 익스플로잇을 주입하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FIRST_SECTOR.png" alt="" width="48" height="48" loading="lazy"><div><strong>섹터 함락</strong><span>첫 섹터를 클리어하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_SECTORS_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>도시 붕괴</strong><span>섹터 100개를 클리어하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_CELLS_10K.png" alt="" width="48" height="48" loading="lazy"><div><strong>픽셀 포식자</strong><span>셀 10,000개를 분해하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_CELLS_1M.png" alt="" width="48" height="48" loading="lazy"><div><strong>대규모 오염</strong><span>셀 1,000,000개를 분해하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_CELLS_100M.png" alt="" width="48" height="48" loading="lazy"><div><strong>현실 지우개</strong><span>셀 100,000,000개를 분해하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_PACKETS_1M.png" alt="" width="48" height="48" loading="lazy"><div><strong>패킷 폭풍</strong><span>패킷 1,000,000개를 발사하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENTS_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>패치 파괴자</strong><span>에이전트 100개를 파괴하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENTS_10K.png" alt="" width="48" height="48" loading="lazy"><div><strong>시스템 숙청</strong><span>에이전트 10,000개를 파괴하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENTS_100K.png" alt="" width="48" height="48" loading="lazy"><div><strong>안티바이러스의 악몽</strong><span>에이전트 100,000개를 파괴하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FIRST_BOSS.png" alt="" width="48" height="48" loading="lazy"><div><strong>가디언 격파</strong><span>첫 레이어 가디언을 쓰러뜨리세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BOSSES_10.png" alt="" width="48" height="48" loading="lazy"><div><strong>가디언 사냥꾼</strong><span>레이어 가디언을 10번 쓰러뜨리세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BOSSES_50.png" alt="" width="48" height="48" loading="lazy"><div><strong>게이트크래셔</strong><span>레이어 가디언을 50번 쓰러뜨리세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BOSSES_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>가디언의 재앙</strong><span>레이어 가디언을 100번 쓰러뜨리세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_2.png" alt="" width="48" height="48" loading="lazy"><div><strong>더 깊이</strong><span>레이어 2에 도달하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_5.png" alt="" width="48" height="48" loading="lazy"><div><strong>딥 다이브</strong><span>레이어 5에 도달하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_10.png" alt="" width="48" height="48" loading="lazy"><div><strong>현실 점검</strong><span>레이어 10에 도달하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_25.png" alt="" width="48" height="48" loading="lazy"><div><strong>물리 법칙</strong><span>레이어 25에 도달하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_50.png" alt="" width="48" height="48" loading="lazy"><div><strong>커널 패닉</strong><span>레이어 50에 도달하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>특이점</strong><span>레이어 100에 도달하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FIRST_REBOOT.png" alt="" width="48" height="48" loading="lazy"><div><strong>하드 리셋</strong><span>시뮬레이션을 처음으로 재부팅하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_REBOOTS_10.png" alt="" width="48" height="48" loading="lazy"><div><strong>부트 루프</strong><span>시뮬레이션을 10번 재부팅하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_SOURCE_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>오픈 소스</strong><span>소스를 총 100 획득하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BITS_MILLION.png" alt="" width="48" height="48" loading="lazy"><div><strong>메가비트</strong><span>BIT를 총 100만 획득하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BITS_QUADRILLION.png" alt="" width="48" height="48" loading="lazy"><div><strong>페타비트</strong><span>BIT를 총 1000조 획득하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BITS_NONILLION.png" alt="" width="48" height="48" loading="lazy"><div><strong>퀘타비트</strong><span>BIT를 총 10^30 획득하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_UPGRADES_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>스크립트 키디</strong><span>업그레이드를 100번 구매하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_UPGRADES_1000.png" alt="" width="48" height="48" loading="lazy"><div><strong>엘리트 해커</strong><span>업그레이드를 1,000번 구매하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENT_TYPES_10.png" alt="" width="48" height="48" loading="lazy"><div><strong>적을 알라</strong><span>에이전트 시스템 10종을 만나세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENT_TYPES_ALL.png" alt="" width="48" height="48" loading="lazy"><div><strong>완전한 코덱스</strong><span>에이전트 시스템 35종을 모두 만나세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FAST_LAYER_120.png" alt="" width="48" height="48" loading="lazy"><div><strong>스피드런</strong><span>레이어를 2분 이내에 붕괴시키세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FAST_LAYER_60.png" alt="" width="48" height="48" loading="lazy"><div><strong>제로데이</strong><span>레이어를 1분 이내에 붕괴시키세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_PLAY_1H.png" alt="" width="48" height="48" loading="lazy"><div><strong>로그인 중</strong><span>1시간 플레이하세요.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_PLAY_10H.png" alt="" width="48" height="48" loading="lazy"><div><strong>백그라운드 프로세스</strong><span>10시간 플레이하세요.</span></div></div>
+    </div>
+  </section>
+  <section id="leaderboards">
+    <h2>리더보드</h2>
+    <ul class="boards"><li>클리어 시간</li><li>격파한 가디언</li><li>파괴한 에이전트</li></ul>
+  </section>
+  <p class="sources" lang="en" dir="ltr">언어: <a href="player_guide_en.html" hreflang="en">English</a> <a href="player_guide_tr.html" hreflang="tr">Türkçe</a> <a href="player_guide_fr.html" hreflang="fr">Français</a> <a href="player_guide_it.html" hreflang="it">Italiano</a> <a href="player_guide_de.html" hreflang="de">Deutsch</a> <a href="player_guide_es.html" hreflang="es">Español</a> <a href="player_guide_es_419.html" hreflang="es-419">Español (Latinoamérica)</a> <a href="player_guide_pt.html" hreflang="pt-PT">Português</a> <a href="player_guide_pt_br.html" hreflang="pt-BR">Português (Brasil)</a> <a href="player_guide_nl.html" hreflang="nl">Nederlands</a> <a href="player_guide_da.html" hreflang="da">Dansk</a> <a href="player_guide_no.html" hreflang="nb">Norsk</a> <a href="player_guide_sv.html" hreflang="sv">Svenska</a> <a href="player_guide_fi.html" hreflang="fi">Suomi</a> <a href="player_guide_pl.html" hreflang="pl">Polski</a> <a href="player_guide_cs.html" hreflang="cs">Čeština</a> <a href="player_guide_hu.html" hreflang="hu">Magyar</a> <a href="player_guide_ro.html" hreflang="ro">Română</a> <a href="player_guide_bg.html" hreflang="bg">Български</a> <a href="player_guide_el.html" hreflang="el">Ελληνικά</a> <a href="player_guide_ru.html" hreflang="ru">Русский</a> <a href="player_guide_uk.html" hreflang="uk">Українська</a> <a href="player_guide_zh_hans.html" hreflang="zh-Hans">简体中文</a> <a href="player_guide_zh_hant.html" hreflang="zh-Hant">繁體中文</a> <a href="player_guide_ja.html" hreflang="ja">日本語</a> <a href="player_guide_th.html" hreflang="th">ไทย</a> <a href="player_guide_vi.html" hreflang="vi">Tiếng Việt</a> <a href="player_guide_id.html" hreflang="id">Bahasa Indonesia</a> <a href="player_guide_ms.html" hreflang="ms">Bahasa Melayu</a> <a href="player_guide_ar.html" hreflang="ar">العربية</a></p>
+</main>
+<div class="wrap">
+  <footer class="site">
+    <span>&copy; 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> &middot; <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
+    <span><a href="privacy-policy.html">개인정보 처리방침</a> &middot; <a href="terms-of-service.html">서비스 약관</a></span>
+  </footer>
+</div>
+</body>
+</html>

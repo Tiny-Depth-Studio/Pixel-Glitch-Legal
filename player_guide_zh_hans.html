@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Pixel Glitch - 手册</title>
+<meta name="description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta property="og:title" content="Pixel Glitch - 手册">
+<meta property="og:description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta property="og:image" content="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/assets/header.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="en" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_en.html">
+<link rel="alternate" hreflang="tr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_tr.html">
+<link rel="alternate" hreflang="fr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_fr.html">
+<link rel="alternate" hreflang="it" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_it.html">
+<link rel="alternate" hreflang="de" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_de.html">
+<link rel="alternate" hreflang="es" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_es.html">
+<link rel="alternate" hreflang="es-419" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_es_419.html">
+<link rel="alternate" hreflang="pt-PT" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_pt.html">
+<link rel="alternate" hreflang="pt-BR" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_pt_br.html">
+<link rel="alternate" hreflang="nl" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_nl.html">
+<link rel="alternate" hreflang="da" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_da.html">
+<link rel="alternate" hreflang="nb" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_no.html">
+<link rel="alternate" hreflang="sv" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_sv.html">
+<link rel="alternate" hreflang="fi" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_fi.html">
+<link rel="alternate" hreflang="pl" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_pl.html">
+<link rel="alternate" hreflang="cs" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_cs.html">
+<link rel="alternate" hreflang="hu" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_hu.html">
+<link rel="alternate" hreflang="ro" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ro.html">
+<link rel="alternate" hreflang="bg" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_bg.html">
+<link rel="alternate" hreflang="el" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_el.html">
+<link rel="alternate" hreflang="ru" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ru.html">
+<link rel="alternate" hreflang="uk" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_uk.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_zh_hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_zh_hant.html">
+<link rel="alternate" hreflang="ja" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ja.html">
+<link rel="alternate" hreflang="ko" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ko.html">
+<link rel="alternate" hreflang="th" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_th.html">
+<link rel="alternate" hreflang="vi" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_vi.html">
+<link rel="alternate" hreflang="id" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_id.html">
+<link rel="alternate" hreflang="ms" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ms.html">
+<link rel="alternate" hreflang="ar" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ar.html">
+<style>
+:root {
+  --bg: #050b08;
+  --bg-elevated: #0a140f;
+  --bg-card: #0c1912;
+  --text: #d8f5e2;
+  --text-dim: #8fb89d;
+  --text-faint: #5d7f69;
+  --accent: #3dff7a;
+  --accent-strong: #7dffa6;
+  --agent: #ff4d6d;
+  --amber: #ffb347;
+  --border: #1c3a28;
+  --border-soft: #12261a;
+  --mono: "Cascadia Mono", "SF Mono", "JetBrains Mono", Menlo, Consolas, ui-monospace, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #eef5f0;
+    --bg-elevated: #e2ece5;
+    --bg-card: #f6fbf8;
+    --text: #0f2418;
+    --text-dim: #3f5d4a;
+    --text-faint: #6b8574;
+    --accent: #0e8a3c;
+    --accent-strong: #0a6b2e;
+    --agent: #c4243f;
+    --amber: #a85d00;
+    --border: #c3d6c9;
+    --border-soft: #d6e4da;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--accent); color: #04110a; }
+a { color: var(--accent-strong); text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--accent-strong) 40%, transparent); }
+a:hover { text-decoration-color: var(--accent-strong); }
+a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+img { max-width: 100%; height: auto; }
+.wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
+.narrow { max-width: 760px; }
+.kicker {
+  display: inline-block;
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.74rem;
+  color: var(--accent);
+  margin-bottom: 0.7rem;
+  text-decoration: none;
+}
+h1, h2, h3 { font-family: var(--mono); line-height: 1.15; letter-spacing: 0.01em; text-wrap: balance; }
+h2 { font-size: clamp(1.5rem, 3.4vw, 2rem); margin: 0 0 0.6rem; }
+h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
+
+.topbar {
+  position: sticky; top: 0; z-index: 10;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-soft);
+}
+.topbar-inner { display: flex; align-items: center; gap: 1.2rem; max-width: 1120px; margin: 0 auto; padding: 0.7rem 1.5rem; }
+.brand { font-family: var(--mono); font-weight: 700; color: var(--text); text-decoration: none; letter-spacing: 0.06em; }
+.brand span { color: var(--accent); }
+.topbar nav { display: flex; gap: 1.1rem; margin-left: auto; flex-wrap: wrap; }
+.topbar nav a { color: var(--text-dim); text-decoration: none; font-size: 0.9rem; }
+.topbar nav a:hover { color: var(--accent-strong); }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-family: var(--mono); font-weight: 700; font-size: 0.95rem; letter-spacing: 0.04em;
+  padding: 0.8rem 1.3rem; border-radius: 4px; text-decoration: none;
+  background: var(--accent); color: #04110a; border: 1px solid var(--accent);
+  box-shadow: 0 0 0 0 transparent, 0 0 24px color-mix(in srgb, var(--accent) 28%, transparent);
+}
+.btn:hover { background: var(--accent-strong); }
+.btn.ghost { background: transparent; color: var(--accent-strong); border-color: var(--border); box-shadow: none; }
+.btn.ghost:hover { border-color: var(--accent); }
+.btn.muted { background: var(--bg-card); color: var(--text-dim); border-color: var(--border); box-shadow: none; cursor: default; }
+
+.hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--border-soft); }
+.hero-bg {
+  position: absolute; inset: 0; background-size: cover; background-position: center;
+  opacity: 0.38; filter: saturate(1.1);
+}
+.hero::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    repeating-linear-gradient(0deg, rgba(0,0,0,0.18) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, transparent 40%, var(--bg) 100%);
+}
+.hero .wrap { position: relative; z-index: 1; padding-top: clamp(3rem, 8vw, 6rem); padding-bottom: clamp(3rem, 7vw, 5rem); }
+.hero-logo { display: block; width: min(560px, 90%); margin: 0 0 1.4rem -0.6rem; image-rendering: pixelated; }
+.hero h1.title { font-size: clamp(2.4rem, 7vw, 4rem); margin: 0 0 1rem; color: var(--accent); }
+.lede { font-size: clamp(1.05rem, 2vw, 1.25rem); max-width: 640px; color: var(--text); margin: 0 0 1.8rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-bottom: 1.6rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.chip {
+  font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.05em;
+  padding: 0.25rem 0.6rem; border: 1px solid var(--border); border-radius: 3px; color: var(--text-dim);
+  background: color-mix(in srgb, var(--bg-card) 80%, transparent);
+}
+.chip.hot { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); }
+
+.block { padding: clamp(3rem, 7vw, 5rem) 0; border-bottom: 1px solid var(--border-soft); }
+.block-head { max-width: 720px; margin-bottom: 2rem; }
+.dek { color: var(--text-dim); margin: 0; }
+
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
+.feature { background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 6px; padding: 1.2rem 1.3rem; }
+.feature h3 { color: var(--accent-strong); }
+.feature p { margin: 0; color: var(--text-dim); font-size: 0.96rem; }
+.feature.agent h3 { color: var(--agent); }
+.feature.amber h3 { color: var(--amber); }
+
+.media-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.9rem; }
+.shot { display: block; border: 1px solid var(--border); border-radius: 4px; overflow: hidden; background: #000; line-height: 0; }
+.shot img { width: 100%; transition: transform 0.25s ease; }
+.shot:hover img { transform: scale(1.03); }
+
+.lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0.6rem; }
+.lang-card {
+  display: flex; align-items: center; gap: 0.7rem; padding: 0.7rem 0.9rem;
+  background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 4px;
+  text-decoration: none; color: var(--text);
+}
+.lang-card:hover { border-color: var(--accent); }
+.lang-code {
+  font-family: var(--mono); font-size: 0.72rem; font-weight: 700; color: #04110a; background: var(--accent);
+  padding: 0.15rem 0.35rem; border-radius: 2px; min-width: 3.2rem; text-align: center; text-transform: uppercase;
+}
+.legal-row { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+
+footer.site {
+  display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between;
+  padding: 2rem 0 3rem; color: var(--text-faint); font-size: 0.86rem;
+}
+footer.site a { color: var(--text-dim); }
+
+.doc { padding: clamp(2rem, 5vw, 3.5rem) 0 2rem; }
+.doc h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); margin: 0 0 0.4rem; color: var(--accent); }
+.doc .updated { font-family: var(--mono); font-size: 0.82rem; color: var(--text-faint); margin: 0 0 2rem; }
+.doc .intro {
+  color: var(--text-dim); padding: 1rem 1.2rem; background: var(--bg-card);
+  border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; margin: 0 0 2.4rem;
+}
+.doc section { margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border-soft); }
+.doc section:last-of-type { border-bottom: none; }
+.doc h2 { font-size: 1.35rem; display: flex; gap: 0.7rem; align-items: baseline; color: var(--text); margin-bottom: 1.2rem; }
+.doc h2 .num { color: var(--accent); font-size: 0.85rem; font-weight: 400; }
+.doc p { margin: 0 0 0.9rem; }
+.doc ul { margin: 0.5rem 0 0.9rem; padding-left: 1.3rem; }
+.doc li { margin-bottom: 0.45rem; }
+.doc strong { color: var(--accent-strong); font-weight: 600; }
+.contact {
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.2rem;
+  font-family: var(--mono);
+}
+
+.guide-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 2.4rem; }
+.guide-nav a {
+  font-family: var(--mono); font-size: 0.8rem; text-decoration: none; letter-spacing: 0.05em;
+  padding: 0.3rem 0.7rem; border: 1px solid var(--border); border-radius: 3px; color: var(--text-dim);
+}
+.guide-nav a:hover { color: var(--accent-strong); border-color: var(--accent); }
+.topic { margin-bottom: 1.6rem; }
+.topic h3 { color: var(--accent-strong); font-size: 1.1rem; }
+.topic p { margin: 0 0 0.5rem; }
+dl.entries { display: grid; grid-template-columns: minmax(150px, max-content) 1fr; gap: 0.55rem 1.4rem; margin: 0; }
+dl.entries dt { font-family: var(--mono); font-weight: 700; color: var(--accent-strong); }
+dl.entries.agents dt { color: var(--agent); }
+dl.entries.source dt { color: var(--amber); }
+dl.entries dd { margin: 0; color: var(--text-dim); }
+.achievements { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0.6rem; }
+.achievement {
+  display: flex; gap: 0.8rem; align-items: center; padding: 0.6rem 0.8rem;
+  background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 4px;
+}
+.achievement img { width: 48px; height: 48px; image-rendering: pixelated; border-radius: 3px; flex: none; }
+.achievement strong { display: block; font-family: var(--mono); font-size: 0.92rem; color: var(--text); }
+.achievement span { color: var(--text-dim); font-size: 0.88rem; }
+.boards { margin: 0; padding-left: 1.2rem; }
+.sources { color: var(--text-faint); font-size: 0.85rem; margin-top: 2.4rem; }
+
+[dir="rtl"] .doc .intro { border-left: none; border-right: 3px solid var(--accent); border-radius: 6px 0 0 6px; }
+[dir="rtl"] .topbar nav { margin-left: 0; margin-right: auto; }
+
+@media (max-width: 640px) {
+  .topbar nav { display: none; }
+  dl.entries { grid-template-columns: 1fr; gap: 0.1rem; }
+  dl.entries dd { margin-bottom: 0.7rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .shot img { transition: none; }
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">PIXEL<span>_</span>GLITCH</a>
+    <nav aria-label="Sections"><a href="index.html">Home</a></nav>
+  </div>
+</div>
+<main class="wrap narrow doc">
+  <a class="kicker" href="index.html">&larr; Pixel Glitch</a>
+  <h1>Pixel Glitch &middot; 手册</h1>
+  <nav class="guide-nav" aria-label="手册"><a href="#howto">指南</a><a href="#agents">特工</a><a href="#elites">精英</a><a href="#exploits">漏洞</a><a href="#upgrades">升级</a><a href="#source">源码</a><a href="#achievements">成就</a><a href="#leaderboards">排行榜</a></nav>
+  <section id="howto">
+    <h2>指南</h2>
+    <div class="topic" id="topic-basics"><h3>数据包与 BIT</h3><p>在城市上点击或按住，即可齐射漏洞数据包。</p><p>数据包会在建筑间弹跳，对击中的每个单元造成伤害。</p><p>被破坏的单元会变成字符，并溶解为本轮的货币 BIT。</p><p>永久数据包会自行持续弹跳，即使你只是旁观，城市也会逐渐崩塌。</p></div>
+    <div class="topic" id="topic-bandwidth"><h3>带宽</h3><p>每次齐射都会消耗一格带宽充能，充能以顶栏中的橙色圆点显示。</p><p>充能会随时间恢复。充能耗尽后，点击不会发射任何东西，直到充能恢复。</p><p>“带宽”升级可增加充能数量并加快恢复速度。</p></div>
+    <div class="topic" id="topic-upgrades"><h3>升级</h3><p>在“升级”标签页中花费 BIT。每次购买都会提升该升级的等级和下次价格。</p><p>抵达更深的扇区后会出现新的升级。</p><p>本轮升级会在重启时重置。</p></div>
+    <div class="topic" id="topic-corruption"><h3>腐化与扇区</h3><p>腐化条显示你已摧毁当前扇区的多少。</p><p>将其推过金色标记即可突破该扇区，进入下一个扇区。</p><p>后面的扇区更大，由更坚固的材料构成，但会给予更多 BIT。</p></div>
+    <div class="topic" id="topic-combo"><h3>连击</h3><p>在短时间内连续摧毁大量单元，会为你的 BIT 收入叠加连击倍率。</p><p>破坏速度放缓时，倍率会逐渐消退。</p><p>“连击引擎”升级可强化倍率。</p></div>
+    <div class="topic" id="topic-materials"><h3>材料与装甲</h3><p>建筑由不同材料构成。越坚固的材料需要越多次命中，但给予的 BIT 也越多。</p><p>装甲材料对弱小的数据包毫不在意：提升“载荷”伤害或购买“穿甲”即可突破。</p><p>护盾发生器会保护周围的建筑，因此请先摧毁发生器。</p><ul><li>装甲墙 · 极其坚固的障碍</li><li>镜面墙 · 无法摧毁，会反弹数据包</li><li>再生建筑 · 倒塌部分会恢复一次</li><li>护盾发生器 · 先摧毁发生器</li></ul></div>
+    <div class="topic" id="topic-agents"><h3>特工</h3><p>特工程序守卫着城市。有的修复被破坏的单元，有的追猎或拦截你的数据包。</p><p>用数据包击中特工即可将其摧毁，并获得 BIT 赏金。</p><p>每种新特工首次出现时，都会有横幅提示。</p><p>顶栏中的计数器显示当前活跃的特工数量。</p></div>
+    <div class="topic" id="topic-reboot"><h3>重启</h3><p>深入到足够深处后，即可在“源码”标签页中重启。</p><p>重启会结束本轮：BIT 和本轮升级将被重置，本轮收益将转化为源码。</p><p>本轮赚得越多，获得的源码就越多。</p></div>
+    <div class="topic" id="topic-viruses"><h3>特殊漏洞</h3><p>更深的扇区会在“升级”标签页中解锁特殊漏洞。</p><p>它们不会强化数据包，而是带来新的攻击方式：连锁反应、分裂数据包、炸弹、闪电等等。</p><p>将它们与数据包升级搭配使用，更快突破扇区。</p></div>
+    <div class="topic" id="topic-guardian"><h3>守护者</h3><p>突破一层的最后一个扇区会召唤该层的守护者，一个拥有独特技能的首领。</p><p>护盾球环绕守护者时，它不受伤害：先摧毁护盾球。</p><p>击败守护者即可完成该层。</p></div>
+    <div class="topic" id="topic-layers"><h3>层</h3><p>每一层都是一座全新的程序生成城市，拥有各自的区域和色彩。</p><p>完成一层后，城市会融化，进入下一个更深的层。</p><p>更深的层会给予更多 BIT，但材料更坚固，特工也更强。</p></div>
+    <div class="topic" id="topic-elites"><h3>精英特工</h3><p>更深的层会派出拥有额外技能的精英特工，例如装甲、再生、护盾或传送。</p><p>它们的名称会列出其技能。在它们抹除你的成果之前，集中火力消灭它们。</p></div>
+    <div class="topic" id="topic-source"><h3>源码</h3><p>源码可在“源码”标签页中购买永久升级，这些升级在每次重启后都会保留。</p><p>源码还会提升你的 BIT 收入。</p></div>
+    <div class="topic" id="topic-offline"><h3>离线收益</h3><p>游戏关闭期间，城市仍会持续泄漏 BIT。</p><p>离开一段时间后回来，部分收入正等着你领取。</p></div>
+    <div class="topic" id="topic-controls"><h3>键盘快捷键</h3><p>大多数面板和标签页也可以用键盘打开。再次按下同一个键即可关闭面板。</p><p>Esc 键关闭最上层的面板。</p><p>在文本框中输入时，快捷键不会生效。</p></div>
+  </section>
+  <section id="agents">
+    <h2>特工</h2>
+    <dl class="entries agents">
+      <dt>哨兵</dt><dd>修补腐化，用光束抹除数据包</dd>
+      <dt>猎手</dt><dd>追逐并吞噬你的数据包</dd>
+      <dt>防火墙</dt><dd>在空地筑墙，阻挡注入</dd>
+      <dt>追踪者</dt><dd>追踪你最新的轨迹并将其撤销</dd>
+      <dt>轰炸者</dt><dd>冲入数据包群并爆炸</dd>
+      <dt>医疗兵</dt><dd>治疗附近的特工</dd>
+      <dt>狙击手</dt><dd>用远程激光清除成排数据包</dd>
+      <dt>典狱长</dt><dd>用装甲补丁封堵空洞</dd>
+      <dt>母舰</dt><dd>生产无人机群</dd>
+      <dt>幻影</dt><dd>脱离实体并进行修补</dd>
+      <dt>神盾</dt><dd>为附近特工提供无敌护盾</dd>
+      <dt>干扰者</dt><dd>减慢周围的数据包</dd>
+      <dt>修复者</dt><dd>将倒塌的建筑恢复原状</dd>
+      <dt>镜像</dt><dd>反弹数据包，吸收80%伤害</dd>
+      <dt>水蛭</dt><dd>吸收数据包、成长并窃取BIT</dd>
+      <dt>锚点</dt><dd>锚定在建筑上并修复周围</dd>
+      <dt>无人机</dt><dd>由母舰放出、猎杀数据包的无人机</dd>
+      <dt>护盾球</dt><dd>环绕守护者，护盾球存在时守护者不受伤害</dd>
+    </dl>
+  </section>
+  <section id="elites">
+    <h2>精英</h2>
+    <dl class="entries agents">
+      <dt>装甲</dt><dd>吸收65%伤害</dd>
+      <dt>再生</dt><dd>自我修复</dd>
+      <dt>分裂</dt><dd>死亡时一分为二</dd>
+      <dt>幽灵</dt><dd>周期性脱离实体</dd>
+      <dt>迅捷</dt><dd>速度极快</dd>
+      <dt>带盾</dt><dd>可抵挡3次攻击的护盾</dd>
+      <dt>易爆</dt><dd>死亡时炸毁附近数据包</dd>
+      <dt>闪烁</dt><dd>瞬间移动</dd>
+    </dl>
+  </section>
+  <section id="exploits">
+    <h2>漏洞</h2>
+    <dl class="entries ">
+      <dt>数据包</dt><dd>你的基础漏洞数据包。它会无限弹跳，并破坏它击中的每个像素。</dd>
+      <dt>注入</dt><dd>点击空白处发射一轮数据包。它们只能弹跳有限次数。</dd>
+      <dt>后门</dt><dd>一个隐藏的发射器，会自动发射数据包。</dd>
+      <dt>蠕虫</dt><dd>像素溶解时，蠕虫会把破坏扩散到相邻像素。</dd>
+      <dt>暴击漏洞</dt><dd>部分命中会成为暴击漏洞，造成高得多的伤害。</dd>
+      <dt>Fork炸弹</dt><dd>数据包在碰撞时一分为二，让屏幕充满复制体。</dd>
+      <dt>逻辑炸弹</dt><dd>一枚定时炸弹，短暂延迟后爆炸，破坏周围的一切。</dd>
+      <dt>连锁闪电</dt><dd>闪电在像素之间跳跃，一次破坏一整条线。</dd>
+      <dt>DDoS之雨</dt><dd>数据包如雨般从天而降，淹没整个扇区。</dd>
+      <dt>激光线</dt><dd>一道从天而降的光束烧穿城市的一整列。</dd>
+      <dt>守护进程炮塔</dt><dd>架设在扇区顶部、向特工开火的炮塔。</dd>
+      <dt>黑洞</dt><dd>撕开城市并吞噬周围像素的黑洞。</dd>
+    </dl>
+  </section>
+  <section id="upgrades">
+    <h2>升级</h2>
+    <dl class="entries ">
+      <dt>数据包</dt><dd>永久弹跳漏洞数据包 +1</dd>
+      <dt>带宽</dt><dd>注入充能 +2，回充速度 +30%</dd>
+      <dt>注入</dt><dd>点击齐射 +1 数据包</dd>
+      <dt>TTL</dt><dd>注入数据包弹跳次数 +1</dd>
+      <dt>载荷</dt><dd>伤害基础 +1 并 x1.15（克制装甲）</dd>
+      <dt>超频</dt><dd>数据包速度 +10%</dd>
+      <dt>数据挖掘</dt><dd>所有BIT收入 +25%</dd>
+      <dt>后门</dt><dd>自动注入 +1 数据包/秒（挂机）</dd>
+      <dt>穿甲</dt><dd>无视7%装甲</dd>
+      <dt>连击引擎</dt><dd>快速崩塌连锁的BIT倍率 +25%</dd>
+      <dt>扇区清洗</dt><dd>扇区崩塌的BIT +40%</dd>
+      <dt>蠕虫</dt><dd>崩塌的像素可腐化相邻像素（连锁）</dd>
+      <dt>特工猎手</dt><dd>对特工的伤害 +25%</dd>
+      <dt>暴击漏洞</dt><dd>3%几率造成x5伤害，迸出金色火花</dd>
+      <dt>Fork炸弹</dt><dd>撞击时有几率分裂出子数据包</dd>
+      <dt>暴击过载</dt><dd>暴击倍率 +0.5x</dd>
+      <dt>逻辑炸弹</dt><dd>齐射附带定时炸弹，范围爆炸</dd>
+      <dt>守护者粉碎者</dt><dd>对守护者的伤害 +20%</dd>
+      <dt>连锁闪电</dt><dd>崩塌的像素会用闪电击中附近建筑</dd>
+      <dt>代码精炼厂</dt><dd>字形的BIT价值 +10%</dd>
+      <dt>DDoS之雨</dt><dd>周期性数据包雨（频率 + 数量）</dd>
+      <dt>溅射载荷</dt><dd>4%几率使命中对相邻像素造成50%伤害</dd>
+      <dt>激光线</dt><dd>从天而降、切穿建筑的激光柱</dd>
+      <dt>守护进程炮塔</dt><dd>炮塔 +1，自动射击特工</dd>
+      <dt>黑洞</dt><dd>吸引数据包、吞噬建筑的奇点</dd>
+    </dl>
+  </section>
+  <section id="source">
+    <h2>源码 &middot; 永久升级</h2>
+    <dl class="entries source">
+      <dt>启动缓存</dt><dd>每局永久数据包 +2</dd>
+      <dt>种子基金</dt><dd>重启后的初始BIT（150 · 600 · 2.4K…）</dd>
+      <dt>时钟频率</dt><dd>数据包速度 +8%</dd>
+      <dt>宽带</dt><dd>带宽充能 +1，回充 +20%</dd>
+      <dt>核心载荷</dt><dd>所有伤害 x1.5</dd>
+      <dt>源码矿</dt><dd>所有BIT x1.5</dd>
+      <dt>碎片磁铁</dt><dd>碎片掉落 +15%</dd>
+      <dt>宽限期</dt><dd>层时间限制 +5%</dd>
+      <dt>赏金猎人</dt><dd>特工和守护者赏金 +25%</dd>
+      <dt>幸运抽取</dt><dd>稀有被动几率 +15%，传说 +25%</dd>
+      <dt>选择洞察</dt><dd>选择被动时显示 4 张卡牌</dd>
+    </dl>
+  </section>
+  <section id="achievements">
+    <h2>成就</h2>
+    <div class="achievements">
+      <div class="achievement"><img src="assets/achievements/ACH_FIRST_BREACH.png" alt="" width="48" height="48" loading="lazy"><div><strong>初次入侵</strong><span>注入你的第一个漏洞。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FIRST_SECTOR.png" alt="" width="48" height="48" loading="lazy"><div><strong>扇区沦陷</strong><span>清除你的第一个扇区。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_SECTORS_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>城市衰败</strong><span>清除100个扇区。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_CELLS_10K.png" alt="" width="48" height="48" loading="lazy"><div><strong>像素吞噬者</strong><span>溶解10,000个单元。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_CELLS_1M.png" alt="" width="48" height="48" loading="lazy"><div><strong>大规模腐化</strong><span>溶解1,000,000个单元。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_CELLS_100M.png" alt="" width="48" height="48" loading="lazy"><div><strong>现实抹除者</strong><span>溶解100,000,000个单元。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_PACKETS_1M.png" alt="" width="48" height="48" loading="lazy"><div><strong>数据包风暴</strong><span>发射1,000,000个数据包。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENTS_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>补丁破坏者</strong><span>摧毁100个特工。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENTS_10K.png" alt="" width="48" height="48" loading="lazy"><div><strong>系统清洗</strong><span>摧毁10,000个特工。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENTS_100K.png" alt="" width="48" height="48" loading="lazy"><div><strong>杀毒软件的噩梦</strong><span>摧毁100,000个特工。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FIRST_BOSS.png" alt="" width="48" height="48" loading="lazy"><div><strong>守护者陨落</strong><span>击败你的第一个层守护者。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BOSSES_10.png" alt="" width="48" height="48" loading="lazy"><div><strong>守护者猎人</strong><span>击败10个层守护者。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BOSSES_50.png" alt="" width="48" height="48" loading="lazy"><div><strong>破门者</strong><span>击败50个层守护者。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BOSSES_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>守护者克星</strong><span>击败100个层守护者。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_2.png" alt="" width="48" height="48" loading="lazy"><div><strong>更深一层</strong><span>抵达第2层。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_5.png" alt="" width="48" height="48" loading="lazy"><div><strong>深潜</strong><span>抵达第5层。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_10.png" alt="" width="48" height="48" loading="lazy"><div><strong>现实检验</strong><span>抵达第10层。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_25.png" alt="" width="48" height="48" loading="lazy"><div><strong>物理定律</strong><span>抵达第25层。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_50.png" alt="" width="48" height="48" loading="lazy"><div><strong>内核恐慌</strong><span>抵达第50层。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>奇点</strong><span>抵达第100层。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FIRST_REBOOT.png" alt="" width="48" height="48" loading="lazy"><div><strong>硬重置</strong><span>首次重启模拟。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_REBOOTS_10.png" alt="" width="48" height="48" loading="lazy"><div><strong>启动循环</strong><span>重启模拟10次。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_SOURCE_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>开源</strong><span>累计获得100源码。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BITS_MILLION.png" alt="" width="48" height="48" loading="lazy"><div><strong>兆比特</strong><span>累计获得100万BIT。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BITS_QUADRILLION.png" alt="" width="48" height="48" loading="lazy"><div><strong>拍比特</strong><span>累计获得1000万亿BIT。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BITS_NONILLION.png" alt="" width="48" height="48" loading="lazy"><div><strong>昆它比特</strong><span>累计获得10^30 BIT。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_UPGRADES_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>脚本小子</strong><span>购买100次升级。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_UPGRADES_1000.png" alt="" width="48" height="48" loading="lazy"><div><strong>精英黑客</strong><span>购买1,000次升级。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENT_TYPES_10.png" alt="" width="48" height="48" loading="lazy"><div><strong>知己知彼</strong><span>遭遇10种特工系统。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENT_TYPES_ALL.png" alt="" width="48" height="48" loading="lazy"><div><strong>完整图鉴</strong><span>遭遇全部35种特工系统。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FAST_LAYER_120.png" alt="" width="48" height="48" loading="lazy"><div><strong>速通</strong><span>在2分钟内使一层崩塌。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FAST_LAYER_60.png" alt="" width="48" height="48" loading="lazy"><div><strong>零日</strong><span>在1分钟内使一层崩塌。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_PLAY_1H.png" alt="" width="48" height="48" loading="lazy"><div><strong>已登录</strong><span>游玩1小时。</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_PLAY_10H.png" alt="" width="48" height="48" loading="lazy"><div><strong>后台进程</strong><span>游玩10小时。</span></div></div>
+    </div>
+  </section>
+  <section id="leaderboards">
+    <h2>排行榜</h2>
+    <ul class="boards"><li>通关时间</li><li>击败守护者</li><li>摧毁特工</li></ul>
+  </section>
+  <p class="sources" lang="en" dir="ltr">语言: <a href="player_guide_en.html" hreflang="en">English</a> <a href="player_guide_tr.html" hreflang="tr">Türkçe</a> <a href="player_guide_fr.html" hreflang="fr">Français</a> <a href="player_guide_it.html" hreflang="it">Italiano</a> <a href="player_guide_de.html" hreflang="de">Deutsch</a> <a href="player_guide_es.html" hreflang="es">Español</a> <a href="player_guide_es_419.html" hreflang="es-419">Español (Latinoamérica)</a> <a href="player_guide_pt.html" hreflang="pt-PT">Português</a> <a href="player_guide_pt_br.html" hreflang="pt-BR">Português (Brasil)</a> <a href="player_guide_nl.html" hreflang="nl">Nederlands</a> <a href="player_guide_da.html" hreflang="da">Dansk</a> <a href="player_guide_no.html" hreflang="nb">Norsk</a> <a href="player_guide_sv.html" hreflang="sv">Svenska</a> <a href="player_guide_fi.html" hreflang="fi">Suomi</a> <a href="player_guide_pl.html" hreflang="pl">Polski</a> <a href="player_guide_cs.html" hreflang="cs">Čeština</a> <a href="player_guide_hu.html" hreflang="hu">Magyar</a> <a href="player_guide_ro.html" hreflang="ro">Română</a> <a href="player_guide_bg.html" hreflang="bg">Български</a> <a href="player_guide_el.html" hreflang="el">Ελληνικά</a> <a href="player_guide_ru.html" hreflang="ru">Русский</a> <a href="player_guide_uk.html" hreflang="uk">Українська</a> <a href="player_guide_zh_hant.html" hreflang="zh-Hant">繁體中文</a> <a href="player_guide_ja.html" hreflang="ja">日本語</a> <a href="player_guide_ko.html" hreflang="ko">한국어</a> <a href="player_guide_th.html" hreflang="th">ไทย</a> <a href="player_guide_vi.html" hreflang="vi">Tiếng Việt</a> <a href="player_guide_id.html" hreflang="id">Bahasa Indonesia</a> <a href="player_guide_ms.html" hreflang="ms">Bahasa Melayu</a> <a href="player_guide_ar.html" hreflang="ar">العربية</a></p>
+</main>
+<div class="wrap">
+  <footer class="site">
+    <span>&copy; 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> &middot; <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
+    <span><a href="privacy-policy.html">隐私政策</a> &middot; <a href="terms-of-service.html">服务条款</a></span>
+  </footer>
+</div>
+</body>
+</html>

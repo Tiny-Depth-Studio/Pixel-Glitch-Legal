@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Terms of Service - Pixel Glitch</title>
+<meta name="description" content="Terms of Service for Pixel Glitch by Tiny Depth Studio.">
+<meta property="og:title" content="Terms of Service - Pixel Glitch">
+<meta property="og:description" content="Terms of Service for Pixel Glitch by Tiny Depth Studio.">
+<meta property="og:image" content="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/assets/header.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+:root {
+  --bg: #050b08;
+  --bg-elevated: #0a140f;
+  --bg-card: #0c1912;
+  --text: #d8f5e2;
+  --text-dim: #8fb89d;
+  --text-faint: #5d7f69;
+  --accent: #3dff7a;
+  --accent-strong: #7dffa6;
+  --agent: #ff4d6d;
+  --amber: #ffb347;
+  --border: #1c3a28;
+  --border-soft: #12261a;
+  --mono: "Cascadia Mono", "SF Mono", "JetBrains Mono", Menlo, Consolas, ui-monospace, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #eef5f0;
+    --bg-elevated: #e2ece5;
+    --bg-card: #f6fbf8;
+    --text: #0f2418;
+    --text-dim: #3f5d4a;
+    --text-faint: #6b8574;
+    --accent: #0e8a3c;
+    --accent-strong: #0a6b2e;
+    --agent: #c4243f;
+    --amber: #a85d00;
+    --border: #c3d6c9;
+    --border-soft: #d6e4da;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--accent); color: #04110a; }
+a { color: var(--accent-strong); text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--accent-strong) 40%, transparent); }
+a:hover { text-decoration-color: var(--accent-strong); }
+a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+img { max-width: 100%; height: auto; }
+.wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
+.narrow { max-width: 760px; }
+.kicker {
+  display: inline-block;
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.74rem;
+  color: var(--accent);
+  margin-bottom: 0.7rem;
+  text-decoration: none;
+}
+h1, h2, h3 { font-family: var(--mono); line-height: 1.15; letter-spacing: 0.01em; text-wrap: balance; }
+h2 { font-size: clamp(1.5rem, 3.4vw, 2rem); margin: 0 0 0.6rem; }
+h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
+
+.topbar {
+  position: sticky; top: 0; z-index: 10;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-soft);
+}
+.topbar-inner { display: flex; align-items: center; gap: 1.2rem; max-width: 1120px; margin: 0 auto; padding: 0.7rem 1.5rem; }
+.brand { font-family: var(--mono); font-weight: 700; color: var(--text); text-decoration: none; letter-spacing: 0.06em; }
+.brand span { color: var(--accent); }
+.topbar nav { display: flex; gap: 1.1rem; margin-left: auto; flex-wrap: wrap; }
+.topbar nav a { color: var(--text-dim); text-decoration: none; font-size: 0.9rem; }
+.topbar nav a:hover { color: var(--accent-strong); }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-family: var(--mono); font-weight: 700; font-size: 0.95rem; letter-spacing: 0.04em;
+  padding: 0.8rem 1.3rem; border-radius: 4px; text-decoration: none;
+  background: var(--accent); color: #04110a; border: 1px solid var(--accent);
+  box-shadow: 0 0 0 0 transparent, 0 0 24px color-mix(in srgb, var(--accent) 28%, transparent);
+}
+.btn:hover { background: var(--accent-strong); }
+.btn.ghost { background: transparent; color: var(--accent-strong); border-color: var(--border); box-shadow: none; }
+.btn.ghost:hover { border-color: var(--accent); }
+.btn.muted { background: var(--bg-card); color: var(--text-dim); border-color: var(--border); box-shadow: none; cursor: default; }
+
+.hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--border-soft); }
+.hero-bg {
+  position: absolute; inset: 0; background-size: cover; background-position: center;
+  opacity: 0.38; filter: saturate(1.1);
+}
+.hero::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    repeating-linear-gradient(0deg, rgba(0,0,0,0.18) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, transparent 40%, var(--bg) 100%);
+}
+.hero .wrap { position: relative; z-index: 1; padding-top: clamp(3rem, 8vw, 6rem); padding-bottom: clamp(3rem, 7vw, 5rem); }
+.hero-logo { display: block; width: min(560px, 90%); margin: 0 0 1.4rem -0.6rem; image-rendering: pixelated; }
+.hero h1.title { font-size: clamp(2.4rem, 7vw, 4rem); margin: 0 0 1rem; color: var(--accent); }
+.lede { font-size: clamp(1.05rem, 2vw, 1.25rem); max-width: 640px; color: var(--text); margin: 0 0 1.8rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-bottom: 1.6rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.chip {
+  font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.05em;
+  padding: 0.25rem 0.6rem; border: 1px solid var(--border); border-radius: 3px; color: var(--text-dim);
+  background: color-mix(in srgb, var(--bg-card) 80%, transparent);
+}
+.chip.hot { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); }
+
+.block { padding: clamp(3rem, 7vw, 5rem) 0; border-bottom: 1px solid var(--border-soft); }
+.block-head { max-width: 720px; margin-bottom: 2rem; }
+.dek { color: var(--text-dim); margin: 0; }
+
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
+.feature { background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 6px; padding: 1.2rem 1.3rem; }
+.feature h3 { color: var(--accent-strong); }
+.feature p { margin: 0; color: var(--text-dim); font-size: 0.96rem; }
+.feature.agent h3 { color: var(--agent); }
+.feature.amber h3 { color: var(--amber); }
+
+.media-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.9rem; }
+.shot { display: block; border: 1px solid var(--border); border-radius: 4px; overflow: hidden; background: #000; line-height: 0; }
+.shot img { width: 100%; transition: transform 0.25s ease; }
+.shot:hover img { transform: scale(1.03); }
+
+.lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0.6rem; }
+.lang-card {
+  display: flex; align-items: center; gap: 0.7rem; padding: 0.7rem 0.9rem;
+  background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 4px;
+  text-decoration: none; color: var(--text);
+}
+.lang-card:hover { border-color: var(--accent); }
+.lang-code {
+  font-family: var(--mono); font-size: 0.72rem; font-weight: 700; color: #04110a; background: var(--accent);
+  padding: 0.15rem 0.35rem; border-radius: 2px; min-width: 3.2rem; text-align: center; text-transform: uppercase;
+}
+.legal-row { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+
+footer.site {
+  display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between;
+  padding: 2rem 0 3rem; color: var(--text-faint); font-size: 0.86rem;
+}
+footer.site a { color: var(--text-dim); }
+
+.doc { padding: clamp(2rem, 5vw, 3.5rem) 0 2rem; }
+.doc h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); margin: 0 0 0.4rem; color: var(--accent); }
+.doc .updated { font-family: var(--mono); font-size: 0.82rem; color: var(--text-faint); margin: 0 0 2rem; }
+.doc .intro {
+  color: var(--text-dim); padding: 1rem 1.2rem; background: var(--bg-card);
+  border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; margin: 0 0 2.4rem;
+}
+.doc section { margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border-soft); }
+.doc section:last-of-type { border-bottom: none; }
+.doc h2 { font-size: 1.35rem; display: flex; gap: 0.7rem; align-items: baseline; color: var(--text); margin-bottom: 1.2rem; }
+.doc h2 .num { color: var(--accent); font-size: 0.85rem; font-weight: 400; }
+.doc p { margin: 0 0 0.9rem; }
+.doc ul { margin: 0.5rem 0 0.9rem; padding-left: 1.3rem; }
+.doc li { margin-bottom: 0.45rem; }
+.doc strong { color: var(--accent-strong); font-weight: 600; }
+.contact {
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.2rem;
+  font-family: var(--mono);
+}
+
+.guide-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 2.4rem; }
+.guide-nav a {
+  font-family: var(--mono); font-size: 0.8rem; text-decoration: none; letter-spacing: 0.05em;
+  padding: 0.3rem 0.7rem; border: 1px solid var(--border); border-radius: 3px; color: var(--text-dim);
+}
+.guide-nav a:hover { color: var(--accent-strong); border-color: var(--accent); }
+.topic { margin-bottom: 1.6rem; }
+.topic h3 { color: var(--accent-strong); font-size: 1.1rem; }
+.topic p { margin: 0 0 0.5rem; }
+dl.entries { display: grid; grid-template-columns: minmax(150px, max-content) 1fr; gap: 0.55rem 1.4rem; margin: 0; }
+dl.entries dt { font-family: var(--mono); font-weight: 700; color: var(--accent-strong); }
+dl.entries.agents dt { color: var(--agent); }
+dl.entries.source dt { color: var(--amber); }
+dl.entries dd { margin: 0; color: var(--text-dim); }
+.achievements { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0.6rem; }
+.achievement {
+  display: flex; gap: 0.8rem; align-items: center; padding: 0.6rem 0.8rem;
+  background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 4px;
+}
+.achievement img { width: 48px; height: 48px; image-rendering: pixelated; border-radius: 3px; flex: none; }
+.achievement strong { display: block; font-family: var(--mono); font-size: 0.92rem; color: var(--text); }
+.achievement span { color: var(--text-dim); font-size: 0.88rem; }
+.boards { margin: 0; padding-left: 1.2rem; }
+.sources { color: var(--text-faint); font-size: 0.85rem; margin-top: 2.4rem; }
+
+[dir="rtl"] .doc .intro { border-left: none; border-right: 3px solid var(--accent); border-radius: 6px 0 0 6px; }
+[dir="rtl"] .topbar nav { margin-left: 0; margin-right: auto; }
+
+@media (max-width: 640px) {
+  .topbar nav { display: none; }
+  dl.entries { grid-template-columns: 1fr; gap: 0.1rem; }
+  dl.entries dd { margin-bottom: 0.7rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .shot img { transition: none; }
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">PIXEL<span>_</span>GLITCH</a>
+    <nav aria-label="Sections"><a href="index.html">Home</a><a href="index.html#guide">Guide</a></nav>
+  </div>
+</div>
+<main class="wrap narrow doc">
+  <a class="kicker" href="index.html">&larr; Pixel Glitch</a>
+  <h1>Terms of Service</h1>
+  <p class="updated">Last updated: December 2026</p>
+  <p class="intro">These Terms of Service govern your use of Pixel Glitch (the &ldquo;Game&rdquo;), published by Tiny Depth Studio. By installing or playing the Game you agree to them. The Game is sold and distributed through Steam, so Valve&rsquo;s Steam Subscriber Agreement applies to you as well; for the purchase itself, Steam&rsquo;s terms govern.</p>
+  <section><h2><span class="num">01</span>Who May Play</h2><p>You need a Steam account in good standing to play. The Game is not directed at children under 13, or under
+the minimum age of digital consent in your country. If you are a minor where you live, you may only play with
+the consent of a parent or guardian, who accepts these Terms on your behalf.</p></section>
+  <section><h2><span class="num">02</span>Your Licence</h2><p>When you buy the Game on Steam, we grant you a personal, non-exclusive, non-transferable licence to install
+and play it for your own entertainment. The Game is licensed to you, not sold.</p>
+<p>You may record, stream and publish videos and screenshots of your own gameplay, including on monetised
+channels. That permission does not extend to redistributing the Game itself, its assets or its code.</p></section>
+  <section><h2><span class="num">03</span>What You May Not Do</h2><ul>
+<li>Reverse-engineer, decompile or modify the Game, except where the law expressly allows it.</li>
+<li>Edit save files, memory or the Game&rsquo;s files to post leaderboard scores or unlock achievements you did
+not earn.</li>
+<li>Use external cheats, bots or automation tools to post leaderboard scores.</li>
+<li>Copy, sell or redistribute the Game or any part of it.</li>
+</ul>
+<p>What you do in your own single-player save is your business; the rules above protect the leaderboards and
+achievements other players compete on. Automation built into the Game itself, such as the Backdoor and
+automation upgrades, is part of the Game and always allowed.</p></section>
+  <section><h2><span class="num">04</span>Purchase and Refunds</h2><p>The Game is a one-time purchase on Steam and contains no in-app purchases, loot boxes or virtual currency
+for sale. Payment is handled entirely by Valve; we never receive your payment details.</p>
+<p>Refunds go through Steam under Valve&rsquo;s refund policy. If you live in the European Economic Area or the
+United Kingdom, your statutory rights for faulty or misdescribed digital content are not affected.</p></section>
+  <section><h2><span class="num">05</span>Updates and Changes</h2><p>We may update the Game to fix problems, rebalance it or add content. An update may change how upgrades,
+agents or layers behave. Steam installs updates automatically.</p></section>
+  <section><h2><span class="num">06</span>Save Data</h2><p>Your progress is saved on your device and, where enabled, in Steam Cloud. We take care to keep save files
+compatible across updates, but we cannot guarantee that a save survives hardware failure, reinstalls or cloud
+sync conflicts. Resetting your progress in the Game is permanent.</p></section>
+  <section><h2><span class="num">07</span>Leaderboards and Achievements</h2><p>Leaderboards and achievements run on Steam. We may remove scores that were clearly not earned in the Game,
+or that break section 03. If you think a score was removed by mistake, email us at the address in section 12
+and we will review it.</p></section>
+  <section><h2><span class="num">08</span>Ownership</h2><p>The Game and everything in it &mdash; code, art, audio, text and trademarks &mdash; is owned by us or
+licensed to us, and is protected by copyright and other laws. Nothing in these Terms transfers those rights to
+you.</p></section>
+  <section><h2><span class="num">09</span>Disclaimer and Liability</h2><p>To the extent permitted by law, the Game is provided &ldquo;as is&rdquo;, and we do not warrant that it will
+be free of faults or interruptions.</p>
+<p>We are liable for damage caused by our own intent or gross negligence, for death or personal injury caused
+by our negligence, and for anything else that cannot be excluded by law. Otherwise, our total liability to you
+is limited to the amount you paid for the Game.</p>
+<p>If you are a consumer, you keep all the rights your local law gives you, and nothing in these Terms limits
+them.</p></section>
+  <section><h2><span class="num">10</span>Changes to These Terms</h2><p>We may update these Terms. Changes are posted on this page with a revised date. If a change materially
+affects your rights, we will tell you in the Game before it takes effect.</p></section>
+  <section><h2><span class="num">11</span>Governing Law</h2><p>These Terms are governed by the laws of the Republic of T&uuml;rkiye, and the courts of T&uuml;rkiye have
+jurisdiction. If you are a consumer living elsewhere, this does not take away the protection of the mandatory
+laws of your country, and you may bring proceedings there.</p></section>
+  <section><h2><span class="num">12</span>Contact Us</h2><p>Questions about these Terms or a removed score:</p>
+<div class="contact"><a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></div></section>
+</main>
+<div class="wrap">
+  <footer class="site">
+    <span>&copy; 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> &middot; <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
+    <span><a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="terms-of-service.html">Terms of Service</a></span>
+  </footer>
+</div>
+</body>
+</html>

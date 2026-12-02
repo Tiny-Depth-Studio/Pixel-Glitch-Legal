@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Pixel Glitch - Incremental pixel destruction</title>
+<meta name="description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta property="og:title" content="Pixel Glitch - Incremental pixel destruction">
+<meta property="og:description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta property="og:image" content="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/assets/header.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+:root {
+  --bg: #050b08;
+  --bg-elevated: #0a140f;
+  --bg-card: #0c1912;
+  --text: #d8f5e2;
+  --text-dim: #8fb89d;
+  --text-faint: #5d7f69;
+  --accent: #3dff7a;
+  --accent-strong: #7dffa6;
+  --agent: #ff4d6d;
+  --amber: #ffb347;
+  --border: #1c3a28;
+  --border-soft: #12261a;
+  --mono: "Cascadia Mono", "SF Mono", "JetBrains Mono", Menlo, Consolas, ui-monospace, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #eef5f0;
+    --bg-elevated: #e2ece5;
+    --bg-card: #f6fbf8;
+    --text: #0f2418;
+    --text-dim: #3f5d4a;
+    --text-faint: #6b8574;
+    --accent: #0e8a3c;
+    --accent-strong: #0a6b2e;
+    --agent: #c4243f;
+    --amber: #a85d00;
+    --border: #c3d6c9;
+    --border-soft: #d6e4da;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--accent); color: #04110a; }
+a { color: var(--accent-strong); text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--accent-strong) 40%, transparent); }
+a:hover { text-decoration-color: var(--accent-strong); }
+a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+img { max-width: 100%; height: auto; }
+.wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
+.narrow { max-width: 760px; }
+.kicker {
+  display: inline-block;
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.74rem;
+  color: var(--accent);
+  margin-bottom: 0.7rem;
+  text-decoration: none;
+}
+h1, h2, h3 { font-family: var(--mono); line-height: 1.15; letter-spacing: 0.01em; text-wrap: balance; }
+h2 { font-size: clamp(1.5rem, 3.4vw, 2rem); margin: 0 0 0.6rem; }
+h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
+
+.topbar {
+  position: sticky; top: 0; z-index: 10;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-soft);
+}
+.topbar-inner { display: flex; align-items: center; gap: 1.2rem; max-width: 1120px; margin: 0 auto; padding: 0.7rem 1.5rem; }
+.brand { font-family: var(--mono); font-weight: 700; color: var(--text); text-decoration: none; letter-spacing: 0.06em; }
+.brand span { color: var(--accent); }
+.topbar nav { display: flex; gap: 1.1rem; margin-left: auto; flex-wrap: wrap; }
+.topbar nav a { color: var(--text-dim); text-decoration: none; font-size: 0.9rem; }
+.topbar nav a:hover { color: var(--accent-strong); }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-family: var(--mono); font-weight: 700; font-size: 0.95rem; letter-spacing: 0.04em;
+  padding: 0.8rem 1.3rem; border-radius: 4px; text-decoration: none;
+  background: var(--accent); color: #04110a; border: 1px solid var(--accent);
+  box-shadow: 0 0 0 0 transparent, 0 0 24px color-mix(in srgb, var(--accent) 28%, transparent);
+}
+.btn:hover { background: var(--accent-strong); }
+.btn.ghost { background: transparent; color: var(--accent-strong); border-color: var(--border); box-shadow: none; }
+.btn.ghost:hover { border-color: var(--accent); }
+.btn.muted { background: var(--bg-card); color: var(--text-dim); border-color: var(--border); box-shadow: none; cursor: default; }
+
+.hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--border-soft); }
+.hero-bg {
+  position: absolute; inset: 0; background-size: cover; background-position: center;
+  opacity: 0.38; filter: saturate(1.1);
+}
+.hero::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    repeating-linear-gradient(0deg, rgba(0,0,0,0.18) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, transparent 40%, var(--bg) 100%);
+}
+.hero .wrap { position: relative; z-index: 1; padding-top: clamp(3rem, 8vw, 6rem); padding-bottom: clamp(3rem, 7vw, 5rem); }
+.hero-logo { display: block; width: min(560px, 90%); margin: 0 0 1.4rem -0.6rem; image-rendering: pixelated; }
+.hero h1.title { font-size: clamp(2.4rem, 7vw, 4rem); margin: 0 0 1rem; color: var(--accent); }
+.lede { font-size: clamp(1.05rem, 2vw, 1.25rem); max-width: 640px; color: var(--text); margin: 0 0 1.8rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-bottom: 1.6rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.chip {
+  font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.05em;
+  padding: 0.25rem 0.6rem; border: 1px solid var(--border); border-radius: 3px; color: var(--text-dim);
+  background: color-mix(in srgb, var(--bg-card) 80%, transparent);
+}
+.chip.hot { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); }
+
+.block { padding: clamp(3rem, 7vw, 5rem) 0; border-bottom: 1px solid var(--border-soft); }
+.block-head { max-width: 720px; margin-bottom: 2rem; }
+.dek { color: var(--text-dim); margin: 0; }
+
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
+.feature { background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 6px; padding: 1.2rem 1.3rem; }
+.feature h3 { color: var(--accent-strong); }
+.feature p { margin: 0; color: var(--text-dim); font-size: 0.96rem; }
+.feature.agent h3 { color: var(--agent); }
+.feature.amber h3 { color: var(--amber); }
+
+.media-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.9rem; }
+.shot { display: block; border: 1px solid var(--border); border-radius: 4px; overflow: hidden; background: #000; line-height: 0; }
+.shot img { width: 100%; transition: transform 0.25s ease; }
+.shot:hover img { transform: scale(1.03); }
+
+.lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0.6rem; }
+.lang-card {
+  display: flex; align-items: center; gap: 0.7rem; padding: 0.7rem 0.9rem;
+  background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 4px;
+  text-decoration: none; color: var(--text);
+}
+.lang-card:hover { border-color: var(--accent); }
+.lang-code {
+  font-family: var(--mono); font-size: 0.72rem; font-weight: 700; color: #04110a; background: var(--accent);
+  padding: 0.15rem 0.35rem; border-radius: 2px; min-width: 3.2rem; text-align: center; text-transform: uppercase;
+}
+.legal-row { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+
+footer.site {
+  display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between;
+  padding: 2rem 0 3rem; color: var(--text-faint); font-size: 0.86rem;
+}
+footer.site a { color: var(--text-dim); }
+
+.doc { padding: clamp(2rem, 5vw, 3.5rem) 0 2rem; }
+.doc h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); margin: 0 0 0.4rem; color: var(--accent); }
+.doc .updated { font-family: var(--mono); font-size: 0.82rem; color: var(--text-faint); margin: 0 0 2rem; }
+.doc .intro {
+  color: var(--text-dim); padding: 1rem 1.2rem; background: var(--bg-card);
+  border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; margin: 0 0 2.4rem;
+}
+.doc section { margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border-soft); }
+.doc section:last-of-type { border-bottom: none; }
+.doc h2 { font-size: 1.35rem; display: flex; gap: 0.7rem; align-items: baseline; color: var(--text); margin-bottom: 1.2rem; }
+.doc h2 .num { color: var(--accent); font-size: 0.85rem; font-weight: 400; }
+.doc p { margin: 0 0 0.9rem; }
+.doc ul { margin: 0.5rem 0 0.9rem; padding-left: 1.3rem; }
+.doc li { margin-bottom: 0.45rem; }
+.doc strong { color: var(--accent-strong); font-weight: 600; }
+.contact {
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.2rem;
+  font-family: var(--mono);
+}
+
+.guide-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 2.4rem; }
+.guide-nav a {
+  font-family: var(--mono); font-size: 0.8rem; text-decoration: none; letter-spacing: 0.05em;
+  padding: 0.3rem 0.7rem; border: 1px solid var(--border); border-radius: 3px; color: var(--text-dim);
+}
+.guide-nav a:hover { color: var(--accent-strong); border-color: var(--accent); }
+.topic { margin-bottom: 1.6rem; }
+.topic h3 { color: var(--accent-strong); font-size: 1.1rem; }
+.topic p { margin: 0 0 0.5rem; }
+dl.entries { display: grid; grid-template-columns: minmax(150px, max-content) 1fr; gap: 0.55rem 1.4rem; margin: 0; }
+dl.entries dt { font-family: var(--mono); font-weight: 700; color: var(--accent-strong); }
+dl.entries.agents dt { color: var(--agent); }
+dl.entries.source dt { color: var(--amber); }
+dl.entries dd { margin: 0; color: var(--text-dim); }
+.achievements { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0.6rem; }
+.achievement {
+  display: flex; gap: 0.8rem; align-items: center; padding: 0.6rem 0.8rem;
+  background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 4px;
+}
+.achievement img { width: 48px; height: 48px; image-rendering: pixelated; border-radius: 3px; flex: none; }
+.achievement strong { display: block; font-family: var(--mono); font-size: 0.92rem; color: var(--text); }
+.achievement span { color: var(--text-dim); font-size: 0.88rem; }
+.boards { margin: 0; padding-left: 1.2rem; }
+.sources { color: var(--text-faint); font-size: 0.85rem; margin-top: 2.4rem; }
+
+[dir="rtl"] .doc .intro { border-left: none; border-right: 3px solid var(--accent); border-radius: 6px 0 0 6px; }
+[dir="rtl"] .topbar nav { margin-left: 0; margin-right: auto; }
+
+@media (max-width: 640px) {
+  .topbar nav { display: none; }
+  dl.entries { grid-template-columns: 1fr; gap: 0.1rem; }
+  dl.entries dd { margin-bottom: 0.7rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .shot img { transition: none; }
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">PIXEL<span>_</span>GLITCH</a>
+    <nav aria-label="Sections"><a href="#features">Features</a><a href="#media">Screenshots</a><a href="#guide">Guide</a><a href="#legal">Legal</a></nav>
+  </div>
+</div>
+<header class="hero" id="top">
+  <div class="hero-bg" style="background-image:url('assets/hero.jpg')" role="presentation"></div>
+  <div class="wrap">
+    <a class="kicker" href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a>
+    <h1><img class="hero-logo" src="assets/logo.png" alt="Pixel Glitch" width="1220" height="584"></h1>
+    <p class="lede">Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.</p>
+    <div class="actions">
+      <a class="btn" href="https://store.steampowered.com/app/5792760/">Wishlist on Steam</a>
+      <a class="btn ghost" href="#guide">Read the player guide</a>
+    </div>
+    <div class="chips"><span class="chip hot">Windows</span><span class="chip ">Steam Deck</span><span class="chip ">Full controller support</span><span class="chip ">31 languages</span><span class="chip ">34 achievements</span><span class="chip ">Steam Cloud</span></div>
+  </div>
+</header>
+<main>
+  <section class="block" id="features">
+    <div class="wrap">
+      <div class="block-head">
+        <span class="kicker">The breach</span>
+        <h2>A perfect simulation. Then you fire.</h2>
+        <p class="dek">An incremental pixel-destruction game where the city breaks cell by cell, and the system
+        sends programs to stop you.</p>
+      </div>
+      <div class="features">
+      <div class="feature "><h3>Break a city cell by cell</h3><p>Click or hold to fire volleys of bouncing packets. Every cell they hit turns into glowing code and dissolves into BIT.</p></div>
+      <div class="feature agent"><h3>The system fights back</h3><p>17 agent types patch your damage, eat your packets, wall off the city and steal your BIT, plus elite variants with armor, shields, regeneration and teleporting.</p></div>
+      <div class="feature "><h3>Guardians and 100 layers</h3><p>Every layer ends with a guardian boss. Break it and the whole layer melts into the next one, with new materials, agents and zones.</p></div>
+      <div class="feature amber"><h3>Exploits, not just numbers</h3><p>Worms, Fork Bombs, Chain Lightning, DDoS Rain, Laser Lines, Daemon Turrets and Black Holes change how your attack works.</p></div>
+      <div class="feature amber"><h3>Reboot and come back stronger</h3><p>Trade a run for Source, buy permanent upgrades, pick passives and grow a Fragment skill tree.</p></div>
+      <div class="feature "><h3>Idle friendly</h3><p>Backdoor auto injection, automation and offline earnings keep the breach going while you watch or step away.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="block" id="media">
+    <div class="wrap">
+      <div class="block-head">
+        <span class="kicker">Gallery</span>
+        <h2>Inside the simulation</h2>
+        <p class="dek">10 screenshots from the game. Select one for the full 1920&times;1080 image.</p>
+      </div>
+      <div class="media-grid">
+      <a class="shot" href="assets/shots/01_spread_hud.jpg"><img src="assets/shots/01_spread_hud_thumb.jpg" alt="Exploit packets spreading through the pixel city" width="640" height="360" loading="lazy"></a>
+      <a class="shot" href="assets/shots/02_swarm_hud.jpg"><img src="assets/shots/02_swarm_hud_thumb.jpg" alt="An agent swarm fighting back" width="640" height="360" loading="lazy"></a>
+      <a class="shot" href="assets/shots/03_boss_hud.jpg"><img src="assets/shots/03_boss_hud_thumb.jpg" alt="A layer guardian with its shield orbs" width="640" height="360" loading="lazy"></a>
+      <a class="shot" href="assets/shots/04_exploits_hud.jpg"><img src="assets/shots/04_exploits_hud_thumb.jpg" alt="Special exploits tearing through a sector" width="640" height="360" loading="lazy"></a>
+      <a class="shot" href="assets/shots/05_swarm_zoom.jpg"><img src="assets/shots/05_swarm_zoom_thumb.jpg" alt="Agents up close" width="640" height="360" loading="lazy"></a>
+      <a class="shot" href="assets/shots/06_overrun_hud.jpg"><img src="assets/shots/06_overrun_hud_thumb.jpg" alt="The city overrun by agents" width="640" height="360" loading="lazy"></a>
+      <a class="shot" href="assets/shots/07_layer_32_hud.jpg"><img src="assets/shots/07_layer_32_hud_thumb.jpg" alt="Layer 32" width="640" height="360" loading="lazy"></a>
+      <a class="shot" href="assets/shots/08_layer_10_hud.jpg"><img src="assets/shots/08_layer_10_hud_thumb.jpg" alt="Layer 10" width="640" height="360" loading="lazy"></a>
+      <a class="shot" href="assets/shots/09_melt.jpg"><img src="assets/shots/09_melt_thumb.jpg" alt="A cleared layer melting into the next" width="640" height="360" loading="lazy"></a>
+      <a class="shot" href="assets/shots/10_early_hud.jpg"><img src="assets/shots/10_early_hud_thumb.jpg" alt="The first sector of a new run" width="640" height="360" loading="lazy"></a>
+      </div>
+    </div>
+  </section>
+  <section class="block" id="guide">
+    <div class="wrap">
+      <div class="block-head">
+        <span class="kicker">31 languages</span>
+        <h2>Player guide</h2>
+        <p class="dek">How to play, every agent, exploit and upgrade, the Reboot loop, achievements and
+        leaderboards. Each page uses the game's own text for that language, so names match what you see in the
+        game. Pick yours:</p>
+      </div>
+      <div class="lang-grid">
+      <a class="lang-card" href="player_guide_en.html" hreflang="en" lang="en"><span class="lang-code">en</span><span>English</span></a>
+      <a class="lang-card" href="player_guide_id.html" hreflang="id" lang="id"><span class="lang-code">id</span><span>Bahasa Indonesia</span></a>
+      <a class="lang-card" href="player_guide_ms.html" hreflang="ms" lang="ms"><span class="lang-code">ms</span><span>Bahasa Melayu</span></a>
+      <a class="lang-card" href="player_guide_da.html" hreflang="da" lang="da"><span class="lang-code">da</span><span>Dansk</span></a>
+      <a class="lang-card" href="player_guide_de.html" hreflang="de" lang="de"><span class="lang-code">de</span><span>Deutsch</span></a>
+      <a class="lang-card" href="player_guide_es.html" hreflang="es" lang="es"><span class="lang-code">es</span><span>Español</span></a>
+      <a class="lang-card" href="player_guide_es_419.html" hreflang="es-419" lang="es-419"><span class="lang-code">es-419</span><span>Español (Latinoamérica)</span></a>
+      <a class="lang-card" href="player_guide_fr.html" hreflang="fr" lang="fr"><span class="lang-code">fr</span><span>Français</span></a>
+      <a class="lang-card" href="player_guide_it.html" hreflang="it" lang="it"><span class="lang-code">it</span><span>Italiano</span></a>
+      <a class="lang-card" href="player_guide_hu.html" hreflang="hu" lang="hu"><span class="lang-code">hu</span><span>Magyar</span></a>
+      <a class="lang-card" href="player_guide_nl.html" hreflang="nl" lang="nl"><span class="lang-code">nl</span><span>Nederlands</span></a>
+      <a class="lang-card" href="player_guide_no.html" hreflang="nb" lang="nb"><span class="lang-code">nb</span><span>Norsk</span></a>
+      <a class="lang-card" href="player_guide_pl.html" hreflang="pl" lang="pl"><span class="lang-code">pl</span><span>Polski</span></a>
+      <a class="lang-card" href="player_guide_pt.html" hreflang="pt-PT" lang="pt-PT"><span class="lang-code">pt-PT</span><span>Português</span></a>
+      <a class="lang-card" href="player_guide_pt_br.html" hreflang="pt-BR" lang="pt-BR"><span class="lang-code">pt-BR</span><span>Português (Brasil)</span></a>
+      <a class="lang-card" href="player_guide_ro.html" hreflang="ro" lang="ro"><span class="lang-code">ro</span><span>Română</span></a>
+      <a class="lang-card" href="player_guide_fi.html" hreflang="fi" lang="fi"><span class="lang-code">fi</span><span>Suomi</span></a>
+      <a class="lang-card" href="player_guide_sv.html" hreflang="sv" lang="sv"><span class="lang-code">sv</span><span>Svenska</span></a>
+      <a class="lang-card" href="player_guide_vi.html" hreflang="vi" lang="vi"><span class="lang-code">vi</span><span>Tiếng Việt</span></a>
+      <a class="lang-card" href="player_guide_tr.html" hreflang="tr" lang="tr"><span class="lang-code">tr</span><span>Türkçe</span></a>
+      <a class="lang-card" href="player_guide_cs.html" hreflang="cs" lang="cs"><span class="lang-code">cs</span><span>Čeština</span></a>
+      <a class="lang-card" href="player_guide_el.html" hreflang="el" lang="el"><span class="lang-code">el</span><span>Ελληνικά</span></a>
+      <a class="lang-card" href="player_guide_bg.html" hreflang="bg" lang="bg"><span class="lang-code">bg</span><span>Български</span></a>
+      <a class="lang-card" href="player_guide_ru.html" hreflang="ru" lang="ru"><span class="lang-code">ru</span><span>Русский</span></a>
+      <a class="lang-card" href="player_guide_uk.html" hreflang="uk" lang="uk"><span class="lang-code">uk</span><span>Українська</span></a>
+      <a class="lang-card" href="player_guide_ar.html" hreflang="ar" lang="ar" dir="rtl"><span class="lang-code">ar</span><span>العربية</span></a>
+      <a class="lang-card" href="player_guide_th.html" hreflang="th" lang="th"><span class="lang-code">th</span><span>ไทย</span></a>
+      <a class="lang-card" href="player_guide_ja.html" hreflang="ja" lang="ja"><span class="lang-code">ja</span><span>日本語</span></a>
+      <a class="lang-card" href="player_guide_zh_hans.html" hreflang="zh-Hans" lang="zh-Hans"><span class="lang-code">zh-Hans</span><span>简体中文</span></a>
+      <a class="lang-card" href="player_guide_zh_hant.html" hreflang="zh-Hant" lang="zh-Hant"><span class="lang-code">zh-Hant</span><span>繁體中文</span></a>
+      <a class="lang-card" href="player_guide_ko.html" hreflang="ko" lang="ko"><span class="lang-code">ko</span><span>한국어</span></a>
+      </div>
+    </div>
+  </section>
+  <section class="block" id="legal">
+    <div class="wrap">
+      <div class="block-head">
+        <span class="kicker">Legal &amp; support</span>
+        <h2>The small print</h2>
+        <p class="dek">What data the game handles, the rules for playing it, and how to reach us.</p>
+      </div>
+      <div class="legal-row">
+        <a class="btn ghost" href="privacy-policy.html">Privacy Policy</a>
+        <a class="btn ghost" href="terms-of-service.html">Terms of Service</a>
+        <a class="btn ghost" href="mailto:tinydepthstudio@gmail.com">Email support</a> <a class="btn ghost" href="https://steamcommunity.com/app/5792760/discussions/">Steam discussions</a>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="wrap">
+  <footer class="site">
+    <span>&copy; 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> &middot; <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
+    <span><a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="terms-of-service.html">Terms of Service</a></span>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Pixel Glitch - PODRĘCZNIK</title>
+<meta name="description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta property="og:title" content="Pixel Glitch - PODRĘCZNIK">
+<meta property="og:description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta property="og:image" content="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/assets/header.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="en" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_en.html">
+<link rel="alternate" hreflang="tr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_tr.html">
+<link rel="alternate" hreflang="fr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_fr.html">
+<link rel="alternate" hreflang="it" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_it.html">
+<link rel="alternate" hreflang="de" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_de.html">
+<link rel="alternate" hreflang="es" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_es.html">
+<link rel="alternate" hreflang="es-419" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_es_419.html">
+<link rel="alternate" hreflang="pt-PT" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_pt.html">
+<link rel="alternate" hreflang="pt-BR" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_pt_br.html">
+<link rel="alternate" hreflang="nl" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_nl.html">
+<link rel="alternate" hreflang="da" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_da.html">
+<link rel="alternate" hreflang="nb" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_no.html">
+<link rel="alternate" hreflang="sv" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_sv.html">
+<link rel="alternate" hreflang="fi" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_fi.html">
+<link rel="alternate" hreflang="pl" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_pl.html">
+<link rel="alternate" hreflang="cs" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_cs.html">
+<link rel="alternate" hreflang="hu" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_hu.html">
+<link rel="alternate" hreflang="ro" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ro.html">
+<link rel="alternate" hreflang="bg" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_bg.html">
+<link rel="alternate" hreflang="el" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_el.html">
+<link rel="alternate" hreflang="ru" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ru.html">
+<link rel="alternate" hreflang="uk" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_uk.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_zh_hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_zh_hant.html">
+<link rel="alternate" hreflang="ja" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ja.html">
+<link rel="alternate" hreflang="ko" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ko.html">
+<link rel="alternate" hreflang="th" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_th.html">
+<link rel="alternate" hreflang="vi" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_vi.html">
+<link rel="alternate" hreflang="id" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_id.html">
+<link rel="alternate" hreflang="ms" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ms.html">
+<link rel="alternate" hreflang="ar" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ar.html">
+<style>
+:root {
+  --bg: #050b08;
+  --bg-elevated: #0a140f;
+  --bg-card: #0c1912;
+  --text: #d8f5e2;
+  --text-dim: #8fb89d;
+  --text-faint: #5d7f69;
+  --accent: #3dff7a;
+  --accent-strong: #7dffa6;
+  --agent: #ff4d6d;
+  --amber: #ffb347;
+  --border: #1c3a28;
+  --border-soft: #12261a;
+  --mono: "Cascadia Mono", "SF Mono", "JetBrains Mono", Menlo, Consolas, ui-monospace, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #eef5f0;
+    --bg-elevated: #e2ece5;
+    --bg-card: #f6fbf8;
+    --text: #0f2418;
+    --text-dim: #3f5d4a;
+    --text-faint: #6b8574;
+    --accent: #0e8a3c;
+    --accent-strong: #0a6b2e;
+    --agent: #c4243f;
+    --amber: #a85d00;
+    --border: #c3d6c9;
+    --border-soft: #d6e4da;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--accent); color: #04110a; }
+a { color: var(--accent-strong); text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--accent-strong) 40%, transparent); }
+a:hover { text-decoration-color: var(--accent-strong); }
+a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+img { max-width: 100%; height: auto; }
+.wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
+.narrow { max-width: 760px; }
+.kicker {
+  display: inline-block;
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.74rem;
+  color: var(--accent);
+  margin-bottom: 0.7rem;
+  text-decoration: none;
+}
+h1, h2, h3 { font-family: var(--mono); line-height: 1.15; letter-spacing: 0.01em; text-wrap: balance; }
+h2 { font-size: clamp(1.5rem, 3.4vw, 2rem); margin: 0 0 0.6rem; }
+h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
+
+.topbar {
+  position: sticky; top: 0; z-index: 10;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-soft);
+}
+.topbar-inner { display: flex; align-items: center; gap: 1.2rem; max-width: 1120px; margin: 0 auto; padding: 0.7rem 1.5rem; }
+.brand { font-family: var(--mono); font-weight: 700; color: var(--text); text-decoration: none; letter-spacing: 0.06em; }
+.brand span { color: var(--accent); }
+.topbar nav { display: flex; gap: 1.1rem; margin-left: auto; flex-wrap: wrap; }
+.topbar nav a { color: var(--text-dim); text-decoration: none; font-size: 0.9rem; }
+.topbar nav a:hover { color: var(--accent-strong); }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-family: var(--mono); font-weight: 700; font-size: 0.95rem; letter-spacing: 0.04em;
+  padding: 0.8rem 1.3rem; border-radius: 4px; text-decoration: none;
+  background: var(--accent); color: #04110a; border: 1px solid var(--accent);
+  box-shadow: 0 0 0 0 transparent, 0 0 24px color-mix(in srgb, var(--accent) 28%, transparent);
+}
+.btn:hover { background: var(--accent-strong); }
+.btn.ghost { background: transparent; color: var(--accent-strong); border-color: var(--border); box-shadow: none; }
+.btn.ghost:hover { border-color: var(--accent); }
+.btn.muted { background: var(--bg-card); color: var(--text-dim); border-color: var(--border); box-shadow: none; cursor: default; }
+
+.hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--border-soft); }
+.hero-bg {
+  position: absolute; inset: 0; background-size: cover; background-position: center;
+  opacity: 0.38; filter: saturate(1.1);
+}
+.hero::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    repeating-linear-gradient(0deg, rgba(0,0,0,0.18) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, transparent 40%, var(--bg) 100%);
+}
+.hero .wrap { position: relative; z-index: 1; padding-top: clamp(3rem, 8vw, 6rem); padding-bottom: clamp(3rem, 7vw, 5rem); }
+.hero-logo { display: block; width: min(560px, 90%); margin: 0 0 1.4rem -0.6rem; image-rendering: pixelated; }
+.hero h1.title { font-size: clamp(2.4rem, 7vw, 4rem); margin: 0 0 1rem; color: var(--accent); }
+.lede { font-size: clamp(1.05rem, 2vw, 1.25rem); max-width: 640px; color: var(--text); margin: 0 0 1.8rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-bottom: 1.6rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.chip {
+  font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.05em;
+  padding: 0.25rem 0.6rem; border: 1px solid var(--border); border-radius: 3px; color: var(--text-dim);
+  background: color-mix(in srgb, var(--bg-card) 80%, transparent);
+}
+.chip.hot { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); }
+
+.block { padding: clamp(3rem, 7vw, 5rem) 0; border-bottom: 1px solid var(--border-soft); }
+.block-head { max-width: 720px; margin-bottom: 2rem; }
+.dek { color: var(--text-dim); margin: 0; }
+
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
+.feature { background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 6px; padding: 1.2rem 1.3rem; }
+.feature h3 { color: var(--accent-strong); }
+.feature p { margin: 0; color: var(--text-dim); font-size: 0.96rem; }
+.feature.agent h3 { color: var(--agent); }
+.feature.amber h3 { color: var(--amber); }
+
+.media-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.9rem; }
+.shot { display: block; border: 1px solid var(--border); border-radius: 4px; overflow: hidden; background: #000; line-height: 0; }
+.shot img { width: 100%; transition: transform 0.25s ease; }
+.shot:hover img { transform: scale(1.03); }
+
+.lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0.6rem; }
+.lang-card {
+  display: flex; align-items: center; gap: 0.7rem; padding: 0.7rem 0.9rem;
+  background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 4px;
+  text-decoration: none; color: var(--text);
+}
+.lang-card:hover { border-color: var(--accent); }
+.lang-code {
+  font-family: var(--mono); font-size: 0.72rem; font-weight: 700; color: #04110a; background: var(--accent);
+  padding: 0.15rem 0.35rem; border-radius: 2px; min-width: 3.2rem; text-align: center; text-transform: uppercase;
+}
+.legal-row { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+
+footer.site {
+  display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between;
+  padding: 2rem 0 3rem; color: var(--text-faint); font-size: 0.86rem;
+}
+footer.site a { color: var(--text-dim); }
+
+.doc { padding: clamp(2rem, 5vw, 3.5rem) 0 2rem; }
+.doc h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); margin: 0 0 0.4rem; color: var(--accent); }
+.doc .updated { font-family: var(--mono); font-size: 0.82rem; color: var(--text-faint); margin: 0 0 2rem; }
+.doc .intro {
+  color: var(--text-dim); padding: 1rem 1.2rem; background: var(--bg-card);
+  border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; margin: 0 0 2.4rem;
+}
+.doc section { margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border-soft); }
+.doc section:last-of-type { border-bottom: none; }
+.doc h2 { font-size: 1.35rem; display: flex; gap: 0.7rem; align-items: baseline; color: var(--text); margin-bottom: 1.2rem; }
+.doc h2 .num { color: var(--accent); font-size: 0.85rem; font-weight: 400; }
+.doc p { margin: 0 0 0.9rem; }
+.doc ul { margin: 0.5rem 0 0.9rem; padding-left: 1.3rem; }
+.doc li { margin-bottom: 0.45rem; }
+.doc strong { color: var(--accent-strong); font-weight: 600; }
+.contact {
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.2rem;
+  font-family: var(--mono);
+}
+
+.guide-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 2.4rem; }
+.guide-nav a {
+  font-family: var(--mono); font-size: 0.8rem; text-decoration: none; letter-spacing: 0.05em;
+  padding: 0.3rem 0.7rem; border: 1px solid var(--border); border-radius: 3px; color: var(--text-dim);
+}
+.guide-nav a:hover { color: var(--accent-strong); border-color: var(--accent); }
+.topic { margin-bottom: 1.6rem; }
+.topic h3 { color: var(--accent-strong); font-size: 1.1rem; }
+.topic p { margin: 0 0 0.5rem; }
+dl.entries { display: grid; grid-template-columns: minmax(150px, max-content) 1fr; gap: 0.55rem 1.4rem; margin: 0; }
+dl.entries dt { font-family: var(--mono); font-weight: 700; color: var(--accent-strong); }
+dl.entries.agents dt { color: var(--agent); }
+dl.entries.source dt { color: var(--amber); }
+dl.entries dd { margin: 0; color: var(--text-dim); }
+.achievements { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0.6rem; }
+.achievement {
+  display: flex; gap: 0.8rem; align-items: center; padding: 0.6rem 0.8rem;
+  background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 4px;
+}
+.achievement img { width: 48px; height: 48px; image-rendering: pixelated; border-radius: 3px; flex: none; }
+.achievement strong { display: block; font-family: var(--mono); font-size: 0.92rem; color: var(--text); }
+.achievement span { color: var(--text-dim); font-size: 0.88rem; }
+.boards { margin: 0; padding-left: 1.2rem; }
+.sources { color: var(--text-faint); font-size: 0.85rem; margin-top: 2.4rem; }
+
+[dir="rtl"] .doc .intro { border-left: none; border-right: 3px solid var(--accent); border-radius: 6px 0 0 6px; }
+[dir="rtl"] .topbar nav { margin-left: 0; margin-right: auto; }
+
+@media (max-width: 640px) {
+  .topbar nav { display: none; }
+  dl.entries { grid-template-columns: 1fr; gap: 0.1rem; }
+  dl.entries dd { margin-bottom: 0.7rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .shot img { transition: none; }
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">PIXEL<span>_</span>GLITCH</a>
+    <nav aria-label="Sections"><a href="index.html">Home</a></nav>
+  </div>
+</div>
+<main class="wrap narrow doc">
+  <a class="kicker" href="index.html">&larr; Pixel Glitch</a>
+  <h1>Pixel Glitch &middot; PODRĘCZNIK</h1>
+  <nav class="guide-nav" aria-label="PODRĘCZNIK"><a href="#howto">PORADNIK</a><a href="#agents">AGENCI</a><a href="#elites">ELITA</a><a href="#exploits">EXPLOITY</a><a href="#upgrades">ULEPSZENIA</a><a href="#source">ŹRÓDŁO</a><a href="#achievements">OSIĄGNIĘCIA</a><a href="#leaderboards">RANKINGI</a></nav>
+  <section id="howto">
+    <h2>PORADNIK</h2>
+    <div class="topic" id="topic-basics"><h3>Pakiety i BIT</h3><p>Kliknij lub przytrzymaj na mieście, aby wystrzeliwać salwy pakietów z exploitami.</p><p>Pakiety odbijają się między budynkami i uszkadzają każdą komórkę, w którą trafią.</p><p>Zniszczona komórka zamienia się w glif i rozpuszcza w BIT, walutę przebiegu.</p><p>Stałe pakiety odbijają się samodzielnie, więc miasto kruszy się nawet wtedy, gdy tylko patrzysz.</p></div>
+    <div class="topic" id="topic-bandwidth"><h3>Przepustowość</h3><p>Każda wystrzelona salwa zużywa jeden ładunek przepustowości, pokazywany pomarańczowymi kropkami na górnym pasku.</p><p>Ładunki odnawiają się z czasem. Gdy się skończą, kliknięcia niczego nie wystrzeliwują, dopóki ładunek nie wróci.</p><p>Ulepszenie Przepustowość dodaje ładunki i szybciej je odnawia.</p></div>
+    <div class="topic" id="topic-upgrades"><h3>Ulepszenia</h3><p>Wydawaj BIT na karcie ULEPSZENIA. Każdy zakup podnosi poziom ulepszenia i jego następną cenę.</p><p>Nowe ulepszenia pojawiają się, gdy docierasz do głębszych sektorów.</p><p>Ulepszenia przebiegu resetują się przy Restarcie.</p></div>
+    <div class="topic" id="topic-corruption"><h3>Skażenie i sektory</h3><p>Pasek skażenia pokazuje, jaka część bieżącego sektora jest już zniszczona.</p><p>Przepchnij go za złoty znacznik, aby przełamać sektor i przejść do następnego.</p><p>Dalsze sektory są większe i zbudowane z twardszych materiałów, ale dają więcej BIT.</p></div>
+    <div class="topic" id="topic-combo"><h3>Kombo</h3><p>Zawalanie wielu komórek w krótkim odstępie czasu buduje mnożnik kombo dla twojego dochodu BIT.</p><p>Mnożnik słabnie, gdy niszczenie zwalnia.</p><p>Ulepszenie Silnik komb wzmacnia mnożnik.</p></div>
+    <div class="topic" id="topic-materials"><h3>Materiały i pancerz</h3><p>Budynki są zbudowane z różnych materiałów. Twardsze wymagają więcej trafień i dają więcej BIT.</p><p>Opancerzone materiały ignorują słabe pakiety: zwiększ obrażenia Payload lub kup Przebicie pancerza, aby się przez nie przebić.</p><p>Generatory tarcz chronią okoliczne budynki, więc najpierw zniszcz generator.</p><ul><li>OPANCERZONE ŚCIANY · bardzo wytrzymałe przeszkody</li><li>LUSTRZANE ŚCIANY · niezniszczalne, odbijają pakiety</li><li>REGENERUJĄCE BUDYNKI · zawalone części wracają raz</li><li>GENERATORY TARCZ · najpierw zniszcz generator</li></ul></div>
+    <div class="topic" id="topic-agents"><h3>Agenci</h3><p>Programy agentów bronią miasta. Jedne łatają zniszczone komórki, inne polują na twoje pakiety lub je blokują.</p><p>Trafiaj agenta pakietami, aby go zniszczyć i zgarnąć nagrodę w BIT.</p><p>Każdy nowy typ agenta jest ogłaszany banerem, gdy pojawi się po raz pierwszy.</p><p>Licznik na górnym pasku pokazuje, ilu agentów jest aktywnych.</p></div>
+    <div class="topic" id="topic-reboot"><h3>Restart</h3><p>Gdy zejdziesz wystarczająco głęboko, karta ŹRÓDŁO pozwoli ci wykonać Restart.</p><p>Restart kończy przebieg: BIT i ulepszenia przebiegu się resetują, a zarobki z przebiegu zamieniają się w Źródło.</p><p>Im więcej zarobisz w trakcie przebiegu, tym więcej Źródła dostaniesz.</p></div>
+    <div class="topic" id="topic-viruses"><h3>Specjalne exploity</h3><p>Głębsze sektory odsłaniają specjalne exploity na karcie ULEPSZENIA.</p><p>Zamiast wzmacniać pakiety, dają nowe sposoby ataku: reakcje łańcuchowe, dzielące się pakiety, bomby, pioruny i nie tylko.</p><p>Łącz je z ulepszeniami pakietów, aby szybciej przełamywać sektory.</p></div>
+    <div class="topic" id="topic-guardian"><h3>Strażnicy</h3><p>Przełamanie ostatniego sektora warstwy przywołuje jej strażnika, bossa z własnymi umiejętnościami.</p><p>Dopóki wokół strażnika krążą kule tarczy, nie otrzymuje on obrażeń: najpierw zniszcz kule.</p><p>Pokonaj strażnika, aby ukończyć warstwę.</p></div>
+    <div class="topic" id="topic-layers"><h3>Warstwy</h3><p>Każda warstwa to nowe proceduralne miasto z własnymi strefami i kolorami.</p><p>Ukończenie warstwy roztapia miasto w kolejną, głębszą warstwę.</p><p>Głębsze warstwy dają więcej BIT, ale przynoszą twardsze materiały i silniejszych agentów.</p></div>
+    <div class="topic" id="topic-elites"><h3>Elitarni agenci</h3><p>Głębsze warstwy wysyłają elitarnych agentów z dodatkowymi umiejętnościami, takimi jak pancerz, regeneracja, tarcze czy teleportacja.</p><p>Ich nazwa wymienia ich umiejętności. Skup na nich ogień, zanim cofną twoją pracę.</p></div>
+    <div class="topic" id="topic-source"><h3>Źródło</h3><p>Za Źródło kupujesz stałe ulepszenia na karcie ŹRÓDŁO. Przetrwają one każdy Restart.</p><p>Źródło zwiększa też twój dochód BIT.</p></div>
+    <div class="topic" id="topic-offline"><h3>Zarobki offline</h3><p>Gdy gra jest zamknięta, z miasta wciąż wycieka BIT.</p><p>Gdy wrócisz po jakimś czasie, będzie na ciebie czekać część twojego dochodu.</p></div>
+    <div class="topic" id="topic-controls"><h3>Skróty klawiszowe</h3><p>Większość paneli i kart można też otworzyć z klawiatury. Naciśnij ten sam klawisz ponownie, aby zamknąć panel.</p><p>Esc zamyka panel na wierzchu.</p><p>Skróty nie działają, gdy piszesz w polu tekstowym.</p></div>
+  </section>
+  <section id="agents">
+    <h2>AGENCI</h2>
+    <dl class="entries agents">
+      <dt>SENTINEL</dt><dd>łata skażenie, kasuje pakiety wiązką</dd>
+      <dt>HUNTER</dt><dd>ściga i zjada twoje pakiety</dd>
+      <dt>FIREWALL</dt><dd>stawia ściany w pustej przestrzeni, blokuje wstrzykiwanie</dd>
+      <dt>TRACER</dt><dd>podąża twoim najświeższym śladem i go cofa</dd>
+      <dt>BOMBER</dt><dd>wpada w skupiska pakietów i wybucha</dd>
+      <dt>MEDIC</dt><dd>leczy pobliskich agentów</dd>
+      <dt>SNIPER</dt><dd>kasuje rzędy pakietów laserem dalekiego zasięgu</dd>
+      <dt>WARDEN</dt><dd>zamyka luki opancerzonymi łatami</dd>
+      <dt>CARRIER</dt><dd>wytwarza roje dronów</dd>
+      <dt>PHANTOM</dt><dd>przenika przez materię i łata</dd>
+      <dt>AEGIS</dt><dd>daje pobliskim agentom tarczę nietykalności</dd>
+      <dt>JAMMER</dt><dd>spowalnia pakiety wokół siebie</dd>
+      <dt>RESTORER</dt><dd>przywraca zawalone budynki do pierwotnego stanu</dd>
+      <dt>MIRROR</dt><dd>odbija pakiety, pochłania 80% obrażeń</dd>
+      <dt>LEECH</dt><dd>pochłania pakiety, rośnie, kradnie BIT</dd>
+      <dt>ANCHOR</dt><dd>kotwiczy się przy budynku i naprawia otoczenie</dd>
+      <dt>DRONE</dt><dd>dron polujący na pakiety, wypuszczany przez Carrier</dd>
+      <dt>KULA TARCZY</dt><dd>krąży wokół strażnika, który jest nietykalny, dopóki kula istnieje</dd>
+    </dl>
+  </section>
+  <section id="elites">
+    <h2>ELITA</h2>
+    <dl class="entries agents">
+      <dt>OPANCERZONY</dt><dd>pochłania 65% obrażeń</dd>
+      <dt>REGENERUJĄCY</dt><dd>naprawia się</dd>
+      <dt>DZIELĄCY SIĘ</dt><dd>po śmierci dzieli się na dwa</dd>
+      <dt>DUCH</dt><dd>co jakiś czas przenika przez materię</dd>
+      <dt>SZYBKI</dt><dd>bardzo szybki</dd>
+      <dt>OSŁONIĘTY</dt><dd>tarcza na 3 trafienia</dd>
+      <dt>NIESTABILNY</dt><dd>po śmierci wysadza pobliskie pakiety</dd>
+      <dt>MIGOCZĄCY</dt><dd>teleportuje się</dd>
+    </dl>
+  </section>
+  <section id="exploits">
+    <h2>EXPLOITY</h2>
+    <dl class="entries ">
+      <dt>Pakiet</dt><dd>Twój podstawowy pakiet exploita. Odbija się bez końca i psuje każdy trafiony piksel.</dd>
+      <dt>Wstrzyknięcie</dt><dd>Kliknij puste miejsce, by wystrzelić salwę pakietów. Żyją tylko przez ograniczoną liczbę odbić.</dd>
+      <dt>Backdoor</dt><dd>Ukryta wyrzutnia, która sama wystrzeliwuje salwy.</dd>
+      <dt>Robak</dt><dd>Gdy piksel się rozpuszcza, robak przenosi uszkodzenie na sąsiadów.</dd>
+      <dt>Krytyczny exploit</dt><dd>Niektóre trafienia stają się krytycznymi exploitami i zadają znacznie więcej obrażeń.</dd>
+      <dt>Bomba fork</dt><dd>Pakiety dzielą się na dwa przy zderzeniu i wypełniają ekran kopiami.</dd>
+      <dt>Bomba logiczna</dt><dd>Bomba zegarowa, która wybucha po krótkiej chwili i psuje wszystko wokół.</dd>
+      <dt>Piorun łańcuchowy</dt><dd>Błyskawica skacze od piksela do piksela i psuje całą linię naraz.</dd>
+      <dt>Deszcz DDoS</dt><dd>Deszcz pakietów spada z nieba i zalewa sektor.</dd>
+      <dt>Linia lasera</dt><dd>Promień z góry wypala całą kolumnę miasta.</dd>
+      <dt>Wieżyczka Daemon</dt><dd>Wieżyczka na szczycie sektora, która strzela do agentów.</dd>
+      <dt>Czarna dziura</dt><dd>Czarna dziura, która rozdziera miasto i pochłania piksele wokół siebie.</dd>
+    </dl>
+  </section>
+  <section id="upgrades">
+    <h2>ULEPSZENIA</h2>
+    <dl class="entries ">
+      <dt>Pakiet</dt><dd>+1 stały odbijający się pakiet exploita</dd>
+      <dt>Przepustowość</dt><dd>Ładunki wstrzyknięcia +2, odnawianie +30%</dd>
+      <dt>Wstrzyknięcie</dt><dd>Salwa kliknięcia +1 pakiet</dd>
+      <dt>TTL</dt><dd>Pakiety wstrzyknięcia przetrwają +1 odbicie</dd>
+      <dt>Payload</dt><dd>Obrażenia +1 bazowo i x1.15 (pokonuje pancerz)</dd>
+      <dt>Podkręcanie</dt><dd>Prędkość pakietów +10%</dd>
+      <dt>Wydobycie danych</dt><dd>Cały dochód BIT +25%</dd>
+      <dt>Backdoor</dt><dd>Auto-wstrzykiwanie +1 pakiet/s (idle)</dd>
+      <dt>Przebicie pancerza</dt><dd>Ignoruje 7% pancerza</dd>
+      <dt>Silnik komb</dt><dd>Mnożnik BIT za szybkie łańcuchy zawaleń +25%</dd>
+      <dt>Czystka sektora</dt><dd>BIT z zawalenia sektora +40%</dd>
+      <dt>Robak</dt><dd>Zawalający się piksel może skazić sąsiadów (łańcuch)</dd>
+      <dt>Łowca agentów</dt><dd>Obrażenia agentom +25%</dd>
+      <dt>Krytyczny exploit</dt><dd>3% szansy na x5 obrażeń, złote iskry</dd>
+      <dt>Bomba fork</dt><dd>Szansa na podział na pakiet potomny przy trafieniu</dd>
+      <dt>Krytyczne przeciążenie</dt><dd>Mnożnik trafienia krytycznego +0.5x</dd>
+      <dt>Bomba logiczna</dt><dd>Dodaje do salw bombę zegarową, wybuch obszarowy</dd>
+      <dt>Łamacz strażników</dt><dd>Obrażenia strażnikom +20%</dd>
+      <dt>Piorun łańcuchowy</dt><dd>Zawalający się piksel razi piorunem pobliskie budynki</dd>
+      <dt>Rafineria kodu</dt><dd>Wartość BIT glifów +10%</dd>
+      <dt>Deszcz DDoS</dt><dd>Okresowy deszcz pakietów (częstotliwość + liczba)</dd>
+      <dt>Payload obszarowy</dt><dd>4% szans na 50% obrażeń sąsiednim pikselom</dd>
+      <dt>Linia lasera</dt><dd>Kolumna lasera z nieba tnąca budynki</dd>
+      <dt>Wieżyczka Daemon</dt><dd>+1 wieżyczka, strzela do agentów automatycznie</dd>
+      <dt>Czarna dziura</dt><dd>Osobliwość przyciągająca pakiety i pochłaniająca budynki</dd>
+    </dl>
+  </section>
+  <section id="source">
+    <h2>ŹRÓDŁO &middot; STAŁE ULEPSZENIA</h2>
+    <dl class="entries source">
+      <dt>Pamięć startowa</dt><dd>+2 stałe pakiety na każdy przebieg</dd>
+      <dt>Fundusz zalążkowy</dt><dd>Startowe BIT po restarcie (150 · 600 · 2.4K…)</dd>
+      <dt>Taktowanie</dt><dd>Prędkość pakietów +8%</dd>
+      <dt>Szerokie pasmo</dt><dd>Przepustowość +1 ładunek, odnawianie +20%</dd>
+      <dt>Payload rdzenia</dt><dd>Wszystkie obrażenia x1.5</dd>
+      <dt>Kopalnia Źródła</dt><dd>Wszystkie BIT x1.5</dd>
+      <dt>Magnes na Fragmenty</dt><dd>Drop Fragmentów +15%</dd>
+      <dt>Okres Karencji</dt><dd>Limit czasu warstwy +5%</dd>
+      <dt>Łowca Głów</dt><dd>Nagrody za agentów i strażników +25%</dd>
+      <dt>Szczęśliwy Los</dt><dd>Rzadka pasywka +15%, legendarna +25%</dd>
+      <dt>Wgląd w Wybór</dt><dd>Wybór pasywki oferuje 4 karty</dd>
+    </dl>
+  </section>
+  <section id="achievements">
+    <h2>OSIĄGNIĘCIA</h2>
+    <div class="achievements">
+      <div class="achievement"><img src="assets/achievements/ACH_FIRST_BREACH.png" alt="" width="48" height="48" loading="lazy"><div><strong>Pierwsze włamanie</strong><span>Wstrzyknij swój pierwszy exploit.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FIRST_SECTOR.png" alt="" width="48" height="48" loading="lazy"><div><strong>Sektor padł</strong><span>Oczyść swój pierwszy sektor.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_SECTORS_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>Miejski rozkład</strong><span>Oczyść 100 sektorów.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_CELLS_10K.png" alt="" width="48" height="48" loading="lazy"><div><strong>Pożeracz pikseli</strong><span>Rozpuść 10 000 komórek.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_CELLS_1M.png" alt="" width="48" height="48" loading="lazy"><div><strong>Masowe skażenie</strong><span>Rozpuść 1 000 000 komórek.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_CELLS_100M.png" alt="" width="48" height="48" loading="lazy"><div><strong>Gumka do rzeczywistości</strong><span>Rozpuść 100 000 000 komórek.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_PACKETS_1M.png" alt="" width="48" height="48" loading="lazy"><div><strong>Burza pakietów</strong><span>Wystrzel 1 000 000 pakietów.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENTS_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>Łamacz łatek</strong><span>Zniszcz 100 agentów.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENTS_10K.png" alt="" width="48" height="48" loading="lazy"><div><strong>Czystka systemu</strong><span>Zniszcz 10 000 agentów.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENTS_100K.png" alt="" width="48" height="48" loading="lazy"><div><strong>Koszmar antywirusa</strong><span>Zniszcz 100 000 agentów.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FIRST_BOSS.png" alt="" width="48" height="48" loading="lazy"><div><strong>Strażnik padł</strong><span>Pokonaj swojego pierwszego strażnika warstwy.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BOSSES_10.png" alt="" width="48" height="48" loading="lazy"><div><strong>Łowca strażników</strong><span>Pokonaj 10 strażników warstw.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BOSSES_50.png" alt="" width="48" height="48" loading="lazy"><div><strong>Burzyciel bram</strong><span>Pokonaj 50 strażników warstw.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BOSSES_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>Zmora strażników</strong><span>Pokonaj 100 strażników warstw.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_2.png" alt="" width="48" height="48" loading="lazy"><div><strong>Coraz głębiej</strong><span>Osiągnij warstwę 2.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_5.png" alt="" width="48" height="48" loading="lazy"><div><strong>Głębokie zanurzenie</strong><span>Osiągnij warstwę 5.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_10.png" alt="" width="48" height="48" loading="lazy"><div><strong>Zderzenie z rzeczywistością</strong><span>Osiągnij warstwę 10.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_25.png" alt="" width="48" height="48" loading="lazy"><div><strong>Prawa fizyki</strong><span>Osiągnij warstwę 25.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_50.png" alt="" width="48" height="48" loading="lazy"><div><strong>Kernel panic</strong><span>Osiągnij warstwę 50.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>Osobliwość</strong><span>Osiągnij warstwę 100.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FIRST_REBOOT.png" alt="" width="48" height="48" loading="lazy"><div><strong>Twardy reset</strong><span>Zrestartuj symulację po raz pierwszy.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_REBOOTS_10.png" alt="" width="48" height="48" loading="lazy"><div><strong>Pętla rozruchowa</strong><span>Zrestartuj symulację 10 razy.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_SOURCE_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>Open source</strong><span>Zdobądź łącznie 100 Źródła.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BITS_MILLION.png" alt="" width="48" height="48" loading="lazy"><div><strong>Megabit</strong><span>Zdobądź łącznie 1 milion BIT.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BITS_QUADRILLION.png" alt="" width="48" height="48" loading="lazy"><div><strong>Petabit</strong><span>Zdobądź łącznie 1 biliard BIT.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BITS_NONILLION.png" alt="" width="48" height="48" loading="lazy"><div><strong>Quettabit</strong><span>Zdobądź łącznie 1 kwintylion BIT.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_UPGRADES_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>Script kiddie</strong><span>Kup 100 ulepszeń.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_UPGRADES_1000.png" alt="" width="48" height="48" loading="lazy"><div><strong>Elitarny haker</strong><span>Kup 1000 ulepszeń.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENT_TYPES_10.png" alt="" width="48" height="48" loading="lazy"><div><strong>Poznaj wroga</strong><span>Napotkaj 10 systemów agentów.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENT_TYPES_ALL.png" alt="" width="48" height="48" loading="lazy"><div><strong>Pełny kodeks</strong><span>Napotkaj wszystkie 35 systemów agentów.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FAST_LAYER_120.png" alt="" width="48" height="48" loading="lazy"><div><strong>Speedrun</strong><span>Zawal warstwę w 2 minuty lub mniej.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FAST_LAYER_60.png" alt="" width="48" height="48" loading="lazy"><div><strong>Zero-day</strong><span>Zawal warstwę w 1 minutę lub mniej.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_PLAY_1H.png" alt="" width="48" height="48" loading="lazy"><div><strong>Zalogowany</strong><span>Graj przez 1 godzinę.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_PLAY_10H.png" alt="" width="48" height="48" loading="lazy"><div><strong>Proces w tle</strong><span>Graj przez 10 godzin.</span></div></div>
+    </div>
+  </section>
+  <section id="leaderboards">
+    <h2>RANKINGI</h2>
+    <ul class="boards"><li>Czas ukończenia</li><li>Pokonani strażnicy</li><li>Zniszczeni agenci</li></ul>
+  </section>
+  <p class="sources" lang="en" dir="ltr">Język: <a href="player_guide_en.html" hreflang="en">English</a> <a href="player_guide_tr.html" hreflang="tr">Türkçe</a> <a href="player_guide_fr.html" hreflang="fr">Français</a> <a href="player_guide_it.html" hreflang="it">Italiano</a> <a href="player_guide_de.html" hreflang="de">Deutsch</a> <a href="player_guide_es.html" hreflang="es">Español</a> <a href="player_guide_es_419.html" hreflang="es-419">Español (Latinoamérica)</a> <a href="player_guide_pt.html" hreflang="pt-PT">Português</a> <a href="player_guide_pt_br.html" hreflang="pt-BR">Português (Brasil)</a> <a href="player_guide_nl.html" hreflang="nl">Nederlands</a> <a href="player_guide_da.html" hreflang="da">Dansk</a> <a href="player_guide_no.html" hreflang="nb">Norsk</a> <a href="player_guide_sv.html" hreflang="sv">Svenska</a> <a href="player_guide_fi.html" hreflang="fi">Suomi</a> <a href="player_guide_cs.html" hreflang="cs">Čeština</a> <a href="player_guide_hu.html" hreflang="hu">Magyar</a> <a href="player_guide_ro.html" hreflang="ro">Română</a> <a href="player_guide_bg.html" hreflang="bg">Български</a> <a href="player_guide_el.html" hreflang="el">Ελληνικά</a> <a href="player_guide_ru.html" hreflang="ru">Русский</a> <a href="player_guide_uk.html" hreflang="uk">Українська</a> <a href="player_guide_zh_hans.html" hreflang="zh-Hans">简体中文</a> <a href="player_guide_zh_hant.html" hreflang="zh-Hant">繁體中文</a> <a href="player_guide_ja.html" hreflang="ja">日本語</a> <a href="player_guide_ko.html" hreflang="ko">한국어</a> <a href="player_guide_th.html" hreflang="th">ไทย</a> <a href="player_guide_vi.html" hreflang="vi">Tiếng Việt</a> <a href="player_guide_id.html" hreflang="id">Bahasa Indonesia</a> <a href="player_guide_ms.html" hreflang="ms">Bahasa Melayu</a> <a href="player_guide_ar.html" hreflang="ar">العربية</a></p>
+</main>
+<div class="wrap">
+  <footer class="site">
+    <span>&copy; 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> &middot; <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
+    <span><a href="privacy-policy.html">Polityka prywatności</a> &middot; <a href="terms-of-service.html">Warunki korzystania</a></span>
+  </footer>
+</div>
+</body>
+</html>

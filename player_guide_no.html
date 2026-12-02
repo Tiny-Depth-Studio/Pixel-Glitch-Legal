@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Pixel Glitch - HÅNDBOK</title>
+<meta name="description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta property="og:title" content="Pixel Glitch - HÅNDBOK">
+<meta property="og:description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta property="og:image" content="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/assets/header.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="en" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_en.html">
+<link rel="alternate" hreflang="tr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_tr.html">
+<link rel="alternate" hreflang="fr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_fr.html">
+<link rel="alternate" hreflang="it" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_it.html">
+<link rel="alternate" hreflang="de" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_de.html">
+<link rel="alternate" hreflang="es" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_es.html">
+<link rel="alternate" hreflang="es-419" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_es_419.html">
+<link rel="alternate" hreflang="pt-PT" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_pt.html">
+<link rel="alternate" hreflang="pt-BR" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_pt_br.html">
+<link rel="alternate" hreflang="nl" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_nl.html">
+<link rel="alternate" hreflang="da" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_da.html">
+<link rel="alternate" hreflang="nb" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_no.html">
+<link rel="alternate" hreflang="sv" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_sv.html">
+<link rel="alternate" hreflang="fi" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_fi.html">
+<link rel="alternate" hreflang="pl" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_pl.html">
+<link rel="alternate" hreflang="cs" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_cs.html">
+<link rel="alternate" hreflang="hu" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_hu.html">
+<link rel="alternate" hreflang="ro" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ro.html">
+<link rel="alternate" hreflang="bg" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_bg.html">
+<link rel="alternate" hreflang="el" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_el.html">
+<link rel="alternate" hreflang="ru" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ru.html">
+<link rel="alternate" hreflang="uk" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_uk.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_zh_hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_zh_hant.html">
+<link rel="alternate" hreflang="ja" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ja.html">
+<link rel="alternate" hreflang="ko" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ko.html">
+<link rel="alternate" hreflang="th" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_th.html">
+<link rel="alternate" hreflang="vi" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_vi.html">
+<link rel="alternate" hreflang="id" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_id.html">
+<link rel="alternate" hreflang="ms" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ms.html">
+<link rel="alternate" hreflang="ar" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ar.html">
+<style>
+:root {
+  --bg: #050b08;
+  --bg-elevated: #0a140f;
+  --bg-card: #0c1912;
+  --text: #d8f5e2;
+  --text-dim: #8fb89d;
+  --text-faint: #5d7f69;
+  --accent: #3dff7a;
+  --accent-strong: #7dffa6;
+  --agent: #ff4d6d;
+  --amber: #ffb347;
+  --border: #1c3a28;
+  --border-soft: #12261a;
+  --mono: "Cascadia Mono", "SF Mono", "JetBrains Mono", Menlo, Consolas, ui-monospace, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #eef5f0;
+    --bg-elevated: #e2ece5;
+    --bg-card: #f6fbf8;
+    --text: #0f2418;
+    --text-dim: #3f5d4a;
+    --text-faint: #6b8574;
+    --accent: #0e8a3c;
+    --accent-strong: #0a6b2e;
+    --agent: #c4243f;
+    --amber: #a85d00;
+    --border: #c3d6c9;
+    --border-soft: #d6e4da;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--accent); color: #04110a; }
+a { color: var(--accent-strong); text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--accent-strong) 40%, transparent); }
+a:hover { text-decoration-color: var(--accent-strong); }
+a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+img { max-width: 100%; height: auto; }
+.wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
+.narrow { max-width: 760px; }
+.kicker {
+  display: inline-block;
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.74rem;
+  color: var(--accent);
+  margin-bottom: 0.7rem;
+  text-decoration: none;
+}
+h1, h2, h3 { font-family: var(--mono); line-height: 1.15; letter-spacing: 0.01em; text-wrap: balance; }
+h2 { font-size: clamp(1.5rem, 3.4vw, 2rem); margin: 0 0 0.6rem; }
+h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
+
+.topbar {
+  position: sticky; top: 0; z-index: 10;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-soft);
+}
+.topbar-inner { display: flex; align-items: center; gap: 1.2rem; max-width: 1120px; margin: 0 auto; padding: 0.7rem 1.5rem; }
+.brand { font-family: var(--mono); font-weight: 700; color: var(--text); text-decoration: none; letter-spacing: 0.06em; }
+.brand span { color: var(--accent); }
+.topbar nav { display: flex; gap: 1.1rem; margin-left: auto; flex-wrap: wrap; }
+.topbar nav a { color: var(--text-dim); text-decoration: none; font-size: 0.9rem; }
+.topbar nav a:hover { color: var(--accent-strong); }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-family: var(--mono); font-weight: 700; font-size: 0.95rem; letter-spacing: 0.04em;
+  padding: 0.8rem 1.3rem; border-radius: 4px; text-decoration: none;
+  background: var(--accent); color: #04110a; border: 1px solid var(--accent);
+  box-shadow: 0 0 0 0 transparent, 0 0 24px color-mix(in srgb, var(--accent) 28%, transparent);
+}
+.btn:hover { background: var(--accent-strong); }
+.btn.ghost { background: transparent; color: var(--accent-strong); border-color: var(--border); box-shadow: none; }
+.btn.ghost:hover { border-color: var(--accent); }
+.btn.muted { background: var(--bg-card); color: var(--text-dim); border-color: var(--border); box-shadow: none; cursor: default; }
+
+.hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--border-soft); }
+.hero-bg {
+  position: absolute; inset: 0; background-size: cover; background-position: center;
+  opacity: 0.38; filter: saturate(1.1);
+}
+.hero::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    repeating-linear-gradient(0deg, rgba(0,0,0,0.18) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, transparent 40%, var(--bg) 100%);
+}
+.hero .wrap { position: relative; z-index: 1; padding-top: clamp(3rem, 8vw, 6rem); padding-bottom: clamp(3rem, 7vw, 5rem); }
+.hero-logo { display: block; width: min(560px, 90%); margin: 0 0 1.4rem -0.6rem; image-rendering: pixelated; }
+.hero h1.title { font-size: clamp(2.4rem, 7vw, 4rem); margin: 0 0 1rem; color: var(--accent); }
+.lede { font-size: clamp(1.05rem, 2vw, 1.25rem); max-width: 640px; color: var(--text); margin: 0 0 1.8rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-bottom: 1.6rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.chip {
+  font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.05em;
+  padding: 0.25rem 0.6rem; border: 1px solid var(--border); border-radius: 3px; color: var(--text-dim);
+  background: color-mix(in srgb, var(--bg-card) 80%, transparent);
+}
+.chip.hot { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); }
+
+.block { padding: clamp(3rem, 7vw, 5rem) 0; border-bottom: 1px solid var(--border-soft); }
+.block-head { max-width: 720px; margin-bottom: 2rem; }
+.dek { color: var(--text-dim); margin: 0; }
+
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
+.feature { background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 6px; padding: 1.2rem 1.3rem; }
+.feature h3 { color: var(--accent-strong); }
+.feature p { margin: 0; color: var(--text-dim); font-size: 0.96rem; }
+.feature.agent h3 { color: var(--agent); }
+.feature.amber h3 { color: var(--amber); }
+
+.media-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.9rem; }
+.shot { display: block; border: 1px solid var(--border); border-radius: 4px; overflow: hidden; background: #000; line-height: 0; }
+.shot img { width: 100%; transition: transform 0.25s ease; }
+.shot:hover img { transform: scale(1.03); }
+
+.lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0.6rem; }
+.lang-card {
+  display: flex; align-items: center; gap: 0.7rem; padding: 0.7rem 0.9rem;
+  background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 4px;
+  text-decoration: none; color: var(--text);
+}
+.lang-card:hover { border-color: var(--accent); }
+.lang-code {
+  font-family: var(--mono); font-size: 0.72rem; font-weight: 700; color: #04110a; background: var(--accent);
+  padding: 0.15rem 0.35rem; border-radius: 2px; min-width: 3.2rem; text-align: center; text-transform: uppercase;
+}
+.legal-row { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+
+footer.site {
+  display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between;
+  padding: 2rem 0 3rem; color: var(--text-faint); font-size: 0.86rem;
+}
+footer.site a { color: var(--text-dim); }
+
+.doc { padding: clamp(2rem, 5vw, 3.5rem) 0 2rem; }
+.doc h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); margin: 0 0 0.4rem; color: var(--accent); }
+.doc .updated { font-family: var(--mono); font-size: 0.82rem; color: var(--text-faint); margin: 0 0 2rem; }
+.doc .intro {
+  color: var(--text-dim); padding: 1rem 1.2rem; background: var(--bg-card);
+  border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; margin: 0 0 2.4rem;
+}
+.doc section { margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border-soft); }
+.doc section:last-of-type { border-bottom: none; }
+.doc h2 { font-size: 1.35rem; display: flex; gap: 0.7rem; align-items: baseline; color: var(--text); margin-bottom: 1.2rem; }
+.doc h2 .num { color: var(--accent); font-size: 0.85rem; font-weight: 400; }
+.doc p { margin: 0 0 0.9rem; }
+.doc ul { margin: 0.5rem 0 0.9rem; padding-left: 1.3rem; }
+.doc li { margin-bottom: 0.45rem; }
+.doc strong { color: var(--accent-strong); font-weight: 600; }
+.contact {
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.2rem;
+  font-family: var(--mono);
+}
+
+.guide-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 2.4rem; }
+.guide-nav a {
+  font-family: var(--mono); font-size: 0.8rem; text-decoration: none; letter-spacing: 0.05em;
+  padding: 0.3rem 0.7rem; border: 1px solid var(--border); border-radius: 3px; color: var(--text-dim);
+}
+.guide-nav a:hover { color: var(--accent-strong); border-color: var(--accent); }
+.topic { margin-bottom: 1.6rem; }
+.topic h3 { color: var(--accent-strong); font-size: 1.1rem; }
+.topic p { margin: 0 0 0.5rem; }
+dl.entries { display: grid; grid-template-columns: minmax(150px, max-content) 1fr; gap: 0.55rem 1.4rem; margin: 0; }
+dl.entries dt { font-family: var(--mono); font-weight: 700; color: var(--accent-strong); }
+dl.entries.agents dt { color: var(--agent); }
+dl.entries.source dt { color: var(--amber); }
+dl.entries dd { margin: 0; color: var(--text-dim); }
+.achievements { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0.6rem; }
+.achievement {
+  display: flex; gap: 0.8rem; align-items: center; padding: 0.6rem 0.8rem;
+  background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 4px;
+}
+.achievement img { width: 48px; height: 48px; image-rendering: pixelated; border-radius: 3px; flex: none; }
+.achievement strong { display: block; font-family: var(--mono); font-size: 0.92rem; color: var(--text); }
+.achievement span { color: var(--text-dim); font-size: 0.88rem; }
+.boards { margin: 0; padding-left: 1.2rem; }
+.sources { color: var(--text-faint); font-size: 0.85rem; margin-top: 2.4rem; }
+
+[dir="rtl"] .doc .intro { border-left: none; border-right: 3px solid var(--accent); border-radius: 6px 0 0 6px; }
+[dir="rtl"] .topbar nav { margin-left: 0; margin-right: auto; }
+
+@media (max-width: 640px) {
+  .topbar nav { display: none; }
+  dl.entries { grid-template-columns: 1fr; gap: 0.1rem; }
+  dl.entries dd { margin-bottom: 0.7rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .shot img { transition: none; }
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">PIXEL<span>_</span>GLITCH</a>
+    <nav aria-label="Sections"><a href="index.html">Home</a></nav>
+  </div>
+</div>
+<main class="wrap narrow doc">
+  <a class="kicker" href="index.html">&larr; Pixel Glitch</a>
+  <h1>Pixel Glitch &middot; HÅNDBOK</h1>
+  <nav class="guide-nav" aria-label="HÅNDBOK"><a href="#howto">GUIDE</a><a href="#agents">AGENTER</a><a href="#elites">ELITE</a><a href="#exploits">EXPLOITS</a><a href="#upgrades">OPPGRADERINGER</a><a href="#source">KILDE</a><a href="#achievements">PRESTASJONER</a><a href="#leaderboards">TOPPLISTER</a></nav>
+  <section id="howto">
+    <h2>GUIDE</h2>
+    <div class="topic" id="topic-basics"><h3>Pakker og BIT</h3><p>Klikk eller hold på byen for å skyte salver av exploit-pakker.</p><p>Pakkene spretter gjennom bygningene og skader hver celle de treffer.</p><p>En ødelagt celle blir til en glyf og løses opp til BIT, valutaen i runden.</p><p>Permanente pakker fortsetter å sprette av seg selv, så byen smuldrer opp selv mens du bare ser på.</p></div>
+    <div class="topic" id="topic-bandwidth"><h3>Båndbredde</h3><p>Hver salve du skyter, bruker én båndbreddeladning, vist med de oransje prikkene i topplinjen.</p><p>Ladningene fylles opp over tid. Når de er brukt opp, skyter et klikk ingenting før en ladning er tilbake.</p><p>Oppgraderingen Båndbredde gir flere ladninger og fyller dem raskere.</p></div>
+    <div class="topic" id="topic-upgrades"><h3>Oppgraderinger</h3><p>Bruk BIT i fanen OPPGRADERINGER. Hvert kjøp øker oppgraderingens nivå og neste pris.</p><p>Nye oppgraderinger dukker opp etter hvert som du når dypere sektorer.</p><p>Rundens oppgraderinger nullstilles når du tar en Omstart.</p></div>
+    <div class="topic" id="topic-corruption"><h3>Korrupsjon og sektorer</h3><p>Korrupsjonslinjen viser hvor mye av den nåværende sektoren du har ødelagt.</p><p>Press den forbi den gylne markøren for å bryte gjennom sektoren og gå videre til den neste.</p><p>Senere sektorer er større og bygget av hardere materialer, men de gir mer BIT.</p></div>
+    <div class="topic" id="topic-combo"><h3>Kombo</h3><p>Når mange celler kollapser raskt etter hverandre, bygger du opp en kombomultiplikator på BIT-inntjeningen din.</p><p>Multiplikatoren svinner når ødeleggelsen går tregere.</p><p>Oppgraderingen Kombomotor gjør multiplikatoren sterkere.</p></div>
+    <div class="topic" id="topic-materials"><h3>Materialer og panser</h3><p>Bygninger består av ulike materialer. Hardere materialer krever flere treff og gir mer BIT.</p><p>Svake pakker biter ikke på pansrede materialer: øk skaden med Payload eller kjøp Panserbryter for å slå gjennom.</p><p>Skjoldgeneratorer beskytter bygningene rundt seg, så ødelegg generatoren først.</p><ul><li>PANSREDE VEGGER · svært tøffe hindre</li><li>SPEILVEGGER · uknuselige, spretter pakker tilbake</li><li>REGENERERENDE BYGG · kollapsede deler kommer tilbake én gang</li><li>SKJOLDGENERATORER · knus generatoren først</li></ul></div>
+    <div class="topic" id="topic-agents"><h3>Agenter</h3><p>Agentprogrammer forsvarer byen. Noen reparerer ødelagte celler, andre jakter på eller blokkerer pakkene dine.</p><p>Treff en agent med pakker for å ødelegge den og få en BIT-dusør.</p><p>Et banner kunngjør hver nye agenttype første gang den dukker opp.</p><p>Telleren i topplinjen viser hvor mange agenter som er aktive.</p></div>
+    <div class="topic" id="topic-reboot"><h3>Omstart</h3><p>Når du har kommet dypt nok, kan du ta en Omstart i fanen KILDE.</p><p>En Omstart avslutter runden: BIT og rundens oppgraderinger nullstilles, og inntjeningen fra runden blir til Kilde.</p><p>Jo mer du tjente i løpet av runden, desto mer Kilde får du.</p></div>
+    <div class="topic" id="topic-viruses"><h3>Spesielle exploits</h3><p>Dypere sektorer avslører spesielle exploits i fanen OPPGRADERINGER.</p><p>I stedet for å gjøre pakkene sterkere gir de nye måter å angripe på: kjedereaksjoner, pakker som deler seg, bomber, lyn og mer.</p><p>Kombiner dem med pakkeoppgraderingene dine for å bryte gjennom sektorer raskere.</p></div>
+    <div class="topic" id="topic-guardian"><h3>Voktere</h3><p>Når du bryter gjennom den siste sektoren i et lag, tilkaller du lagets vokter, en boss med egne ferdigheter.</p><p>Mens skjoldkuler kretser rundt vokteren, tar den ikke skade: ødelegg kulene først.</p><p>Beseir vokteren for å fullføre laget.</p></div>
+    <div class="topic" id="topic-layers"><h3>Lag</h3><p>Hvert lag er en ny prosedyregenerert by med egne soner og farger.</p><p>Når du fullfører et lag, smelter byen ned i det neste, dypere laget.</p><p>Dypere lag gir mer BIT, men bringer hardere materialer og sterkere agenter.</p></div>
+    <div class="topic" id="topic-elites"><h3>Eliteagenter</h3><p>Dypere lag sender eliteagenter med ekstra ferdigheter som panser, regenerering, skjold eller teleportering.</p><p>Navnet deres viser ferdighetene. Konsentrer ilden mot dem før de gjør arbeidet ditt ugjort.</p></div>
+    <div class="topic" id="topic-source"><h3>Kilde</h3><p>Kilde kjøper varige oppgraderinger i fanen KILDE. De overlever hver Omstart.</p><p>Kilde øker også BIT-inntjeningen din.</p></div>
+    <div class="topic" id="topic-offline"><h3>Offline-inntjening</h3><p>Byen fortsetter å lekke BIT mens spillet er lukket.</p><p>Når du kommer tilbake etter en stund, venter en del av inntjeningen din på deg.</p></div>
+    <div class="topic" id="topic-controls"><h3>Hurtigtaster</h3><p>De fleste paneler og faner kan også åpnes med tastaturet. Trykk på den samme tasten igjen for å lukke panelet.</p><p>Esc lukker det øverste panelet.</p><p>Hurtigtaster ignoreres mens du skriver i et tekstfelt.</p></div>
+  </section>
+  <section id="agents">
+    <h2>AGENTER</h2>
+    <dl class="entries agents">
+      <dt>SENTINEL</dt><dd>lapper korrupsjon, sletter pakker med en stråle</dd>
+      <dt>HUNTER</dt><dd>jager og spiser pakkene dine</dd>
+      <dt>FIREWALL</dt><dd>bygger vegger i åpent rom, blokkerer injeksjon</dd>
+      <dt>TRACER</dt><dd>følger ditt ferskeste spor og omgjør det</dd>
+      <dt>BOMBER</dt><dd>stuper inn i pakkeklynger og eksploderer</dd>
+      <dt>MEDIC</dt><dd>helbreder agenter i nærheten</dd>
+      <dt>SNIPER</dt><dd>sletter pakkerekker med langdistanselaser</dd>
+      <dt>WARDEN</dt><dd>tetter tomrom med pansrede lapper</dd>
+      <dt>CARRIER</dt><dd>produserer dronesvermer</dd>
+      <dt>PHANTOM</dt><dd>går ut av materien og lapper</dd>
+      <dt>AEGIS</dt><dd>gir agenter i nærheten et usårbarhetsskjold</dd>
+      <dt>JAMMER</dt><dd>bremser pakker rundt seg</dd>
+      <dt>RESTORER</dt><dd>gjenoppretter kollapsede bygg til original tilstand</dd>
+      <dt>MIRROR</dt><dd>avleder pakker, absorberer 80% av skaden</dd>
+      <dt>LEECH</dt><dd>absorberer pakker, vokser, stjeler BIT</dd>
+      <dt>ANCHOR</dt><dd>forankrer seg til et bygg og reparerer omgivelsene</dd>
+      <dt>DRONE</dt><dd>pakkejaktende drone sluppet ut av Carrier</dd>
+      <dt>SKJOLDKULE</dt><dd>kretser rundt vokteren, som ikke tar skade mens en kule lever</dd>
+    </dl>
+  </section>
+  <section id="elites">
+    <h2>ELITE</h2>
+    <dl class="entries agents">
+      <dt>PANSRET</dt><dd>absorberer 65% av skaden</dd>
+      <dt>REGENERERENDE</dt><dd>reparerer seg selv</dd>
+      <dt>SPALTENDE</dt><dd>deler seg i to ved død</dd>
+      <dt>SPØKELSE</dt><dd>går ut av materien med jevne mellomrom</dd>
+      <dt>RASK</dt><dd>svært rask</dd>
+      <dt>SKJERMET</dt><dd>skjold på 3 treff</dd>
+      <dt>USTABIL</dt><dd>sprenger pakker i nærheten ved død</dd>
+      <dt>BLINKENDE</dt><dd>teleporterer</dd>
+    </dl>
+  </section>
+  <section id="exploits">
+    <h2>EXPLOITS</h2>
+    <dl class="entries ">
+      <dt>Pakke</dt><dd>Den grunnleggende exploit-pakken din. Den spretter for alltid og korrumperer hver piksel den treffer.</dd>
+      <dt>Injeksjon</dt><dd>Klikk på et tomt sted for å skyte en salve med pakker. De lever bare et begrenset antall sprett.</dd>
+      <dt>Bakdør</dt><dd>En skjult utskyter som sender salver av gårde på egen hånd.</dd>
+      <dt>Worm</dt><dd>Når en piksel løses opp, sprer ormen korrupsjonen til naboene.</dd>
+      <dt>Kritisk exploit</dt><dd>Noen treff blir kritiske exploits og gjør mye mer skade.</dd>
+      <dt>Fork Bomb</dt><dd>Pakker deler seg i to ved støt og fyller skjermen med kopier.</dd>
+      <dt>Logikkbombe</dt><dd>En tidsinnstilt bombe som smeller etter en kort stund og korrumperer alt rundt seg.</dd>
+      <dt>Kjedelyn</dt><dd>Lynet hopper fra piksel til piksel og korrumperer en hel linje på én gang.</dd>
+      <dt>DDoS-regn</dt><dd>Et regn av pakker faller fra himmelen og oversvømmer sektoren.</dd>
+      <dt>Laserlinje</dt><dd>En stråle ovenfra brenner en hel kolonne av byen.</dd>
+      <dt>Daemon-tårn</dt><dd>Et kanontårn øverst i sektoren som skyter på agenter.</dd>
+      <dt>Sort hull</dt><dd>Et svart hull som river opp byen og sluker pikslene rundt seg.</dd>
+    </dl>
+  </section>
+  <section id="upgrades">
+    <h2>OPPGRADERINGER</h2>
+    <dl class="entries ">
+      <dt>Pakke</dt><dd>+1 permanent sprettende exploit-pakke</dd>
+      <dt>Båndbredde</dt><dd>Injeksjonsladninger +2, påfylling +30%</dd>
+      <dt>Injeksjon</dt><dd>Klikksalve +1 pakke</dd>
+      <dt>TTL</dt><dd>Injeksjonspakker overlever +1 sprett</dd>
+      <dt>Payload</dt><dd>Skade +1 grunn og x1.15 (slår panser)</dd>
+      <dt>Overclock</dt><dd>Pakkefart +10%</dd>
+      <dt>Datautvinning</dt><dd>All BIT-inntekt +25%</dd>
+      <dt>Bakdør</dt><dd>Auto-injeksjon +1 pakke/s (idle)</dd>
+      <dt>Panserbryter</dt><dd>Ignorerer 7% av panser</dd>
+      <dt>Kombomotor</dt><dd>BIT-multiplikator for raske kollapskjeder +25%</dd>
+      <dt>Sektorrensing</dt><dd>BIT fra sektorkollaps +40%</dd>
+      <dt>Worm</dt><dd>En kollapsende piksel kan korrumpere naboene (kjede)</dd>
+      <dt>Agentjeger</dt><dd>Skade på agenter +25%</dd>
+      <dt>Kritisk exploit</dt><dd>3% sjanse for x5 skade, gylne gnister</dd>
+      <dt>Fork Bomb</dt><dd>Sjanse for å splittes i en barnepakke ved treff</dd>
+      <dt>Kritisk overbelastning</dt><dd>Multiplikator for kritisk treff +0.5x</dd>
+      <dt>Logikkbombe</dt><dd>Legger en tidsbombe til salver, områdeeksplosjon</dd>
+      <dt>Vokterbryter</dt><dd>Skade på voktere +20%</dd>
+      <dt>Kjedelyn</dt><dd>En kollapsende piksel slår lyn ned i nærliggende bygg</dd>
+      <dt>Koderaffineri</dt><dd>Glyf-BIT-verdi +10%</dd>
+      <dt>DDoS-regn</dt><dd>Periodisk pakkeregn (frekvens + antall)</dd>
+      <dt>Splash-payload</dt><dd>4% sjanse for 50% skade på nabopiksler ved treff</dd>
+      <dt>Laserlinje</dt><dd>En lasersøyle fra himmelen som skjærer gjennom bygg</dd>
+      <dt>Daemon-tårn</dt><dd>+1 tårn, skyter agenter automatisk</dd>
+      <dt>Sort hull</dt><dd>En singularitet som trekker pakker og sluker bygg</dd>
+    </dl>
+  </section>
+  <section id="source">
+    <h2>KILDE &middot; VARIGE OPPGRADERINGER</h2>
+    <dl class="entries source">
+      <dt>Oppstartsbuffer</dt><dd>+2 permanente pakker hver runde</dd>
+      <dt>Såkornfond</dt><dd>Start-BIT etter en omstart (150 · 600 · 2.4K…)</dd>
+      <dt>Klokkefrekvens</dt><dd>Pakkefart +8%</dd>
+      <dt>Bredbånd</dt><dd>Båndbredde +1 ladning, påfylling +20%</dd>
+      <dt>Kjerne-Payload</dt><dd>All skade x1.5</dd>
+      <dt>Kildegruve</dt><dd>All BIT x1.5</dd>
+      <dt>Fragmentmagnet</dt><dd>Fragmentdrop +15%</dd>
+      <dt>Betenkningstid</dt><dd>Tidsgrense per lag +5%</dd>
+      <dt>Hodejeger</dt><dd>Dusør på agenter og voktere +25%</dd>
+      <dt>Heldig trekk</dt><dd>Sjelden passiv +15%, legendarisk +25%</dd>
+      <dt>Innsikt i valg</dt><dd>Passivvalg viser 4 kort</dd>
+    </dl>
+  </section>
+  <section id="achievements">
+    <h2>PRESTASJONER</h2>
+    <div class="achievements">
+      <div class="achievement"><img src="assets/achievements/ACH_FIRST_BREACH.png" alt="" width="48" height="48" loading="lazy"><div><strong>Første brudd</strong><span>Injiser din første exploit.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FIRST_SECTOR.png" alt="" width="48" height="48" loading="lazy"><div><strong>Sektor nede</strong><span>Rydd din første sektor.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_SECTORS_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>Byforfall</strong><span>Rydd 100 sektorer.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_CELLS_10K.png" alt="" width="48" height="48" loading="lazy"><div><strong>Pikselspiser</strong><span>Oppløs 10 000 celler.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_CELLS_1M.png" alt="" width="48" height="48" loading="lazy"><div><strong>Massekorrupsjon</strong><span>Oppløs 1 000 000 celler.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_CELLS_100M.png" alt="" width="48" height="48" loading="lazy"><div><strong>Virkelighetsviskelær</strong><span>Oppløs 100 000 000 celler.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_PACKETS_1M.png" alt="" width="48" height="48" loading="lazy"><div><strong>Pakkestorm</strong><span>Send ut 1 000 000 pakker.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENTS_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>Lappebryter</strong><span>Ødelegg 100 agenter.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENTS_10K.png" alt="" width="48" height="48" loading="lazy"><div><strong>Systemrens</strong><span>Ødelegg 10 000 agenter.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENTS_100K.png" alt="" width="48" height="48" loading="lazy"><div><strong>Antivirus-mareritt</strong><span>Ødelegg 100 000 agenter.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FIRST_BOSS.png" alt="" width="48" height="48" loading="lazy"><div><strong>Vokter nede</strong><span>Beseir din første lagvokter.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BOSSES_10.png" alt="" width="48" height="48" loading="lazy"><div><strong>Vokterjeger</strong><span>Beseir 10 lagvoktere.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BOSSES_50.png" alt="" width="48" height="48" loading="lazy"><div><strong>Portknuser</strong><span>Beseir 50 lagvoktere.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BOSSES_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>Vokternes svøpe</strong><span>Beseir 100 lagvoktere.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_2.png" alt="" width="48" height="48" loading="lazy"><div><strong>Dypere ned</strong><span>Nå lag 2.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_5.png" alt="" width="48" height="48" loading="lazy"><div><strong>Dypdykk</strong><span>Nå lag 5.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_10.png" alt="" width="48" height="48" loading="lazy"><div><strong>Virkelighetssjekk</strong><span>Nå lag 10.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_25.png" alt="" width="48" height="48" loading="lazy"><div><strong>Fysikkens lover</strong><span>Nå lag 25.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_50.png" alt="" width="48" height="48" loading="lazy"><div><strong>Kjernepanikk</strong><span>Nå lag 50.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_LAYER_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>Singularitet</strong><span>Nå lag 100.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FIRST_REBOOT.png" alt="" width="48" height="48" loading="lazy"><div><strong>Hard omstart</strong><span>Start simulasjonen på nytt for første gang.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_REBOOTS_10.png" alt="" width="48" height="48" loading="lazy"><div><strong>Oppstartsløkke</strong><span>Start simulasjonen på nytt 10 ganger.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_SOURCE_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>Åpen kilde</strong><span>Tjen 100 Kilde totalt.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BITS_MILLION.png" alt="" width="48" height="48" loading="lazy"><div><strong>Megabit</strong><span>Tjen 1 million BIT totalt.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BITS_QUADRILLION.png" alt="" width="48" height="48" loading="lazy"><div><strong>Petabit</strong><span>Tjen 1 billiard BIT totalt.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_BITS_NONILLION.png" alt="" width="48" height="48" loading="lazy"><div><strong>Quettabit</strong><span>Tjen 1 kvintillion BIT totalt.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_UPGRADES_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>Scriptkiddie</strong><span>Kjøp 100 oppgraderinger.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_UPGRADES_1000.png" alt="" width="48" height="48" loading="lazy"><div><strong>Elitehacker</strong><span>Kjøp 1 000 oppgraderinger.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENT_TYPES_10.png" alt="" width="48" height="48" loading="lazy"><div><strong>Kjenn din fiende</strong><span>Møt 10 agentsystemer.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_AGENT_TYPES_ALL.png" alt="" width="48" height="48" loading="lazy"><div><strong>Full kodeks</strong><span>Møt alle 35 agentsystemer.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FAST_LAYER_120.png" alt="" width="48" height="48" loading="lazy"><div><strong>Speedrun</strong><span>Kollaps et lag på 2 minutter eller mindre.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_FAST_LAYER_60.png" alt="" width="48" height="48" loading="lazy"><div><strong>Nulldag</strong><span>Kollaps et lag på 1 minutt eller mindre.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_PLAY_1H.png" alt="" width="48" height="48" loading="lazy"><div><strong>Logget inn</strong><span>Spill i 1 time.</span></div></div>
+      <div class="achievement"><img src="assets/achievements/ACH_PLAY_10H.png" alt="" width="48" height="48" loading="lazy"><div><strong>Bakgrunnsprosess</strong><span>Spill i 10 timer.</span></div></div>
+    </div>
+  </section>
+  <section id="leaderboards">
+    <h2>TOPPLISTER</h2>
+    <ul class="boards"><li>Gjennomspillingstid</li><li>Voktere beseiret</li><li>Agenter ødelagt</li></ul>
+  </section>
+  <p class="sources" lang="en" dir="ltr">Språk: <a href="player_guide_en.html" hreflang="en">English</a> <a href="player_guide_tr.html" hreflang="tr">Türkçe</a> <a href="player_guide_fr.html" hreflang="fr">Français</a> <a href="player_guide_it.html" hreflang="it">Italiano</a> <a href="player_guide_de.html" hreflang="de">Deutsch</a> <a href="player_guide_es.html" hreflang="es">Español</a> <a href="player_guide_es_419.html" hreflang="es-419">Español (Latinoamérica)</a> <a href="player_guide_pt.html" hreflang="pt-PT">Português</a> <a href="player_guide_pt_br.html" hreflang="pt-BR">Português (Brasil)</a> <a href="player_guide_nl.html" hreflang="nl">Nederlands</a> <a href="player_guide_da.html" hreflang="da">Dansk</a> <a href="player_guide_sv.html" hreflang="sv">Svenska</a> <a href="player_guide_fi.html" hreflang="fi">Suomi</a> <a href="player_guide_pl.html" hreflang="pl">Polski</a> <a href="player_guide_cs.html" hreflang="cs">Čeština</a> <a href="player_guide_hu.html" hreflang="hu">Magyar</a> <a href="player_guide_ro.html" hreflang="ro">Română</a> <a href="player_guide_bg.html" hreflang="bg">Български</a> <a href="player_guide_el.html" hreflang="el">Ελληνικά</a> <a href="player_guide_ru.html" hreflang="ru">Русский</a> <a href="player_guide_uk.html" hreflang="uk">Українська</a> <a href="player_guide_zh_hans.html" hreflang="zh-Hans">简体中文</a> <a href="player_guide_zh_hant.html" hreflang="zh-Hant">繁體中文</a> <a href="player_guide_ja.html" hreflang="ja">日本語</a> <a href="player_guide_ko.html" hreflang="ko">한국어</a> <a href="player_guide_th.html" hreflang="th">ไทย</a> <a href="player_guide_vi.html" hreflang="vi">Tiếng Việt</a> <a href="player_guide_id.html" hreflang="id">Bahasa Indonesia</a> <a href="player_guide_ms.html" hreflang="ms">Bahasa Melayu</a> <a href="player_guide_ar.html" hreflang="ar">العربية</a></p>
+</main>
+<div class="wrap">
+  <footer class="site">
+    <span>&copy; 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> &middot; <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
+    <span><a href="privacy-policy.html">Personvernerklæring</a> &middot; <a href="terms-of-service.html">Vilkår for bruk</a></span>
+  </footer>
+</div>
+</body>
+</html>
