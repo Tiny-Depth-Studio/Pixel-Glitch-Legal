@@ -5,8 +5,8 @@ sentence from site/data/game.json, which site/extract.py pulls out of the game),
 privacy-policy.html and terms-of-service.html (site/legal.py) and 404.html.
 Never hand-edit the HTML; the next build overwrites it.
 
-STEAM_APP_ID is None until the store page has an id; with one, the buttons
-point at the store page and the community discussions.
+STEAM_APP_ID (5792760) points the buttons at the store page and the community
+discussions; None hides them.
 
 Run:  python site/build_site.py
 """
@@ -48,18 +48,18 @@ SHOTS = [
     ("10_early_hud", "The first sector of a new run"),
 ]
 FEATURES = [
-    ("", "Break a city cell by cell", "Click or hold to fire volleys of bouncing packets. Every cell they hit turns "
+    ("", "Break a city cell by cell", "Click or hold on open space to fire volleys of bouncing packets. Every cell they hit turns "
      "into glowing code and dissolves into BIT."),
     ("agent", "The system fights back", "17 agent types patch your damage, eat your packets, wall off the city and "
      "steal your BIT, plus elite variants with armor, shields, regeneration and teleporting."),
-    ("", "Guardians and 100 layers", "Every layer ends with a guardian boss. Break it and the whole layer melts into "
-     "the next one, with new materials, agents and zones."),
+    ("", "Guardians and 100 layers", "Every layer ends with a guardian boss, and from layer 2 on a clock is ticking. Break "
+     "the guardian and the whole layer melts into the next one, with new materials, agents and zones."),
     ("amber", "Exploits, not just numbers", "Worms, Fork Bombs, Chain Lightning, DDoS Rain, Laser Lines, Daemon "
      "Turrets and Black Holes change how your attack works."),
     ("amber", "Reboot and come back stronger", "Trade a run for Source, buy permanent upgrades, pick passives and "
      "grow a Fragment skill tree."),
-    ("", "Idle friendly", "Backdoor auto injection, automation and offline earnings keep the breach going while you "
-     "watch or step away."),
+    ("", "Idle friendly", "Permanent packets, Backdoor auto injection, Daemon Turrets and offline earnings keep the "
+     "breach going while you watch or step away."),
 ]
 CHIPS = [("hot", "Windows"), ("", "Steam Deck"), ("", "Full controller support"),
          ("", "31 languages"), ("", "34 achievements"), ("", "Steam Cloud")]

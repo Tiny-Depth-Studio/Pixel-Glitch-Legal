@@ -20,7 +20,7 @@ python site/build_site.py                       # render every page
 | `site/build_site.py` | renders `index.html`, `player_guide_<code>.html` (31), `privacy-policy.html`, `terms-of-service.html`, `404.html`. `STEAM_APP_ID` switches the Steam buttons on. |
 | `site/legal.py` | Privacy Policy and Terms of Service sections and their date. |
 | `site/style.py` | the shared stylesheet (dark terminal theme, light theme by `prefers-color-scheme`). |
-| `assets/` | images exported from the game's `Builds/SteamArt` (screenshots, hero, logo, header), favicon, achievement icons from `Tools/Steam/AchievementIcons`. |
+| `assets/` | images from the marketing repository's `PixelGlitch/SteamArt` (screenshots, hero, logo, header), favicon, achievement icons from `Tools/Steam/AchievementIcons`. |
 
 ## Rules
 

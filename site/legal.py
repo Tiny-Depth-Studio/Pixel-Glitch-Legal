@@ -26,8 +26,8 @@ described here we act as the data controller. You can reach us at the address in
 <p>We never ask for your name, email address, postal address or payment details. The game handles only the
 following:</p>
 <ul>
-<li><strong>Game progress and settings.</strong> Layers and sectors reached, upgrades, Source, Fragments,
-statistics, codex discoveries and your settings. They are saved on your device and, if Steam Cloud is enabled
+<li><strong>Game progress and settings.</strong> Layers and sectors reached, upgrades, passives, Source,
+Fragments, the skill tree, statistics, codex discoveries and your settings. They are saved on your device and, if Steam Cloud is enabled
 for your account, synchronised through your Steam Cloud storage. We do not receive them.</li>
 <li><strong>Steam features.</strong> The game uses Steamworks for achievements, leaderboards, screenshots and
 cloud saves. Steam knows which Steam account is playing; the game itself does not send your Steam ID anywhere
@@ -35,6 +35,9 @@ else.</li>
 <li><strong>Leaderboards.</strong> When you reach a leaderboard result (full clear time, guardians defeated,
 agents destroyed), the score is uploaded to Steam and shown to other players together with your Steam profile
 name and avatar, as Steam leaderboards always are.</li>
+<li><strong>Photos.</strong> Photo mode and the clean screenshot key save PNG images to the Pixel Glitch
+folder in your Pictures folder and add them to your Steam screenshot library. They stay on your device and in
+Steam unless you share them yourself.</li>
 <li><strong>Feedback you choose to send.</strong> The in-game feedback page copies your text and opens the
 game&rsquo;s Steam Community discussions, or your email app. Nothing is sent until you post or send it
 yourself; a Steam discussion post is public under your Steam profile name.</li>
@@ -52,11 +55,13 @@ fixing errors, using play statistics. Legal basis: your consent.</li>
 </ul>
 """),
     ("Play Statistics and Your Consent", """
-<p>The game can ask whether you want to share anonymous play statistics. Nothing is collected until you answer
-yes: if you decline, no analytics service starts and no statistics leave your device.</p>
+<p>A few minutes into your first session the game asks whether you want to share anonymous play statistics.
+Nothing is sent until you answer yes: if you decline, no analytics service starts, the statistics held in
+memory while the question was open are discarded and nothing leaves your device.</p>
 <p>If you agree, the game sends statistics to <strong>GameAnalytics</strong> (Denmark):
-progress milestones (layers and sectors cleared, guardians, reboots), upgrades bought, session length, settings
-changes, the game version, your device type and operating system, and error reports. The statistics are not
+progress milestones (layers and sectors cleared, layers failed, guardians, reboots, achievements), upgrades
+bought, passive and skill tree choices, tutorial, guide and photo mode use, offline earnings, session length,
+language and settings changes, the game version, your device type and operating system, and error reports. The statistics are not
 linked to your Steam account. GameAnalytics processes the IP address your device uses to reach it in order to
 deliver the data.</p>
 <p>You can change your mind at any time with Settings &rarr; Share play statistics. Turning it off stops
@@ -139,8 +144,8 @@ not earn.</li>
 <li>Copy, sell or redistribute the Game or any part of it.</li>
 </ul>
 <p>What you do in your own single-player save is your business; the rules above protect the leaderboards and
-achievements other players compete on. Automation built into the Game itself, such as the Backdoor and
-automation upgrades, is part of the Game and always allowed.</p>
+achievements other players compete on. Everything built into the Game itself, such as permanent packets, the
+Backdoor and Daemon Turrets, passives and the skill tree, is part of the Game and always allowed.</p>
 """),
     ("Purchase and Refunds", """
 <p>The Game is a one-time purchase on Steam and contains no in-app purchases, loot boxes or virtual currency
