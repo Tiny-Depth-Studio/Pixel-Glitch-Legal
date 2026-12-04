@@ -17,7 +17,7 @@ python site/build_site.py                       # render every page
 | --- | --- |
 | `site/extract.py` | reads the game project's localization tables (through its `Tools/Localization/loclib.py`) and content catalogs (`Tools/Steam/steam_metadata.py`), writes `site/data/game.json`. |
 | `site/data/game.json` | **generated, committed.** Guide topic order, agents, elite skills, exploits, run and Source upgrades, achievements, leaderboards, and every text in all 31 languages. Committed so a build needs no game checkout. |
-| `site/build_site.py` | renders `index.html`, `player_guide_<code>.html` (31), `privacy-policy.html`, `terms-of-service.html`, `404.html`. `STEAM_APP_ID` switches the Steam buttons on. |
+| `site/build_site.py` | renders `index.html`, `player_guide_<code>.html` (31; codes as in the game except Latin American Spanish, `es_la` like Clicker Ore's guide, `PAGE_CODE`), `privacy-policy.html`, `terms-of-service.html`, `404.html`. `STEAM_APP_ID` switches the Steam buttons on. |
 | `site/legal.py` | Privacy Policy and Terms of Service sections and their date. |
 | `site/style.py` | the shared stylesheet (dark terminal theme, light theme by `prefers-color-scheme`). |
 | `assets/` | images from the marketing repository's `PixelGlitch/SteamArt` (screenshots, hero, logo, header), favicon, achievement icons from `Tools/Steam/AchievementIcons`. |

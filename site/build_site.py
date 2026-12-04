@@ -25,6 +25,7 @@ import style
 
 GAME = "Pixel Glitch"
 STEAM_APP_ID = 5792760
+PAGE_CODE = {"es_419": "es_la"}
 EMAIL = "tinydepthstudio@gmail.com"
 STUDIO = "Tiny Depth Studio"
 STUDIO_URL = "https://tiny-depth-studio.github.io/"
@@ -148,9 +149,9 @@ def landing(data):
         'width="640" height="360" loading="lazy"></a>' % (name, name, esc(alt)) for name, alt in SHOTS)
     languages = sorted(data["languages"], key=lambda language: (language["code"] != "en", language["name"].casefold()))
     tiles = "\n".join(
-        '      <a class="lang-card" href="player_guide_%s.html" hreflang="%s" lang="%s"%s>'
+        '      <a class="lang-card" href="%s" hreflang="%s" lang="%s"%s>'
         '<span class="lang-code">%s</span><span>%s</span></a>'
-        % (language["code"], language["html_lang"], language["html_lang"], ' dir="rtl"' if language["rtl"] else "",
+        % (guide_page(language), language["html_lang"], language["html_lang"], ' dir="rtl"' if language["rtl"] else "",
            esc(language["html_lang"]), esc(language["name"])) for language in languages)
     discussions = discussions_url()
     community = (' <a class="btn ghost" href="%s">Steam discussions</a>' % esc(discussions)) if discussions else ""
@@ -234,6 +235,12 @@ def entries(items, text, css):
     return '    <dl class="entries %s">\n%s\n    </dl>' % (css, rows)
 
 
+def guide_page(language):
+    """File name of a language's guide page. Codes follow the game, except Latin American Spanish, which keeps the
+    name Clicker-Ore-Legal uses (es_la), so every game site names its guide pages the same way."""
+    return "player_guide_%s.html" % PAGE_CODE.get(language["code"], language["code"])
+
+
 def guide(data, language):
     code = language["code"]
     text = data["texts"][code]
@@ -263,11 +270,11 @@ def guide(data, language):
         'loading="lazy"><div><strong>%s</strong><span>%s</span></div></div>'
         % (item["api"], esc(text[item["name"]]), esc(text[item["info"]])) for item in data["achievements"])
     boards = "".join("<li>%s</li>" % esc(text[key]) for key in data["leaderboards"])
-    others = " ".join('<a href="player_guide_%s.html" hreflang="%s">%s</a>'
-                      % (other["code"], other["html_lang"], esc(other["name"]))
+    others = " ".join('<a href="%s" hreflang="%s">%s</a>'
+                      % (guide_page(other), other["html_lang"], esc(other["name"]))
                       for other in data["languages"] if other["code"] != code)
-    alternates = "".join('<link rel="alternate" hreflang="%s" href="%splayer_guide_%s.html">\n'
-                         % (other["html_lang"], SITE_URL, other["code"]) for other in data["languages"])
+    alternates = "".join('<link rel="alternate" hreflang="%s" href="%s%s">\n'
+                         % (other["html_lang"], SITE_URL, guide_page(other)) for other in data["languages"])
     body = """<main class="wrap narrow doc">
   <a class="kicker" href="index.html">&larr; {game}</a>
   <h1>{game} &middot; {title}</h1>
@@ -320,7 +327,7 @@ def guide(data, language):
            language_label=esc(text["ui.settings.tab.language"]), others=others)
     page = head("%s - %s" % (GAME, title), DESCRIPTION, '<a href="index.html">Home</a>', lang=language["html_lang"],
                 rtl=language["rtl"], extra_head=alternates)
-    write("player_guide_%s.html" % code, page + body + foot(privacy=text["ui.settings.privacy_policy"],
+    write(guide_page(language), page + body + foot(privacy=text["ui.settings.privacy_policy"],
                                                              terms=text["ui.settings.terms_of_service"]))
 
 
