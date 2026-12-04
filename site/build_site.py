@@ -21,7 +21,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
 import legal
-import style
+import landing_style as style
 
 GAME = "Pixel Glitch"
 STEAM_APP_ID = 5792760
@@ -86,8 +86,9 @@ HEAD = """<!DOCTYPE html>
 <body>
 <div class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="{prefix}index.html">PIXEL<span>_</span>GLITCH</a>
-    <nav aria-label="Sections">{nav}</nav>
+    <a class="topbar-brand" href="{prefix}index.html">PIXEL<span>_</span>GLITCH</a>
+    <nav class="topbar-nav" aria-label="Sections">{nav}</nav>
+    {cta}
   </div>
 </div>
 """
@@ -122,7 +123,7 @@ def discussions_url():
 def head(title, description, nav, prefix="", lang="en", rtl=False, extra_head="", csp=CSP):
     return HEAD.format(lang=lang, dir=' dir="rtl"' if rtl else "", csp=csp, title=esc(title),
                        description=esc(description), site=SITE_URL, prefix=prefix, extra_head=extra_head,
-                       css=style.CSS, nav=nav)
+                       css=style.CSS, nav=nav, cta=topbar_cta())
 
 
 def foot(prefix="", privacy="Privacy Policy", terms="Terms of Service"):
@@ -134,7 +135,14 @@ def steam_button(label_live="Wishlist on Steam"):
     url = store_url()
     if url:
         return '<a class="btn" href="%s">%s</a>' % (esc(url), label_live)
-    return '<span class="btn muted">Coming soon to Steam</span>'
+    return '<span class="btn soon" aria-disabled="true">Coming soon to Steam</span>'
+
+
+def topbar_cta():
+    url = store_url()
+    if url:
+        return '<a class="btn sm topbar-cta" href="%s">Wishlist</a>' % esc(url)
+    return '<span class="btn sm topbar-cta soon" aria-disabled="true">Coming soon</span>'
 
 
 def landing(data):
@@ -142,7 +150,7 @@ def landing(data):
            '<a href="#legal">Legal</a>')
     chips = "".join('<span class="chip %s">%s</span>' % (kind, esc(text)) for kind, text in CHIPS)
     features = "\n".join(
-        '      <div class="feature %s"><h3>%s</h3><p>%s</p></div>' % (kind, esc(title), esc(text))
+        '      <div class="card feature %s"><h3>%s</h3><p>%s</p></div>' % (kind, esc(title), esc(text))
         for kind, title, text in FEATURES)
     shots = "\n".join(
         '      <a class="shot" href="assets/shots/%s.jpg"><img src="assets/shots/%s_thumb.jpg" alt="%s" '
@@ -161,7 +169,7 @@ def landing(data):
     <a class="kicker" href="{studio_url}">{studio}</a>
     <h1><img class="hero-logo" src="assets/logo.png" alt="{game}" width="1220" height="584"></h1>
     <p class="lede">{description}</p>
-    <div class="actions">
+    <div class="hero-actions">
       {steam}
       <a class="btn ghost" href="#guide">Read the player guide</a>
     </div>
@@ -174,10 +182,10 @@ def landing(data):
       <div class="block-head">
         <span class="kicker">The breach</span>
         <h2>A perfect simulation. Then you fire.</h2>
-        <p class="dek">An incremental pixel-destruction game where the city breaks cell by cell, and the system
+        <p class="block-dek">An incremental pixel-destruction game where the city breaks cell by cell, and the system
         sends programs to stop you.</p>
       </div>
-      <div class="features">
+      <div class="card-grid">
 {features}
       </div>
     </div>
@@ -187,7 +195,7 @@ def landing(data):
       <div class="block-head">
         <span class="kicker">Gallery</span>
         <h2>Inside the simulation</h2>
-        <p class="dek">{shot_count} screenshots from the game. Select one for the full 1920&times;1080 image.</p>
+        <p class="block-dek">{shot_count} screenshots from the game. Select one for the full 1920&times;1080 image.</p>
       </div>
       <div class="media-grid">
 {shots}
@@ -199,7 +207,7 @@ def landing(data):
       <div class="block-head">
         <span class="kicker">{language_count} languages</span>
         <h2>Player guide</h2>
-        <p class="dek">How to play, every agent, exploit and upgrade, the Reboot loop, achievements and
+        <p class="block-dek">How to play, every agent, exploit and upgrade, the Reboot loop, achievements and
         leaderboards. Each page uses the game's own text for that language, so names match what you see in the
         game. Pick yours:</p>
       </div>
@@ -213,7 +221,7 @@ def landing(data):
       <div class="block-head">
         <span class="kicker">Legal &amp; support</span>
         <h2>The small print</h2>
-        <p class="dek">What data the game handles, the rules for playing it, and how to reach us.</p>
+        <p class="block-dek">What data the game handles, the rules for playing it, and how to reach us.</p>
       </div>
       <div class="legal-row">
         <a class="btn ghost" href="privacy-policy.html">Privacy Policy</a>
@@ -349,13 +357,17 @@ def legal_page(name, title, intro, sections):
 
 
 def not_found():
-    body = """<main class="wrap narrow doc">
-  <span class="kicker">404 &middot; segmentation fault</span>
-  <h1>Nothing at this address</h1>
-  <p class="intro">This page does not exist. It may have moved, or the link was mistyped.</p>
-  <div class="actions"><a class="btn" href="{site}">Back to {game}</a>
-  <a class="btn ghost" href="{site}#guide">Player guide</a></div>
-</main>
+    body = """<header class="hero">
+  <div class="wrap">
+    <span class="kicker">404 &middot; segmentation fault</span>
+    <h1 class="title">Nothing at this address</h1>
+    <p class="lede">This page does not exist. It may have moved, or the link was mistyped.</p>
+    <div class="hero-actions">
+      <a class="btn" href="{site}">Back to {game}</a>
+      <a class="btn ghost" href="{site}#guide">Player guide</a>
+    </div>
+  </div>
+</header>
 """.format(site=SITE_URL, game=GAME)
     page = head("Page not found - %s" % GAME, DESCRIPTION, "", prefix=SITE_URL,
                 extra_head='<meta name="robots" content="noindex">\n')
