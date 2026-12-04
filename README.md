@@ -30,3 +30,10 @@ python site/build_site.py                       # render every page
   online feature, analytics keys), update `site/legal.py` and `UPDATED` in the same change.
 - **No JavaScript.** Every page carries a Content-Security-Policy `<meta>`: no script, no forms, no `<base>`,
   images only from this site. `style-src 'unsafe-inline'` only allows the inline stylesheet.
+
+## How it stays current
+
+No scheduled workflow yet: the store page is not public, so there is no Steam data to fetch. After a change to the
+game's texts, `site/legal.py` or `site/style.py`, run the two commands above and push. Once the store page is public,
+this site gets `site/steam.py` and `.github/workflows/steam-refresh.yml` like `Button-Islands-Legal`, and the store art
+in `assets/` gives way to Steam's CDN. Dependabot (`.github/dependabot.yml`) keeps the workflow actions current from then on.
