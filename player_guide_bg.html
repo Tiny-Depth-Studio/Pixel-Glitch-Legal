@@ -2,18 +2,16 @@
 <html lang="bg">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark light">
 <title>Pixel Glitch - РЪКОВОДСТВО</title>
-<meta name="description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta name="description" content="Изстрелвай пакети с експлойти по съвършен пикселен град и гледай как се разтваря в код. Програми агенти закърпват щетите, преследват пакетите ти и отвръщат на удара. Подобрявай експлойтите си, разбий пазителя на всеки слой и пробий 100 слоя надълбоко.">
 <meta property="og:title" content="Pixel Glitch - РЪКОВОДСТВО">
-<meta property="og:description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta property="og:description" content="Изстрелвай пакети с експлойти по съвършен пикселен град и гледай как се разтваря в код. Програми агенти закърпват щетите, преследват пакетите ти и отвръщат на удара. Подобрявай експлойтите си, разбий пазителя на всеки слой и пробий 100 слоя надълбоко.">
 <meta property="og:image" content="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/assets/header.jpg">
-<meta property="og:type" content="website">
-<link rel="icon" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_bg.html">
 <link rel="alternate" hreflang="en" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_en.html">
 <link rel="alternate" hreflang="tr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_tr.html">
 <link rel="alternate" hreflang="fr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_fr.html">
@@ -45,450 +43,76 @@
 <link rel="alternate" hreflang="id" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_id.html">
 <link rel="alternate" hreflang="ms" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ms.html">
 <link rel="alternate" hreflang="ar" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ar.html">
-<style>
-  :root {
-    --font: "Segoe UI Variable Text", "Segoe UI", ui-sans-serif, system-ui, -apple-system, Inter, Roboto,
-            "Helvetica Neue", Arial, sans-serif;
-    --font-display: "Segoe UI Variable Display", "Segoe UI", ui-sans-serif, system-ui, -apple-system, Inter, Roboto,
-                    "Helvetica Neue", Arial, sans-serif;
-    --font-mono: "Cascadia Mono", "SF Mono", "JetBrains Mono", Menlo, Consolas, ui-monospace, monospace;
-    --radius: 14px;
-    --radius-sm: 12px;
-    --radius-btn: 10px;
-    --radius-chip: 999px;
-    --wrap: 1120px;
-  }
-
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: var(--font);
-    font-size: 17px;
-    line-height: 1.6;
-    text-align: center;
-    -webkit-font-smoothing: antialiased;
-  }
-  img { max-width: 100%; height: auto; display: block; }
-  a { color: var(--link, var(--accent-strong)); text-decoration: none; }
-  a:hover { color: var(--link-hover, var(--accent)); }
-  a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
-  h1, h2, h3 {
-    margin: 0;
-    font-family: var(--font-display);
-    font-weight: 700;
-    line-height: 1.15;
-    letter-spacing: -0.02em;
-    text-wrap: balance;
-  }
-
-  .wrap {
-    width: min(var(--wrap), 100%);
-    margin: 0 auto;
-    padding: 0 clamp(1.1rem, 5vw, 2.6rem);
-  }
-  .narrow { --wrap: 820px; }
-
-  /* ---------- top bar ---------- */
-  .topbar {
-    position: sticky;
-    top: 0;
-    z-index: 30;
-    background: color-mix(in srgb, var(--bg) 85%, transparent);
-    border-bottom: 1px solid var(--line);
-    backdrop-filter: blur(14px) saturate(140%);
-  }
-  .topbar-inner {
-    width: min(var(--wrap), 100%);
-    min-height: 3.6rem;
-    margin: 0 auto;
-    padding: 0.6rem clamp(1.1rem, 5vw, 2.6rem);
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    align-items: center;
-    gap: 1rem;
-  }
-  .topbar-brand {
-    justify-self: start;
-    display: inline-flex;
-    align-items: center;
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: 0.98rem;
-    color: var(--text);
-  }
-  .topbar-brand:hover { color: var(--text); }
-  .topbar-brand img { width: 28px; height: 28px; margin-inline-end: 0.55rem; }
-  .topbar-nav { display: flex; gap: 1.4rem; font-size: 0.9rem; font-weight: 500; }
-  .topbar-nav a { color: var(--text-dim); }
-  .topbar-nav a:hover { color: var(--text); }
-  .topbar-cta { justify-self: end; }
-
-  /* ---------- buttons ---------- */
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    font-family: inherit;
-    font-size: 0.95rem;
-    font-weight: 600;
-    line-height: 1.3;
-    padding: 0.7rem 1.4rem;
-    border-radius: var(--radius-btn);
-    border: 1px solid transparent;
-    background: var(--accent);
-    color: var(--on-accent);
-    transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
-  }
-  .btn:hover { color: var(--on-accent); transform: translateY(-1px); }
-  .btn.sm { padding: 0.45rem 1rem; font-size: 0.86rem; }
-  .btn.ghost { background: var(--card); color: var(--text); border-color: var(--line-strong); box-shadow: none; }
-  .btn.ghost:hover { background: var(--card-hover); color: var(--text); }
-  .btn.soon, .btn.soon:hover {
-    cursor: default;
-    transform: none;
-    background: var(--card);
-    color: var(--text-dim);
-    border: 1px dashed var(--line-strong);
-    box-shadow: none;
-  }
-
-  /* ---------- hero ---------- */
-  .hero {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    padding: clamp(4rem, 11vw, 7rem) 0 clamp(3rem, 8vw, 5rem);
-  }
-  .hero-bg {
-    position: absolute;
-    inset: 0;
-    z-index: -2;
-    background-size: cover;
-    background-position: center;
-  }
-  .kicker {
-    display: inline-block;
-    font-size: 0.74rem;
-    font-weight: 600;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 1rem;
-  }
-  .hero h1 { font-size: clamp(2.6rem, 8vw, 4.6rem); line-height: 1.04; margin-bottom: 1rem; }
-  .lede {
-    color: var(--text-dim);
-    font-size: clamp(1.02rem, 2.3vw, 1.2rem);
-    max-width: 58ch;
-    margin: 0 auto 1.8rem;
-  }
-  .hero-actions {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-bottom: 1.7rem;
-  }
-  .chips { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.4rem; }
-  .chip {
-    font-size: 0.77rem;
-    font-weight: 500;
-    padding: 0.27rem 0.72rem;
-    border-radius: var(--radius-chip);
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: var(--text-dim);
-  }
-  .chip.hot { color: var(--accent-strong); border-color: var(--line-strong); }
-  .hero-art {
-    display: block;
-    width: min(760px, 100%);
-    margin: clamp(2.2rem, 6vw, 3.4rem) auto 0;
-    border-radius: var(--radius);
-    overflow: hidden;
-    border: 1px solid var(--line-strong);
-  }
-
-  /* ---------- sections ---------- */
-  section.block { padding: clamp(3rem, 8vw, 5rem) 0; }
-  section.block + section.block { border-top: 1px solid var(--line); }
-  .block-head { margin-bottom: clamp(1.6rem, 4vw, 2.4rem); }
-  .block-head .kicker { margin-bottom: 0.6rem; }
-  .block-head h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); }
-  .block-dek { color: var(--text-dim); font-size: 1rem; max-width: 58ch; margin: 0.7rem auto 0; }
-  .block-more { margin-top: clamp(1.6rem, 4vw, 2.2rem); }
-
-  /* ---------- cards ---------- */
-  .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 1rem; }
-  .card {
-    display: flex;
-    flex-direction: column;
-    gap: 0.6rem;
-    text-align: left;
-    padding: 1.4rem 1.5rem;
-    border-radius: var(--radius);
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: inherit;
-    transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
-  }
-  a.card:hover, .card.lift:hover {
-    color: inherit;
-    transform: translateY(-3px);
-    background: var(--card-hover);
-    border-color: var(--line-strong);
-  }
-  .card h3 { font-size: 1.06rem; line-height: 1.32; }
-  .card p { margin: 0; font-size: 0.93rem; color: var(--text-dim); }
-  .card-meta { display: flex; gap: 0.55rem; flex-wrap: wrap; font-size: 0.75rem; color: var(--text-faint); }
-  .card .more { margin-top: auto; font-size: 0.86rem; font-weight: 600; color: var(--link, var(--accent-strong)); }
-
-  /* ---------- media ---------- */
-  .media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(248px, 100%), 1fr)); gap: 0.85rem; }
-  .shot {
-    position: relative;
-    display: block;
-    border-radius: var(--radius-sm);
-    overflow: hidden;
-    border: 1px solid var(--line);
-    background: var(--bg-soft);
-    transition: transform 0.18s ease, border-color 0.18s ease;
-  }
-  .shot:hover { transform: translateY(-3px); border-color: var(--line-strong); }
-  .shot img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform 0.35s ease; }
-  .shot:hover img { transform: scale(1.04); }
-  .shot.trailer { grid-column: span 2; }
-  .shot.trailer::after {
-    content: "\25B6";
-    position: absolute;
-    inset: 0;
-    display: grid;
-    place-items: center;
-    font-size: 2.2rem;
-    color: #ffffff;
-    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.6);
-    background: linear-gradient(180deg, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.4));
-  }
-
-  /* ---------- languages ---------- */
-  .lang-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 0.7rem; }
-  .lang-card {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    text-align: left;
-    padding: 0.85rem 1rem;
-    border-radius: var(--radius-sm);
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: var(--text);
-    transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease;
-  }
-  .lang-card:hover { color: var(--text); transform: translateY(-2px); background: var(--card-hover); border-color: var(--line-strong); }
-
-  /* ---------- legal row + footer ---------- */
-  .legal-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.7rem; }
-  footer.site {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.45rem;
-    padding: 2.4rem 0 3.4rem;
-    border-top: 1px solid var(--line);
-    color: var(--text-faint);
-    font-size: 0.86rem;
-  }
-  footer.site a { color: var(--text-dim); }
-  footer.site a:hover { color: var(--text); }
-
-  /* ---------- long text pages ---------- */
-  .doc { text-align: start; padding: clamp(2rem, 5vw, 3.5rem) 0 2rem; }
-
-  @media (max-width: 860px) {
-    .topbar-inner { grid-template-columns: 1fr auto; }
-    .topbar-nav { display: none; }
-    .shot.trailer { grid-column: span 1; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .btn, .card, .shot, .shot img, .lang-card { transition: none; }
-  }
-
-:root {
-  --bg: #050b08;
-  --bg-soft: #0a140f;
-  --card: #0c1912;
-  --card-hover: #102117;
-  --text: #d8f5e2;
-  --text-dim: #8fb89d;
-  --text-faint: #5d7f69;
-  --accent: #3dff7a;
-  --accent-strong: #7dffa6;
-  --on-accent: #04110a;
-  --agent: #ff4d6d;
-  --amber: #ffb347;
-  --line: #12261a;
-  --line-strong: #1c3a28;
-  --font-display: var(--font-mono);
-  --radius: 6px;
-  --radius-sm: 4px;
-  --radius-btn: 4px;
-  --radius-chip: 3px;
-}
-@media (prefers-color-scheme: light) {
-  :root {
-    --bg: #eef5f0;
-    --bg-soft: #e2ece5;
-    --card: #f6fbf8;
-    --card-hover: #ffffff;
-    --text: #0f2418;
-    --text-dim: #3f5d4a;
-    --text-faint: #6b8574;
-    --accent: #0e8a3c;
-    --accent-strong: #0a6b2e;
-    --on-accent: #ffffff;
-    --agent: #c4243f;
-    --amber: #a85d00;
-    --line: #d6e4da;
-    --line-strong: #c3d6c9;
-  }
-}
-::selection { background: var(--accent); color: var(--on-accent); }
-h1, h2, h3 { letter-spacing: 0.01em; }
-.kicker { font-family: var(--font-mono); }
-
-.topbar-brand { letter-spacing: 0.06em; }
-.topbar-brand span { color: var(--accent); }
-
-.btn {
-  font-family: var(--font-mono); font-weight: 700; letter-spacing: 0.04em;
-  box-shadow: 0 0 24px color-mix(in srgb, var(--accent) 28%, transparent);
-}
-.btn:hover { background: var(--accent-strong); }
-.btn.ghost { background: transparent; color: var(--accent-strong); border-color: var(--line-strong); }
-.btn.ghost:hover { background: transparent; color: var(--accent-strong); border-color: var(--accent); }
-
-.hero::after {
-  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background:
-    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.18) 0 1px, transparent 1px 3px),
-    linear-gradient(180deg, transparent 40%, var(--bg) 100%);
-}
-.hero-bg { opacity: 0.38; filter: saturate(1.1); }
-.hero-logo { width: min(560px, 90%); margin: 0 auto; image-rendering: pixelated; }
-.hero h1.title { color: var(--accent); }
-.lede { color: var(--text); }
-.chip { font-family: var(--font-mono); letter-spacing: 0.05em; }
-.chip.hot { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--line-strong)); }
-
-.card.feature h3 { color: var(--accent-strong); }
-.card.feature.agent h3 { color: var(--agent); }
-.card.feature.amber h3 { color: var(--amber); }
-.shot { background: #000; }
-.lang-card:hover { border-color: var(--accent); }
-.lang-code {
-  font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; color: var(--on-accent); background: var(--accent);
-  padding: 0.15rem 0.35rem; border-radius: 2px; min-width: 3.2rem; text-align: center; text-transform: uppercase;
-}
-
-.doc a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--accent-strong) 40%, transparent); }
-.doc a:hover { text-decoration-color: var(--accent-strong); }
-.doc a.kicker, .doc .guide-nav a { text-decoration: none; }
-.doc h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); margin: 0 0 0.4rem; color: var(--accent); }
-.doc h2 { font-size: clamp(1.3rem, 3vw, 1.6rem); margin: 0 0 0.6rem; }
-.doc h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
-.doc .updated { font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-faint); margin: 0 0 2rem; }
-.doc .intro {
-  color: var(--text-dim); padding: 1rem 1.2rem; background: var(--card);
-  border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; margin: 0 0 2.4rem;
-}
-.doc section { margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
-.doc section:last-of-type { border-bottom: none; }
-.doc section h2 { font-size: 1.35rem; display: flex; gap: 0.7rem; align-items: baseline; color: var(--text); margin-bottom: 1.2rem; }
-.doc h2 .num { color: var(--accent); font-size: 0.85rem; font-weight: 400; }
-.doc p { margin: 0 0 0.9rem; }
-.doc ul { margin: 0.5rem 0 0.9rem; padding-left: 1.3rem; }
-.doc li { margin-bottom: 0.45rem; }
-.doc strong { color: var(--accent-strong); font-weight: 600; }
-.contact {
-  background: var(--card); border: 1px solid var(--line-strong); border-radius: 6px; padding: 1rem 1.2rem;
-  font-family: var(--font-mono);
-}
-
-.guide-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 2.4rem; }
-.guide-nav a {
-  font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.05em;
-  padding: 0.3rem 0.7rem; border: 1px solid var(--line-strong); border-radius: 3px; color: var(--text-dim);
-}
-.guide-nav a:hover { color: var(--accent-strong); border-color: var(--accent); }
-.topic { margin-bottom: 1.6rem; }
-.topic h3 { color: var(--accent-strong); font-size: 1.1rem; }
-.topic p { margin: 0 0 0.5rem; }
-dl.entries { display: grid; grid-template-columns: minmax(150px, max-content) 1fr; gap: 0.55rem 1.4rem; margin: 0; }
-dl.entries dt { font-family: var(--font-mono); font-weight: 700; color: var(--accent-strong); }
-dl.entries.agents dt { color: var(--agent); }
-dl.entries.source dt { color: var(--amber); }
-dl.entries dd { margin: 0; color: var(--text-dim); }
-.achievements { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 0.6rem; }
-.achievement {
-  display: flex; gap: 0.8rem; align-items: center; padding: 0.6rem 0.8rem;
-  background: var(--card); border: 1px solid var(--line); border-radius: 4px;
-}
-.achievement img { width: 48px; height: 48px; image-rendering: pixelated; border-radius: 3px; flex: none; }
-.achievement strong { display: block; font-family: var(--font-mono); font-size: 0.92rem; color: var(--text); }
-.achievement span { color: var(--text-dim); font-size: 0.88rem; }
-.boards { margin: 0; padding-left: 1.2rem; }
-.sources { color: var(--text-faint); font-size: 0.85rem; margin-top: 2.4rem; }
-
-[dir="rtl"] .doc .intro { border-left: none; border-right: 3px solid var(--accent); border-radius: 6px 0 0 6px; }
-[dir="rtl"] .doc ul, [dir="rtl"] .boards { padding-left: 0; padding-right: 1.3rem; }
-
-@media (max-width: 640px) {
-  dl.entries { grid-template-columns: 1fr; gap: 0.1rem; }
-  dl.entries dd { margin-bottom: 0.7rem; }
-}
-</style>
+<link rel="alternate" hreflang="x-default" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_en.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="topbar">
   <div class="topbar-inner">
-    <a class="topbar-brand" href="index.html">PIXEL<span>_</span>GLITCH</a>
-    <nav class="topbar-nav" aria-label="Sections"><a href="index.html">Home</a></nav>
-    <a class="btn sm topbar-cta" href="https://store.steampowered.com/app/5792760/">Wishlist</a>
+    <a class="topbar-brand" href="bg/"><span lang="en" translate="no">Pixel Glitch</span></a>
+    <nav class="topbar-nav" aria-label="Pixel Glitch"><a href="bg/">Начало</a><a href="bg/#guide">Ръководство</a><a href="bg/#legal">Правна информация</a></nav>
+    <div class="topbar-end"><span class="btn sm soon topbar-cta" aria-disabled="true">Очаквайте скоро</span><details class="lang-menu"><summary aria-label="Език: Български"><img src="/assets/flags/bg.svg" alt="" width="24" height="16"><span>BG</span></summary><ul class="lang-list"><li><a href="player_guide_en.html" hreflang="en" lang="en"><img src="/assets/flags/en.svg" alt="" width="24" height="16" loading="lazy"><span>English</span></a></li><li><a href="player_guide_tr.html" hreflang="tr" lang="tr"><img src="/assets/flags/tr.svg" alt="" width="24" height="16" loading="lazy"><span>Türkçe</span></a></li><li><a href="player_guide_fr.html" hreflang="fr" lang="fr"><img src="/assets/flags/fr.svg" alt="" width="24" height="16" loading="lazy"><span>Français</span></a></li><li><a href="player_guide_it.html" hreflang="it" lang="it"><img src="/assets/flags/it.svg" alt="" width="24" height="16" loading="lazy"><span>Italiano</span></a></li><li><a href="player_guide_de.html" hreflang="de" lang="de"><img src="/assets/flags/de.svg" alt="" width="24" height="16" loading="lazy"><span>Deutsch</span></a></li><li><a href="player_guide_es.html" hreflang="es" lang="es"><img src="/assets/flags/es.svg" alt="" width="24" height="16" loading="lazy"><span>Español (España)</span></a></li><li><a href="player_guide_es_la.html" hreflang="es-419" lang="es-419"><img src="/assets/flags/es_la.svg" alt="" width="24" height="16" loading="lazy"><span>Español (Latinoamérica)</span></a></li><li><a href="player_guide_pt.html" hreflang="pt-PT" lang="pt-PT"><img src="/assets/flags/pt.svg" alt="" width="24" height="16" loading="lazy"><span>Português (Portugal)</span></a></li><li><a href="player_guide_pt_br.html" hreflang="pt-BR" lang="pt-BR"><img src="/assets/flags/pt_br.svg" alt="" width="24" height="16" loading="lazy"><span>Português (Brasil)</span></a></li><li><a href="player_guide_nl.html" hreflang="nl" lang="nl"><img src="/assets/flags/nl.svg" alt="" width="24" height="16" loading="lazy"><span>Nederlands</span></a></li><li><a href="player_guide_da.html" hreflang="da" lang="da"><img src="/assets/flags/da.svg" alt="" width="24" height="16" loading="lazy"><span>Dansk</span></a></li><li><a href="player_guide_no.html" hreflang="nb" lang="nb"><img src="/assets/flags/no.svg" alt="" width="24" height="16" loading="lazy"><span>Norsk</span></a></li><li><a href="player_guide_sv.html" hreflang="sv" lang="sv"><img src="/assets/flags/sv.svg" alt="" width="24" height="16" loading="lazy"><span>Svenska</span></a></li><li><a href="player_guide_fi.html" hreflang="fi" lang="fi"><img src="/assets/flags/fi.svg" alt="" width="24" height="16" loading="lazy"><span>Suomi</span></a></li><li><a href="player_guide_pl.html" hreflang="pl" lang="pl"><img src="/assets/flags/pl.svg" alt="" width="24" height="16" loading="lazy"><span>Polski</span></a></li><li><a href="player_guide_cs.html" hreflang="cs" lang="cs"><img src="/assets/flags/cs.svg" alt="" width="24" height="16" loading="lazy"><span>Čeština</span></a></li><li><a href="player_guide_hu.html" hreflang="hu" lang="hu"><img src="/assets/flags/hu.svg" alt="" width="24" height="16" loading="lazy"><span>Magyar</span></a></li><li><a href="player_guide_ro.html" hreflang="ro" lang="ro"><img src="/assets/flags/ro.svg" alt="" width="24" height="16" loading="lazy"><span>Română</span></a></li><li><a href="player_guide_bg.html" hreflang="bg" lang="bg" aria-current="page"><img src="/assets/flags/bg.svg" alt="" width="24" height="16" loading="lazy"><span>Български</span></a></li><li><a href="player_guide_el.html" hreflang="el" lang="el"><img src="/assets/flags/el.svg" alt="" width="24" height="16" loading="lazy"><span>Ελληνικά</span></a></li><li><a href="player_guide_ru.html" hreflang="ru" lang="ru"><img src="/assets/flags/ru.svg" alt="" width="24" height="16" loading="lazy"><span>Русский</span></a></li><li><a href="player_guide_uk.html" hreflang="uk" lang="uk"><img src="/assets/flags/uk.svg" alt="" width="24" height="16" loading="lazy"><span>Українська</span></a></li><li><a href="player_guide_zh_hans.html" hreflang="zh-Hans" lang="zh-Hans"><img src="/assets/flags/zh_hans.svg" alt="" width="24" height="16" loading="lazy"><span>简体中文</span></a></li><li><a href="player_guide_zh_hant.html" hreflang="zh-Hant" lang="zh-Hant"><img src="/assets/flags/zh_hant.svg" alt="" width="24" height="16" loading="lazy"><span>繁體中文</span></a></li><li><a href="player_guide_ja.html" hreflang="ja" lang="ja"><img src="/assets/flags/ja.svg" alt="" width="24" height="16" loading="lazy"><span>日本語</span></a></li><li><a href="player_guide_ko.html" hreflang="ko" lang="ko"><img src="/assets/flags/ko.svg" alt="" width="24" height="16" loading="lazy"><span>한국어</span></a></li><li><a href="player_guide_th.html" hreflang="th" lang="th"><img src="/assets/flags/th.svg" alt="" width="24" height="16" loading="lazy"><span>ไทย</span></a></li><li><a href="player_guide_vi.html" hreflang="vi" lang="vi"><img src="/assets/flags/vi.svg" alt="" width="24" height="16" loading="lazy"><span>Tiếng Việt</span></a></li><li><a href="player_guide_id.html" hreflang="id" lang="id"><img src="/assets/flags/id.svg" alt="" width="24" height="16" loading="lazy"><span>Bahasa Indonesia</span></a></li><li><a href="player_guide_ms.html" hreflang="ms" lang="ms"><img src="/assets/flags/ms.svg" alt="" width="24" height="16" loading="lazy"><span>Bahasa Melayu</span></a></li><li><a href="player_guide_ar.html" hreflang="ar" lang="ar" dir="rtl"><img src="/assets/flags/ar.svg" alt="" width="24" height="16" loading="lazy"><span>العربية</span></a></li></ul></details></div>
   </div>
 </div>
-<main class="wrap narrow doc">
-  <a class="kicker" href="index.html">&larr; Pixel Glitch</a>
-  <h1>Pixel Glitch &middot; РЪКОВОДСТВО</h1>
-  <nav class="guide-nav" aria-label="РЪКОВОДСТВО"><a href="#howto">РЪКОВОДСТВО</a><a href="#agents">АГЕНТИ</a><a href="#elites">ЕЛИТ</a><a href="#exploits">ЕКСПЛОЙТИ</a><a href="#upgrades">ПОДОБРЕНИЯ</a><a href="#source">КОД</a><a href="#achievements">ПОСТИЖЕНИЯ</a><a href="#leaderboards">КЛАСАЦИИ</a></nav>
-  <section id="howto">
-    <h2>РЪКОВОДСТВО</h2>
-    <div class="topic" id="topic-basics"><h3>Пакети и BIT</h3><p>Кликни или задръж върху празно място в сектора, например небето или дупките, които си пробил, за да изстрелваш залпове от пакети с експлойти. Клик върху плътна сграда не изстрелва нищо.</p><p>Пакетите отскачат между сградите и нанасят щети на всяка клетка, която ударят.</p><p>Счупената клетка се превръща в глиф и се разтваря в BIT, валутата на цикъла.</p><p>Постоянните пакети отскачат сами, така че градът се руши дори докато само гледаш. Когато агент унищожи някой от тях, на негово място пада нов.</p><p>Когато слой започне или времето за слоя изтече, екранът се изчиства и постоянните ти пакети падат обратно един след друг.</p></div>
-    <div class="topic" id="topic-bandwidth"><h3>Канал</h3><p>Всеки изстрелян залп използва един заряд на канала, показан с оранжевите точки в горната лента.</p><p>Зарядите се възстановяват с времето. Когато свършат, кликването не изстрелва нищо, докато не се върне заряд.</p><p>Подобрението Канал добавя заряди и ги възстановява по-бързо.</p></div>
-    <div class="topic" id="topic-upgrades"><h3>Подобрения</h3><p>Харчи BIT в раздела ПОДОБРЕНИЯ. Всяка покупка вдига нивото на подобрението и следващата му цена.</p><p>Нови подобрения се появяват, когато стигаш по-дълбоки сектори.</p><p>Подобренията от цикъла се нулират при Рестарт.</p></div>
-    <div class="topic" id="topic-corruption"><h3>Зараза и сектори</h3><p>Лентата на заразата показва каква част от текущия сектор вече е унищожена.</p><p>Избутай я отвъд златния маркер, за да пробиеш сектора и да продължиш към следващия.</p><p>По-късните сектори са по-големи и построени от по-здрави материали, но носят повече BIT.</p></div>
-    <div class="topic" id="topic-combo"><h3>Комбо</h3><p>Щом притежаваш подобрението Комбо двигател, сриването на много клетки в бърза последователност натрупва комбо множител за приходите ти от BIT.</p><p>Множителят избледнява, когато разрушението се забави.</p><p>Повече нива на Комбо двигател, пасивът Инерция и някои възли от дървото на уменията го правят по-силен.</p></div>
-    <div class="topic" id="topic-materials"><h3>Материали и броня</h3><p>Сградите са от различни материали. По-здравите искат повече попадения и носят повече BIT.</p><p>Бронираните материали не се влияят от слаби пакети: вдигни щетите с Пейлоуд или купи Бронебоец, за да ги пробиеш.</p><p>Щитовите генератори пазят сградите около себе си, затова първо унищожи генератора.</p><ul><li>БРОНИРАНИ СТЕНИ · много здрави препятствия</li><li>ОГЛЕДАЛНИ СТЕНИ · нечупливи, отблъскват пакетите</li><li>РЕГЕНЕРИРАЩИ СГРАДИ · сринатите части се връщат веднъж</li><li>ЩИТ ГЕНЕРАТОРИ · първо счупи генератора</li></ul></div>
-    <div class="topic" id="topic-agents"><h3>Агенти</h3><p>Програмите агенти защитават града. Едни кърпят счупените клетки, други преследват или блокират пакетите ти.</p><p>Удари агент с пакети, за да го унищожиш и да прибереш наградата в BIT.</p><p>Всеки нов тип агент се обявява с банер, когато се появи за първи път.</p><p>Броячът в горната лента показва колко агенти са активни.</p></div>
-    <div class="topic" id="topic-reboot"><h3>Рестарт</h3><p>Щом стигнеш достатъчно дълбоко, разделът КОД ти позволява Рестарт.</p><p>Рестартът приключва цикъла и те връща на първия слой: BIT, подобренията от цикъла и пасивите се нулират, а печалбата от цикъла се превръща в Код.</p><p>Кодът, подобренията за Код, Фрагментите и дървото на уменията остават.</p><p>Колкото повече спечелиш през цикъла, толкова повече Код получаваш.</p></div>
-    <div class="topic" id="topic-viruses"><h3>Специални експлойти</h3><p>По-дълбоките сектори разкриват специални експлойти в раздела ПОДОБРЕНИЯ.</p><p>Вместо да правят пакетите по-силни, те добавят нови начини за атака: верижни реакции, делящи се пакети, бомби, мълнии и още.</p><p>Комбинирай ги с подобренията на пакетите, за да пробиваш секторите по-бързо.</p></div>
-    <div class="topic" id="topic-guardian"><h3>Пазители</h3><p>Пробиването на последния сектор от слоя призовава неговия пазител, бос със собствени умения.</p><p>Някои пазители призовават щитови сфери: докато сфера кръжи около пазителя, той не получава щети, затова първо унищожи сферите.</p><p>Всяко попадение отнема само малка част от здравето на пазителя, затова дръж върху него постоянен поток от пакети.</p><p>Победи пазителя, преди времето за слоя да изтече, за да завършиш слоя. Всеки пазител пуска Фрагменти.</p></div>
-    <div class="topic" id="topic-layers"><h3>Слоеве</h3><p>Всеки слой е нов процедурно генериран град със собствени зони и цветове.</p><p>Завършването на слой стопява града в следващия, по-дълбок слой.</p><p>По-дълбоките слоеве носят повече BIT, но идват с по-здрави материали и по-силни агенти.</p><p>От втория слой нататък всеки слой има ограничение във времето.</p><p>Първото завършване на слой в даден цикъл ти носи избор на пасив.</p></div>
-    <div class="topic" id="topic-deadline"><h3>Време за слоя</h3><p>От втория слой нататък всеки слой има ограничение във времето. Таймерът под името на слоя показва оставащото време и става червен, когато то е на изчерпване.</p><p>Победи пазителя на слоя, преди времето да изтече. Таймерът отчита всички сектори на слоя и тече само докато играеш.</p><p>Ако времето изтече, се връщаш един слой назад и трябва да го завършиш отново. Никога не се връщаш с повече от един слой от най-дълбокия слой в този цикъл; там просто опитваш отново.</p><p>При изтекло време запазваш BIT, подобренията и пасивите си. Градът се възстановява и пакетите ти падат обратно.</p><p>Гратисен период в раздела КОД, пасивът Назаем време и клонът Часовник в дървото на уменията ти дават повече време.</p></div>
-    <div class="topic" id="topic-passives"><h3>Пасиви</h3><p>Пасивите се отключват, когато завършиш първия си слой. Всеки слой, който завършиш за първи път в даден цикъл, ти носи един избор на пасив.</p><p>Отвори бутона за пасиви в долната лента и избери една от три карти. Изборите те чакат; играта никога не спира заради тях.</p><p>Картите са обичайни, редки или легендарни. Повечето пасиви се натрупват; легендарните се появяват само в дълбоките слоеве.</p><p>Пасивите траят до следващия ти Рестарт. Повторното завършване на слой след изтекло време не дава нов избор.</p><p>Подобренията за Код Късметлийско теглене и Прозрение при избор подобряват изборите ти.</p></div>
-    <div class="topic" id="topic-skilltree"><h3>Дърво на уменията и Фрагменти</h3><p>Агентите понякога пускат виолетови Фрагменти, елитните агенти по-често, а всеки пазител винаги пуска няколко. Фрагментите са постоянни: Рестартът никога не ги отнема.</p><p>Щом стигнеш достатъчно дълбоко, в долната лента се появява бутонът за дървото на уменията.</p><p>Започвайки от ядрото, харчи Фрагменти за възли, свързани с вече притежавани. Шестте клона подсилват щетите, BIT, пакетите, специалните експлойти, лова на агенти и времето за слоя.</p><p>Крайъгълните камъни на външния пръстен са силни, но носят недостатък, показан в червено.</p><p>Нулирането връща всички Фрагменти безплатно. Дървото остава след всеки Рестарт.</p></div>
-    <div class="topic" id="topic-elites"><h3>Елитни агенти</h3><p>По-дълбоките слоеве пращат елитни агенти с допълнителни умения като броня, регенерация, щитове или телепортиране.</p><p>Името им изброява уменията им. Съсредоточи огъня си върху тях, преди да развалят работата ти.</p></div>
-    <div class="topic" id="topic-source"><h3>Код</h3><p>С Код купуваш постоянни подобрения в раздела КОД. Те оцеляват след всеки Рестарт.</p><p>Кодът увеличава и приходите ти от BIT.</p></div>
-    <div class="topic" id="topic-offline"><h3>Офлайн печалба</h3><p>Градът продължава да изпуска BIT, докато играта е затворена.</p><p>Когато се върнеш след известно време, част от приходите ти те чака.</p></div>
-    <div class="topic" id="topic-controls"><h3>Управление</h3><p>Кликни с левия бутон или задръж върху празно място, за да стреляш.</p><p>Върти колелцето на мишката над града, за да приближаваш и отдалечаваш. При пълно отдалечаване виждаш целия сектор.</p><p>Когато си приближил, задръж колелцето на мишката и влачи, за да местиш изгледа.</p><p>Където подсказката го предлага, задръж Shift, за да видиш формулата.</p><p>Повечето панели и раздели могат да се отварят и от клавиатурата. Натисни същия клавиш отново, за да затвориш панела.</p><p>Esc затваря най-горния панел.</p><p>Докато пишеш в текстово поле, клавишните комбинации не работят.</p></div>
-  </section>
-  <section id="agents">
-    <h2>АГЕНТИ</h2>
-    <dl class="entries agents">
+<main class="wrap" id="top">
+<div class="guide">
+  <nav class="guide-toc" aria-label="Съдържание">
+    <p class="toc-label">Съдържание</p>
+    <ol>
+      <li><a href="#howto"><span class="toc-num">01</span><span>РЪКОВОДСТВО</span></a></li>
+      <li><a href="#agents"><span class="toc-num">02</span><span>АГЕНТИ</span></a></li>
+      <li><a href="#elites"><span class="toc-num">03</span><span>ЕЛИТ</span></a></li>
+      <li><a href="#exploits"><span class="toc-num">04</span><span>ЕКСПЛОЙТИ</span></a></li>
+      <li><a href="#upgrades"><span class="toc-num">05</span><span>ПОДОБРЕНИЯ</span></a></li>
+      <li><a href="#source"><span class="toc-num">06</span><span>КОД &middot; ПОСТОЯННИ ПОДОБРЕНИЯ</span></a></li>
+      <li><a href="#achievements"><span class="toc-num">07</span><span>ПОСТИЖЕНИЯ</span></a></li>
+      <li><a href="#leaderboards"><span class="toc-num">08</span><span>КЛАСАЦИИ</span></a></li>
+    </ol>
+  </nav>
+  <div class="guide-main">
+    <header class="guide-head">
+      <a class="kicker" href="bg/" lang="en" translate="no">Pixel Glitch</a>
+      <h1>РЪКОВОДСТВО</h1>
+      
+    </header>
+    <details class="guide-toc-mobile">
+      <summary>Съдържание</summary>
+      <ol>
+      <li><a href="#howto"><span class="toc-num">01</span><span>РЪКОВОДСТВО</span></a></li>
+      <li><a href="#agents"><span class="toc-num">02</span><span>АГЕНТИ</span></a></li>
+      <li><a href="#elites"><span class="toc-num">03</span><span>ЕЛИТ</span></a></li>
+      <li><a href="#exploits"><span class="toc-num">04</span><span>ЕКСПЛОЙТИ</span></a></li>
+      <li><a href="#upgrades"><span class="toc-num">05</span><span>ПОДОБРЕНИЯ</span></a></li>
+      <li><a href="#source"><span class="toc-num">06</span><span>КОД &middot; ПОСТОЯННИ ПОДОБРЕНИЯ</span></a></li>
+      <li><a href="#achievements"><span class="toc-num">07</span><span>ПОСТИЖЕНИЯ</span></a></li>
+      <li><a href="#leaderboards"><span class="toc-num">08</span><span>КЛАСАЦИИ</span></a></li>
+      </ol>
+    </details>
+    <section class="guide-section" id="howto">
+      <div class="section-head"><span class="section-num">01</span><h2>РЪКОВОДСТВО</h2></div>
+      <div class="topic" id="topic-basics"><h3>Пакети и BIT</h3><p>Кликни или задръж върху празно място в сектора, например небето или дупките, които си пробил, за да изстрелваш залпове от пакети с експлойти. Клик върху плътна сграда не изстрелва нищо.</p><p>Пакетите отскачат между сградите и нанасят щети на всяка клетка, която ударят.</p><p>Счупената клетка се превръща в глиф и се разтваря в BIT, валутата на цикъла.</p><p>Постоянните пакети отскачат сами, така че градът се руши дори докато само гледаш. Когато агент унищожи някой от тях, на негово място пада нов.</p><p>Когато слой започне или времето за слоя изтече, екранът се изчиства и постоянните ти пакети падат обратно един след друг.</p></div>
+      <div class="topic" id="topic-bandwidth"><h3>Канал</h3><p>Всеки изстрелян залп използва един заряд на канала, показан с оранжевите точки в горната лента.</p><p>Зарядите се възстановяват с времето. Когато свършат, кликването не изстрелва нищо, докато не се върне заряд.</p><p>Подобрението Канал добавя заряди и ги възстановява по-бързо.</p></div>
+      <div class="topic" id="topic-upgrades"><h3>Подобрения</h3><p>Харчи BIT в раздела ПОДОБРЕНИЯ. Всяка покупка вдига нивото на подобрението и следващата му цена.</p><p>Нови подобрения се появяват, когато стигаш по-дълбоки сектори.</p><p>Подобренията от цикъла се нулират при Рестарт.</p></div>
+      <div class="topic" id="topic-corruption"><h3>Зараза и сектори</h3><p>Лентата на заразата показва каква част от текущия сектор вече е унищожена.</p><p>Избутай я отвъд златния маркер, за да пробиеш сектора и да продължиш към следващия.</p><p>По-късните сектори са по-големи и построени от по-здрави материали, но носят повече BIT.</p></div>
+      <div class="topic" id="topic-combo"><h3>Комбо</h3><p>Щом притежаваш подобрението Комбо двигател, сриването на много клетки в бърза последователност натрупва комбо множител за приходите ти от BIT.</p><p>Множителят избледнява, когато разрушението се забави.</p><p>Повече нива на Комбо двигател, пасивът Инерция и някои възли от дървото на уменията го правят по-силен.</p></div>
+      <div class="topic" id="topic-materials"><h3>Материали и броня</h3><p>Сградите са от различни материали. По-здравите искат повече попадения и носят повече BIT.</p><p>Бронираните материали не се влияят от слаби пакети: вдигни щетите с Пейлоуд или купи Бронебоец, за да ги пробиеш.</p><p>Щитовите генератори пазят сградите около себе си, затова първо унищожи генератора.</p><ul><li>БРОНИРАНИ СТЕНИ · много здрави препятствия</li><li>ОГЛЕДАЛНИ СТЕНИ · нечупливи, отблъскват пакетите</li><li>РЕГЕНЕРИРАЩИ СГРАДИ · сринатите части се връщат веднъж</li><li>ЩИТ ГЕНЕРАТОРИ · първо счупи генератора</li></ul></div>
+      <div class="topic" id="topic-agents"><h3>Агенти</h3><p>Програмите агенти защитават града. Едни кърпят счупените клетки, други преследват или блокират пакетите ти.</p><p>Удари агент с пакети, за да го унищожиш и да прибереш наградата в BIT.</p><p>Всеки нов тип агент се обявява с банер, когато се появи за първи път.</p><p>Броячът в горната лента показва колко агенти са активни.</p></div>
+      <div class="topic" id="topic-reboot"><h3>Рестарт</h3><p>Щом стигнеш достатъчно дълбоко, разделът КОД ти позволява Рестарт.</p><p>Рестартът приключва цикъла и те връща на първия слой: BIT, подобренията от цикъла и пасивите се нулират, а печалбата от цикъла се превръща в Код.</p><p>Кодът, подобренията за Код, Фрагментите и дървото на уменията остават.</p><p>Колкото повече спечелиш през цикъла, толкова повече Код получаваш.</p></div>
+      <div class="topic" id="topic-viruses"><h3>Специални експлойти</h3><p>По-дълбоките сектори разкриват специални експлойти в раздела ПОДОБРЕНИЯ.</p><p>Вместо да правят пакетите по-силни, те добавят нови начини за атака: верижни реакции, делящи се пакети, бомби, мълнии и още.</p><p>Комбинирай ги с подобренията на пакетите, за да пробиваш секторите по-бързо.</p></div>
+      <div class="topic" id="topic-guardian"><h3>Пазители</h3><p>Пробиването на последния сектор от слоя призовава неговия пазител, бос със собствени умения.</p><p>Някои пазители призовават щитови сфери: докато сфера кръжи около пазителя, той не получава щети, затова първо унищожи сферите.</p><p>Всяко попадение отнема само малка част от здравето на пазителя, затова дръж върху него постоянен поток от пакети.</p><p>Победи пазителя, преди времето за слоя да изтече, за да завършиш слоя. Всеки пазител пуска Фрагменти.</p></div>
+      <div class="topic" id="topic-layers"><h3>Слоеве</h3><p>Всеки слой е нов процедурно генериран град със собствени зони и цветове.</p><p>Завършването на слой стопява града в следващия, по-дълбок слой.</p><p>По-дълбоките слоеве носят повече BIT, но идват с по-здрави материали и по-силни агенти.</p><p>От втория слой нататък всеки слой има ограничение във времето.</p><p>Първото завършване на слой в даден цикъл ти носи избор на пасив.</p></div>
+      <div class="topic" id="topic-deadline"><h3>Време за слоя</h3><p>От втория слой нататък всеки слой има ограничение във времето. Таймерът под името на слоя показва оставащото време и става червен, когато то е на изчерпване.</p><p>Победи пазителя на слоя, преди времето да изтече. Таймерът отчита всички сектори на слоя и тече само докато играеш.</p><p>Ако времето изтече, се връщаш един слой назад и трябва да го завършиш отново. Никога не се връщаш с повече от един слой от най-дълбокия слой в този цикъл; там просто опитваш отново.</p><p>При изтекло време запазваш BIT, подобренията и пасивите си. Градът се възстановява и пакетите ти падат обратно.</p><p>Гратисен период в раздела КОД, пасивът Назаем време и клонът Часовник в дървото на уменията ти дават повече време.</p></div>
+      <div class="topic" id="topic-passives"><h3>Пасиви</h3><p>Пасивите се отключват, когато завършиш първия си слой. Всеки слой, който завършиш за първи път в даден цикъл, ти носи един избор на пасив.</p><p>Отвори бутона за пасиви в долната лента и избери една от три карти. Изборите те чакат; играта никога не спира заради тях.</p><p>Картите са обичайни, редки или легендарни. Повечето пасиви се натрупват; легендарните се появяват само в дълбоките слоеве.</p><p>Пасивите траят до следващия ти Рестарт. Повторното завършване на слой след изтекло време не дава нов избор.</p><p>Подобренията за Код Късметлийско теглене и Прозрение при избор подобряват изборите ти.</p></div>
+      <div class="topic" id="topic-skilltree"><h3>Дърво на уменията и Фрагменти</h3><p>Агентите понякога пускат виолетови Фрагменти, елитните агенти по-често, а всеки пазител винаги пуска няколко. Фрагментите са постоянни: Рестартът никога не ги отнема.</p><p>Щом стигнеш достатъчно дълбоко, в долната лента се появява бутонът за дървото на уменията.</p><p>Започвайки от ядрото, харчи Фрагменти за възли, свързани с вече притежавани. Шестте клона подсилват щетите, BIT, пакетите, специалните експлойти, лова на агенти и времето за слоя.</p><p>Крайъгълните камъни на външния пръстен са силни, но носят недостатък, показан в червено.</p><p>Нулирането връща всички Фрагменти безплатно. Дървото остава след всеки Рестарт.</p></div>
+      <div class="topic" id="topic-elites"><h3>Елитни агенти</h3><p>По-дълбоките слоеве пращат елитни агенти с допълнителни умения като броня, регенерация, щитове или телепортиране.</p><p>Името им изброява уменията им. Съсредоточи огъня си върху тях, преди да развалят работата ти.</p></div>
+      <div class="topic" id="topic-source"><h3>Код</h3><p>С Код купуваш постоянни подобрения в раздела КОД. Те оцеляват след всеки Рестарт.</p><p>Кодът увеличава и приходите ти от BIT.</p></div>
+      <div class="topic" id="topic-offline"><h3>Офлайн печалба</h3><p>Градът продължава да изпуска BIT, докато играта е затворена.</p><p>Когато се върнеш след известно време, част от приходите ти те чака.</p></div>
+      <div class="topic" id="topic-controls"><h3>Управление</h3><p>Кликни с левия бутон или задръж върху празно място, за да стреляш.</p><p>Върти колелцето на мишката над града, за да приближаваш и отдалечаваш. При пълно отдалечаване виждаш целия сектор.</p><p>Когато си приближил, задръж колелцето на мишката и влачи, за да местиш изгледа.</p><p>Където подсказката го предлага, задръж Shift, за да видиш формулата.</p><p>Повечето панели и раздели могат да се отварят и от клавиатурата. Натисни същия клавиш отново, за да затвориш панела.</p><p>Esc затваря най-горния панел.</p><p>Докато пишеш в текстово поле, клавишните комбинации не работят.</p></div>
+    </section>
+    <section class="guide-section" id="agents">
+      <div class="section-head"><span class="section-num">02</span><h2>АГЕНТИ</h2></div>
+      <dl class="entries agents">
       <dt>SENTINEL</dt><dd>кърпи заразата, трие пакети с лъч</dd>
       <dt>HUNTER</dt><dd>гони и яде пакетите ти</dd>
       <dt>FIREWALL</dt><dd>строи стени в празното, блокира инжекцията</dd>
@@ -508,10 +132,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>DRONE</dt><dd>дрон ловец на пакети, пуснат от Carrier</dd>
       <dt>ЩИТОВА СФЕРА</dt><dd>обикаля пазителя, който е неуязвим, докато сфера е жива</dd>
     </dl>
-  </section>
-  <section id="elites">
-    <h2>ЕЛИТ</h2>
-    <dl class="entries agents">
+    </section>
+    <section class="guide-section" id="elites">
+      <div class="section-head"><span class="section-num">03</span><h2>ЕЛИТ</h2></div>
+      <dl class="entries agents">
       <dt>БРОНИРАН</dt><dd>поглъща 65% от щетите</dd>
       <dt>РЕГЕНЕРИРАЩ</dt><dd>поправя се сам</dd>
       <dt>ДЕЛЯЩ СЕ</dt><dd>разделя се на две при смърт</dd>
@@ -521,10 +145,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>НЕСТАБИЛЕН</dt><dd>при смърт взривява пакетите наоколо</dd>
       <dt>ПРЕМИГВАЩ</dt><dd>телепортира се</dd>
     </dl>
-  </section>
-  <section id="exploits">
-    <h2>ЕКСПЛОЙТИ</h2>
-    <dl class="entries ">
+    </section>
+    <section class="guide-section" id="exploits">
+      <div class="section-head"><span class="section-num">04</span><h2>ЕКСПЛОЙТИ</h2></div>
+      <dl class="entries ">
       <dt>Пакет</dt><dd>Основният ти експлойт пакет. Отскача безкрай и поврежда всеки пиксел, който удари.</dd>
       <dt>Инжекция</dt><dd>Щракни върху празно място, за да изстреляш залп от пакети. Те живеят ограничен брой отскоци.</dd>
       <dt>Бекдор</dt><dd>Скрита установка, която сама изстрелва залпове.</dd>
@@ -538,10 +162,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>Демон кула</dt><dd>Кула на върха на сектора, която стреля по агентите.</dd>
       <dt>Черна дупка</dt><dd>Черна дупка, която разкъсва града и поглъща пикселите около себе си.</dd>
     </dl>
-  </section>
-  <section id="upgrades">
-    <h2>ПОДОБРЕНИЯ</h2>
-    <dl class="entries ">
+    </section>
+    <section class="guide-section" id="upgrades">
+      <div class="section-head"><span class="section-num">05</span><h2>ПОДОБРЕНИЯ</h2></div>
+      <dl class="entries ">
       <dt>Пакет</dt><dd>+1 постоянен отскачащ експлойт пакет</dd>
       <dt>Канал</dt><dd>Заряд на инжекцията +2, презареждане +30%</dd>
       <dt>Инжекция</dt><dd>Залп с клик +1 пакет</dd>
@@ -568,10 +192,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>Демон кула</dt><dd>+1 кула, стреля по агентите автоматично</dd>
       <dt>Черна дупка</dt><dd>Сингулярност, която тегли пакети и поглъща сгради</dd>
     </dl>
-  </section>
-  <section id="source">
-    <h2>КОД &middot; ПОСТОЯННИ ПОДОБРЕНИЯ</h2>
-    <dl class="entries source">
+    </section>
+    <section class="guide-section" id="source">
+      <div class="section-head"><span class="section-num">06</span><h2>КОД &middot; ПОСТОЯННИ ПОДОБРЕНИЯ</h2></div>
+      <dl class="entries source">
       <dt>Стартов кеш</dt><dd>+2 постоянни пакета всеки цикъл</dd>
       <dt>Начален фонд</dt><dd>Стартов BIT след рестарт (150 · 600 · 2.4K…)</dd>
       <dt>Тактова честота</dt><dd>Скорост на пакетите +8%</dd>
@@ -584,10 +208,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>Късметлийско теглене</dt><dd>Рядък пасив +15%, легендарен +25%</dd>
       <dt>Прозрение при избор</dt><dd>Изборът на пасив показва 4 карти</dd>
     </dl>
-  </section>
-  <section id="achievements">
-    <h2>ПОСТИЖЕНИЯ</h2>
-    <div class="achievements">
+    </section>
+    <section class="guide-section" id="achievements">
+      <div class="section-head"><span class="section-num">07</span><h2>ПОСТИЖЕНИЯ</h2></div>
+      <div class="achievements">
       <div class="achievement"><img src="assets/achievements/ACH_FIRST_BREACH.png" alt="" width="48" height="48" loading="lazy"><div><strong>Първи пробив</strong><span>Инжектирай първия си експлойт.</span></div></div>
       <div class="achievement"><img src="assets/achievements/ACH_FIRST_SECTOR.png" alt="" width="48" height="48" loading="lazy"><div><strong>Сектор падна</strong><span>Изчисти първия си сектор.</span></div></div>
       <div class="achievement"><img src="assets/achievements/ACH_SECTORS_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>Градски упадък</strong><span>Изчисти 100 сектора.</span></div></div>
@@ -623,17 +247,18 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <div class="achievement"><img src="assets/achievements/ACH_PLAY_1H.png" alt="" width="48" height="48" loading="lazy"><div><strong>Логнат</strong><span>Играй 1 час.</span></div></div>
       <div class="achievement"><img src="assets/achievements/ACH_PLAY_10H.png" alt="" width="48" height="48" loading="lazy"><div><strong>Фонов процес</strong><span>Играй 10 часа.</span></div></div>
     </div>
-  </section>
-  <section id="leaderboards">
-    <h2>КЛАСАЦИИ</h2>
-    <ul class="boards"><li>Време за превъртане</li><li>Победени пазители</li><li>Унищожени агенти</li></ul>
-  </section>
-  <p class="sources" lang="en" dir="ltr">Език: <a href="player_guide_en.html" hreflang="en">English</a> <a href="player_guide_tr.html" hreflang="tr">Türkçe</a> <a href="player_guide_fr.html" hreflang="fr">Français</a> <a href="player_guide_it.html" hreflang="it">Italiano</a> <a href="player_guide_de.html" hreflang="de">Deutsch</a> <a href="player_guide_es.html" hreflang="es">Español</a> <a href="player_guide_es_la.html" hreflang="es-419">Español (Latinoamérica)</a> <a href="player_guide_pt.html" hreflang="pt-PT">Português</a> <a href="player_guide_pt_br.html" hreflang="pt-BR">Português (Brasil)</a> <a href="player_guide_nl.html" hreflang="nl">Nederlands</a> <a href="player_guide_da.html" hreflang="da">Dansk</a> <a href="player_guide_no.html" hreflang="nb">Norsk</a> <a href="player_guide_sv.html" hreflang="sv">Svenska</a> <a href="player_guide_fi.html" hreflang="fi">Suomi</a> <a href="player_guide_pl.html" hreflang="pl">Polski</a> <a href="player_guide_cs.html" hreflang="cs">Čeština</a> <a href="player_guide_hu.html" hreflang="hu">Magyar</a> <a href="player_guide_ro.html" hreflang="ro">Română</a> <a href="player_guide_el.html" hreflang="el">Ελληνικά</a> <a href="player_guide_ru.html" hreflang="ru">Русский</a> <a href="player_guide_uk.html" hreflang="uk">Українська</a> <a href="player_guide_zh_hans.html" hreflang="zh-Hans">简体中文</a> <a href="player_guide_zh_hant.html" hreflang="zh-Hant">繁體中文</a> <a href="player_guide_ja.html" hreflang="ja">日本語</a> <a href="player_guide_ko.html" hreflang="ko">한국어</a> <a href="player_guide_th.html" hreflang="th">ไทย</a> <a href="player_guide_vi.html" hreflang="vi">Tiếng Việt</a> <a href="player_guide_id.html" hreflang="id">Bahasa Indonesia</a> <a href="player_guide_ms.html" hreflang="ms">Bahasa Melayu</a> <a href="player_guide_ar.html" hreflang="ar">العربية</a></p>
+    </section>
+    <section class="guide-section" id="leaderboards">
+      <div class="section-head"><span class="section-num">08</span><h2>КЛАСАЦИИ</h2></div>
+      <ul class="boards"><li>Време за превъртане</li><li>Победени пазители</li><li>Унищожени агенти</li></ul>
+    </section>
+  </div>
+</div>
 </main>
 <div class="wrap">
   <footer class="site">
-    <span>&copy; 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> &middot; <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
-    <span><a href="privacy-policy.html">Политика за поверителност</a> &middot; <a href="terms-of-service.html">Условия за ползване</a></span>
+    <span>© 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> · <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
+    <span><a href="privacy-policy.html" hreflang="en">Политика за поверителност</a> · <a href="terms-of-service.html" hreflang="en">Условия за ползване</a></span>
   </footer>
 </div>
 </body>

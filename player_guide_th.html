@@ -2,18 +2,16 @@
 <html lang="th">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark light">
 <title>Pixel Glitch - คู่มือ</title>
-<meta name="description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta name="description" content="ยิงแพ็กเก็ตเอ็กซ์พลอยต์ใส่เมืองพิกเซลที่สมบูรณ์แบบ แล้วดูมันสลายกลายเป็นโค้ด โปรแกรมเอเจนต์จะซ่อมความเสียหาย ล่าแพ็กเก็ตของคุณ และโต้กลับ อัปเกรดเอ็กซ์พลอยต์ ทำลายผู้พิทักษ์ของแต่ละชั้น แล้วเจาะลึกลงไป 100 ชั้น">
 <meta property="og:title" content="Pixel Glitch - คู่มือ">
-<meta property="og:description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta property="og:description" content="ยิงแพ็กเก็ตเอ็กซ์พลอยต์ใส่เมืองพิกเซลที่สมบูรณ์แบบ แล้วดูมันสลายกลายเป็นโค้ด โปรแกรมเอเจนต์จะซ่อมความเสียหาย ล่าแพ็กเก็ตของคุณ และโต้กลับ อัปเกรดเอ็กซ์พลอยต์ ทำลายผู้พิทักษ์ของแต่ละชั้น แล้วเจาะลึกลงไป 100 ชั้น">
 <meta property="og:image" content="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/assets/header.jpg">
-<meta property="og:type" content="website">
-<link rel="icon" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_th.html">
 <link rel="alternate" hreflang="en" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_en.html">
 <link rel="alternate" hreflang="tr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_tr.html">
 <link rel="alternate" hreflang="fr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_fr.html">
@@ -45,450 +43,76 @@
 <link rel="alternate" hreflang="id" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_id.html">
 <link rel="alternate" hreflang="ms" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ms.html">
 <link rel="alternate" hreflang="ar" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ar.html">
-<style>
-  :root {
-    --font: "Segoe UI Variable Text", "Segoe UI", ui-sans-serif, system-ui, -apple-system, Inter, Roboto,
-            "Helvetica Neue", Arial, sans-serif;
-    --font-display: "Segoe UI Variable Display", "Segoe UI", ui-sans-serif, system-ui, -apple-system, Inter, Roboto,
-                    "Helvetica Neue", Arial, sans-serif;
-    --font-mono: "Cascadia Mono", "SF Mono", "JetBrains Mono", Menlo, Consolas, ui-monospace, monospace;
-    --radius: 14px;
-    --radius-sm: 12px;
-    --radius-btn: 10px;
-    --radius-chip: 999px;
-    --wrap: 1120px;
-  }
-
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: var(--font);
-    font-size: 17px;
-    line-height: 1.6;
-    text-align: center;
-    -webkit-font-smoothing: antialiased;
-  }
-  img { max-width: 100%; height: auto; display: block; }
-  a { color: var(--link, var(--accent-strong)); text-decoration: none; }
-  a:hover { color: var(--link-hover, var(--accent)); }
-  a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
-  h1, h2, h3 {
-    margin: 0;
-    font-family: var(--font-display);
-    font-weight: 700;
-    line-height: 1.15;
-    letter-spacing: -0.02em;
-    text-wrap: balance;
-  }
-
-  .wrap {
-    width: min(var(--wrap), 100%);
-    margin: 0 auto;
-    padding: 0 clamp(1.1rem, 5vw, 2.6rem);
-  }
-  .narrow { --wrap: 820px; }
-
-  /* ---------- top bar ---------- */
-  .topbar {
-    position: sticky;
-    top: 0;
-    z-index: 30;
-    background: color-mix(in srgb, var(--bg) 85%, transparent);
-    border-bottom: 1px solid var(--line);
-    backdrop-filter: blur(14px) saturate(140%);
-  }
-  .topbar-inner {
-    width: min(var(--wrap), 100%);
-    min-height: 3.6rem;
-    margin: 0 auto;
-    padding: 0.6rem clamp(1.1rem, 5vw, 2.6rem);
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    align-items: center;
-    gap: 1rem;
-  }
-  .topbar-brand {
-    justify-self: start;
-    display: inline-flex;
-    align-items: center;
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: 0.98rem;
-    color: var(--text);
-  }
-  .topbar-brand:hover { color: var(--text); }
-  .topbar-brand img { width: 28px; height: 28px; margin-inline-end: 0.55rem; }
-  .topbar-nav { display: flex; gap: 1.4rem; font-size: 0.9rem; font-weight: 500; }
-  .topbar-nav a { color: var(--text-dim); }
-  .topbar-nav a:hover { color: var(--text); }
-  .topbar-cta { justify-self: end; }
-
-  /* ---------- buttons ---------- */
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    font-family: inherit;
-    font-size: 0.95rem;
-    font-weight: 600;
-    line-height: 1.3;
-    padding: 0.7rem 1.4rem;
-    border-radius: var(--radius-btn);
-    border: 1px solid transparent;
-    background: var(--accent);
-    color: var(--on-accent);
-    transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
-  }
-  .btn:hover { color: var(--on-accent); transform: translateY(-1px); }
-  .btn.sm { padding: 0.45rem 1rem; font-size: 0.86rem; }
-  .btn.ghost { background: var(--card); color: var(--text); border-color: var(--line-strong); box-shadow: none; }
-  .btn.ghost:hover { background: var(--card-hover); color: var(--text); }
-  .btn.soon, .btn.soon:hover {
-    cursor: default;
-    transform: none;
-    background: var(--card);
-    color: var(--text-dim);
-    border: 1px dashed var(--line-strong);
-    box-shadow: none;
-  }
-
-  /* ---------- hero ---------- */
-  .hero {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    padding: clamp(4rem, 11vw, 7rem) 0 clamp(3rem, 8vw, 5rem);
-  }
-  .hero-bg {
-    position: absolute;
-    inset: 0;
-    z-index: -2;
-    background-size: cover;
-    background-position: center;
-  }
-  .kicker {
-    display: inline-block;
-    font-size: 0.74rem;
-    font-weight: 600;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 1rem;
-  }
-  .hero h1 { font-size: clamp(2.6rem, 8vw, 4.6rem); line-height: 1.04; margin-bottom: 1rem; }
-  .lede {
-    color: var(--text-dim);
-    font-size: clamp(1.02rem, 2.3vw, 1.2rem);
-    max-width: 58ch;
-    margin: 0 auto 1.8rem;
-  }
-  .hero-actions {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-bottom: 1.7rem;
-  }
-  .chips { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.4rem; }
-  .chip {
-    font-size: 0.77rem;
-    font-weight: 500;
-    padding: 0.27rem 0.72rem;
-    border-radius: var(--radius-chip);
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: var(--text-dim);
-  }
-  .chip.hot { color: var(--accent-strong); border-color: var(--line-strong); }
-  .hero-art {
-    display: block;
-    width: min(760px, 100%);
-    margin: clamp(2.2rem, 6vw, 3.4rem) auto 0;
-    border-radius: var(--radius);
-    overflow: hidden;
-    border: 1px solid var(--line-strong);
-  }
-
-  /* ---------- sections ---------- */
-  section.block { padding: clamp(3rem, 8vw, 5rem) 0; }
-  section.block + section.block { border-top: 1px solid var(--line); }
-  .block-head { margin-bottom: clamp(1.6rem, 4vw, 2.4rem); }
-  .block-head .kicker { margin-bottom: 0.6rem; }
-  .block-head h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); }
-  .block-dek { color: var(--text-dim); font-size: 1rem; max-width: 58ch; margin: 0.7rem auto 0; }
-  .block-more { margin-top: clamp(1.6rem, 4vw, 2.2rem); }
-
-  /* ---------- cards ---------- */
-  .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 1rem; }
-  .card {
-    display: flex;
-    flex-direction: column;
-    gap: 0.6rem;
-    text-align: left;
-    padding: 1.4rem 1.5rem;
-    border-radius: var(--radius);
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: inherit;
-    transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
-  }
-  a.card:hover, .card.lift:hover {
-    color: inherit;
-    transform: translateY(-3px);
-    background: var(--card-hover);
-    border-color: var(--line-strong);
-  }
-  .card h3 { font-size: 1.06rem; line-height: 1.32; }
-  .card p { margin: 0; font-size: 0.93rem; color: var(--text-dim); }
-  .card-meta { display: flex; gap: 0.55rem; flex-wrap: wrap; font-size: 0.75rem; color: var(--text-faint); }
-  .card .more { margin-top: auto; font-size: 0.86rem; font-weight: 600; color: var(--link, var(--accent-strong)); }
-
-  /* ---------- media ---------- */
-  .media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(248px, 100%), 1fr)); gap: 0.85rem; }
-  .shot {
-    position: relative;
-    display: block;
-    border-radius: var(--radius-sm);
-    overflow: hidden;
-    border: 1px solid var(--line);
-    background: var(--bg-soft);
-    transition: transform 0.18s ease, border-color 0.18s ease;
-  }
-  .shot:hover { transform: translateY(-3px); border-color: var(--line-strong); }
-  .shot img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform 0.35s ease; }
-  .shot:hover img { transform: scale(1.04); }
-  .shot.trailer { grid-column: span 2; }
-  .shot.trailer::after {
-    content: "\25B6";
-    position: absolute;
-    inset: 0;
-    display: grid;
-    place-items: center;
-    font-size: 2.2rem;
-    color: #ffffff;
-    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.6);
-    background: linear-gradient(180deg, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.4));
-  }
-
-  /* ---------- languages ---------- */
-  .lang-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 0.7rem; }
-  .lang-card {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    text-align: left;
-    padding: 0.85rem 1rem;
-    border-radius: var(--radius-sm);
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: var(--text);
-    transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease;
-  }
-  .lang-card:hover { color: var(--text); transform: translateY(-2px); background: var(--card-hover); border-color: var(--line-strong); }
-
-  /* ---------- legal row + footer ---------- */
-  .legal-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.7rem; }
-  footer.site {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.45rem;
-    padding: 2.4rem 0 3.4rem;
-    border-top: 1px solid var(--line);
-    color: var(--text-faint);
-    font-size: 0.86rem;
-  }
-  footer.site a { color: var(--text-dim); }
-  footer.site a:hover { color: var(--text); }
-
-  /* ---------- long text pages ---------- */
-  .doc { text-align: start; padding: clamp(2rem, 5vw, 3.5rem) 0 2rem; }
-
-  @media (max-width: 860px) {
-    .topbar-inner { grid-template-columns: 1fr auto; }
-    .topbar-nav { display: none; }
-    .shot.trailer { grid-column: span 1; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .btn, .card, .shot, .shot img, .lang-card { transition: none; }
-  }
-
-:root {
-  --bg: #050b08;
-  --bg-soft: #0a140f;
-  --card: #0c1912;
-  --card-hover: #102117;
-  --text: #d8f5e2;
-  --text-dim: #8fb89d;
-  --text-faint: #5d7f69;
-  --accent: #3dff7a;
-  --accent-strong: #7dffa6;
-  --on-accent: #04110a;
-  --agent: #ff4d6d;
-  --amber: #ffb347;
-  --line: #12261a;
-  --line-strong: #1c3a28;
-  --font-display: var(--font-mono);
-  --radius: 6px;
-  --radius-sm: 4px;
-  --radius-btn: 4px;
-  --radius-chip: 3px;
-}
-@media (prefers-color-scheme: light) {
-  :root {
-    --bg: #eef5f0;
-    --bg-soft: #e2ece5;
-    --card: #f6fbf8;
-    --card-hover: #ffffff;
-    --text: #0f2418;
-    --text-dim: #3f5d4a;
-    --text-faint: #6b8574;
-    --accent: #0e8a3c;
-    --accent-strong: #0a6b2e;
-    --on-accent: #ffffff;
-    --agent: #c4243f;
-    --amber: #a85d00;
-    --line: #d6e4da;
-    --line-strong: #c3d6c9;
-  }
-}
-::selection { background: var(--accent); color: var(--on-accent); }
-h1, h2, h3 { letter-spacing: 0.01em; }
-.kicker { font-family: var(--font-mono); }
-
-.topbar-brand { letter-spacing: 0.06em; }
-.topbar-brand span { color: var(--accent); }
-
-.btn {
-  font-family: var(--font-mono); font-weight: 700; letter-spacing: 0.04em;
-  box-shadow: 0 0 24px color-mix(in srgb, var(--accent) 28%, transparent);
-}
-.btn:hover { background: var(--accent-strong); }
-.btn.ghost { background: transparent; color: var(--accent-strong); border-color: var(--line-strong); }
-.btn.ghost:hover { background: transparent; color: var(--accent-strong); border-color: var(--accent); }
-
-.hero::after {
-  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background:
-    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.18) 0 1px, transparent 1px 3px),
-    linear-gradient(180deg, transparent 40%, var(--bg) 100%);
-}
-.hero-bg { opacity: 0.38; filter: saturate(1.1); }
-.hero-logo { width: min(560px, 90%); margin: 0 auto; image-rendering: pixelated; }
-.hero h1.title { color: var(--accent); }
-.lede { color: var(--text); }
-.chip { font-family: var(--font-mono); letter-spacing: 0.05em; }
-.chip.hot { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--line-strong)); }
-
-.card.feature h3 { color: var(--accent-strong); }
-.card.feature.agent h3 { color: var(--agent); }
-.card.feature.amber h3 { color: var(--amber); }
-.shot { background: #000; }
-.lang-card:hover { border-color: var(--accent); }
-.lang-code {
-  font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; color: var(--on-accent); background: var(--accent);
-  padding: 0.15rem 0.35rem; border-radius: 2px; min-width: 3.2rem; text-align: center; text-transform: uppercase;
-}
-
-.doc a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--accent-strong) 40%, transparent); }
-.doc a:hover { text-decoration-color: var(--accent-strong); }
-.doc a.kicker, .doc .guide-nav a { text-decoration: none; }
-.doc h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); margin: 0 0 0.4rem; color: var(--accent); }
-.doc h2 { font-size: clamp(1.3rem, 3vw, 1.6rem); margin: 0 0 0.6rem; }
-.doc h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
-.doc .updated { font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-faint); margin: 0 0 2rem; }
-.doc .intro {
-  color: var(--text-dim); padding: 1rem 1.2rem; background: var(--card);
-  border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; margin: 0 0 2.4rem;
-}
-.doc section { margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
-.doc section:last-of-type { border-bottom: none; }
-.doc section h2 { font-size: 1.35rem; display: flex; gap: 0.7rem; align-items: baseline; color: var(--text); margin-bottom: 1.2rem; }
-.doc h2 .num { color: var(--accent); font-size: 0.85rem; font-weight: 400; }
-.doc p { margin: 0 0 0.9rem; }
-.doc ul { margin: 0.5rem 0 0.9rem; padding-left: 1.3rem; }
-.doc li { margin-bottom: 0.45rem; }
-.doc strong { color: var(--accent-strong); font-weight: 600; }
-.contact {
-  background: var(--card); border: 1px solid var(--line-strong); border-radius: 6px; padding: 1rem 1.2rem;
-  font-family: var(--font-mono);
-}
-
-.guide-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 2.4rem; }
-.guide-nav a {
-  font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.05em;
-  padding: 0.3rem 0.7rem; border: 1px solid var(--line-strong); border-radius: 3px; color: var(--text-dim);
-}
-.guide-nav a:hover { color: var(--accent-strong); border-color: var(--accent); }
-.topic { margin-bottom: 1.6rem; }
-.topic h3 { color: var(--accent-strong); font-size: 1.1rem; }
-.topic p { margin: 0 0 0.5rem; }
-dl.entries { display: grid; grid-template-columns: minmax(150px, max-content) 1fr; gap: 0.55rem 1.4rem; margin: 0; }
-dl.entries dt { font-family: var(--font-mono); font-weight: 700; color: var(--accent-strong); }
-dl.entries.agents dt { color: var(--agent); }
-dl.entries.source dt { color: var(--amber); }
-dl.entries dd { margin: 0; color: var(--text-dim); }
-.achievements { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 0.6rem; }
-.achievement {
-  display: flex; gap: 0.8rem; align-items: center; padding: 0.6rem 0.8rem;
-  background: var(--card); border: 1px solid var(--line); border-radius: 4px;
-}
-.achievement img { width: 48px; height: 48px; image-rendering: pixelated; border-radius: 3px; flex: none; }
-.achievement strong { display: block; font-family: var(--font-mono); font-size: 0.92rem; color: var(--text); }
-.achievement span { color: var(--text-dim); font-size: 0.88rem; }
-.boards { margin: 0; padding-left: 1.2rem; }
-.sources { color: var(--text-faint); font-size: 0.85rem; margin-top: 2.4rem; }
-
-[dir="rtl"] .doc .intro { border-left: none; border-right: 3px solid var(--accent); border-radius: 6px 0 0 6px; }
-[dir="rtl"] .doc ul, [dir="rtl"] .boards { padding-left: 0; padding-right: 1.3rem; }
-
-@media (max-width: 640px) {
-  dl.entries { grid-template-columns: 1fr; gap: 0.1rem; }
-  dl.entries dd { margin-bottom: 0.7rem; }
-}
-</style>
+<link rel="alternate" hreflang="x-default" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_en.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="topbar">
   <div class="topbar-inner">
-    <a class="topbar-brand" href="index.html">PIXEL<span>_</span>GLITCH</a>
-    <nav class="topbar-nav" aria-label="Sections"><a href="index.html">Home</a></nav>
-    <a class="btn sm topbar-cta" href="https://store.steampowered.com/app/5792760/">Wishlist</a>
+    <a class="topbar-brand" href="th/"><span lang="en" translate="no">Pixel Glitch</span></a>
+    <nav class="topbar-nav" aria-label="Pixel Glitch"><a href="th/">หน้าแรก</a><a href="th/#guide">คู่มือ</a><a href="th/#legal">ข้อกฎหมาย</a></nav>
+    <div class="topbar-end"><span class="btn sm soon topbar-cta" aria-disabled="true">เร็วๆ นี้</span><details class="lang-menu"><summary aria-label="ภาษา: ไทย"><img src="/assets/flags/th.svg" alt="" width="24" height="16"><span>TH</span></summary><ul class="lang-list"><li><a href="player_guide_en.html" hreflang="en" lang="en"><img src="/assets/flags/en.svg" alt="" width="24" height="16" loading="lazy"><span>English</span></a></li><li><a href="player_guide_tr.html" hreflang="tr" lang="tr"><img src="/assets/flags/tr.svg" alt="" width="24" height="16" loading="lazy"><span>Türkçe</span></a></li><li><a href="player_guide_fr.html" hreflang="fr" lang="fr"><img src="/assets/flags/fr.svg" alt="" width="24" height="16" loading="lazy"><span>Français</span></a></li><li><a href="player_guide_it.html" hreflang="it" lang="it"><img src="/assets/flags/it.svg" alt="" width="24" height="16" loading="lazy"><span>Italiano</span></a></li><li><a href="player_guide_de.html" hreflang="de" lang="de"><img src="/assets/flags/de.svg" alt="" width="24" height="16" loading="lazy"><span>Deutsch</span></a></li><li><a href="player_guide_es.html" hreflang="es" lang="es"><img src="/assets/flags/es.svg" alt="" width="24" height="16" loading="lazy"><span>Español (España)</span></a></li><li><a href="player_guide_es_la.html" hreflang="es-419" lang="es-419"><img src="/assets/flags/es_la.svg" alt="" width="24" height="16" loading="lazy"><span>Español (Latinoamérica)</span></a></li><li><a href="player_guide_pt.html" hreflang="pt-PT" lang="pt-PT"><img src="/assets/flags/pt.svg" alt="" width="24" height="16" loading="lazy"><span>Português (Portugal)</span></a></li><li><a href="player_guide_pt_br.html" hreflang="pt-BR" lang="pt-BR"><img src="/assets/flags/pt_br.svg" alt="" width="24" height="16" loading="lazy"><span>Português (Brasil)</span></a></li><li><a href="player_guide_nl.html" hreflang="nl" lang="nl"><img src="/assets/flags/nl.svg" alt="" width="24" height="16" loading="lazy"><span>Nederlands</span></a></li><li><a href="player_guide_da.html" hreflang="da" lang="da"><img src="/assets/flags/da.svg" alt="" width="24" height="16" loading="lazy"><span>Dansk</span></a></li><li><a href="player_guide_no.html" hreflang="nb" lang="nb"><img src="/assets/flags/no.svg" alt="" width="24" height="16" loading="lazy"><span>Norsk</span></a></li><li><a href="player_guide_sv.html" hreflang="sv" lang="sv"><img src="/assets/flags/sv.svg" alt="" width="24" height="16" loading="lazy"><span>Svenska</span></a></li><li><a href="player_guide_fi.html" hreflang="fi" lang="fi"><img src="/assets/flags/fi.svg" alt="" width="24" height="16" loading="lazy"><span>Suomi</span></a></li><li><a href="player_guide_pl.html" hreflang="pl" lang="pl"><img src="/assets/flags/pl.svg" alt="" width="24" height="16" loading="lazy"><span>Polski</span></a></li><li><a href="player_guide_cs.html" hreflang="cs" lang="cs"><img src="/assets/flags/cs.svg" alt="" width="24" height="16" loading="lazy"><span>Čeština</span></a></li><li><a href="player_guide_hu.html" hreflang="hu" lang="hu"><img src="/assets/flags/hu.svg" alt="" width="24" height="16" loading="lazy"><span>Magyar</span></a></li><li><a href="player_guide_ro.html" hreflang="ro" lang="ro"><img src="/assets/flags/ro.svg" alt="" width="24" height="16" loading="lazy"><span>Română</span></a></li><li><a href="player_guide_bg.html" hreflang="bg" lang="bg"><img src="/assets/flags/bg.svg" alt="" width="24" height="16" loading="lazy"><span>Български</span></a></li><li><a href="player_guide_el.html" hreflang="el" lang="el"><img src="/assets/flags/el.svg" alt="" width="24" height="16" loading="lazy"><span>Ελληνικά</span></a></li><li><a href="player_guide_ru.html" hreflang="ru" lang="ru"><img src="/assets/flags/ru.svg" alt="" width="24" height="16" loading="lazy"><span>Русский</span></a></li><li><a href="player_guide_uk.html" hreflang="uk" lang="uk"><img src="/assets/flags/uk.svg" alt="" width="24" height="16" loading="lazy"><span>Українська</span></a></li><li><a href="player_guide_zh_hans.html" hreflang="zh-Hans" lang="zh-Hans"><img src="/assets/flags/zh_hans.svg" alt="" width="24" height="16" loading="lazy"><span>简体中文</span></a></li><li><a href="player_guide_zh_hant.html" hreflang="zh-Hant" lang="zh-Hant"><img src="/assets/flags/zh_hant.svg" alt="" width="24" height="16" loading="lazy"><span>繁體中文</span></a></li><li><a href="player_guide_ja.html" hreflang="ja" lang="ja"><img src="/assets/flags/ja.svg" alt="" width="24" height="16" loading="lazy"><span>日本語</span></a></li><li><a href="player_guide_ko.html" hreflang="ko" lang="ko"><img src="/assets/flags/ko.svg" alt="" width="24" height="16" loading="lazy"><span>한국어</span></a></li><li><a href="player_guide_th.html" hreflang="th" lang="th" aria-current="page"><img src="/assets/flags/th.svg" alt="" width="24" height="16" loading="lazy"><span>ไทย</span></a></li><li><a href="player_guide_vi.html" hreflang="vi" lang="vi"><img src="/assets/flags/vi.svg" alt="" width="24" height="16" loading="lazy"><span>Tiếng Việt</span></a></li><li><a href="player_guide_id.html" hreflang="id" lang="id"><img src="/assets/flags/id.svg" alt="" width="24" height="16" loading="lazy"><span>Bahasa Indonesia</span></a></li><li><a href="player_guide_ms.html" hreflang="ms" lang="ms"><img src="/assets/flags/ms.svg" alt="" width="24" height="16" loading="lazy"><span>Bahasa Melayu</span></a></li><li><a href="player_guide_ar.html" hreflang="ar" lang="ar" dir="rtl"><img src="/assets/flags/ar.svg" alt="" width="24" height="16" loading="lazy"><span>العربية</span></a></li></ul></details></div>
   </div>
 </div>
-<main class="wrap narrow doc">
-  <a class="kicker" href="index.html">&larr; Pixel Glitch</a>
-  <h1>Pixel Glitch &middot; คู่มือ</h1>
-  <nav class="guide-nav" aria-label="คู่มือ"><a href="#howto">คู่มือ</a><a href="#agents">เอเจนต์</a><a href="#elites">อีลีต</a><a href="#exploits">เอ็กซ์พลอยต์</a><a href="#upgrades">อัปเกรด</a><a href="#source">ซอร์ส</a><a href="#achievements">ความสำเร็จ</a><a href="#leaderboards">กระดานผู้นำ</a></nav>
-  <section id="howto">
-    <h2>คู่มือ</h2>
-    <div class="topic" id="topic-basics"><h3>แพ็กเก็ตและ BIT</h3><p>คลิกหรือกดค้างบนพื้นที่ว่างภายในเซกเตอร์ เช่น ท้องฟ้าหรือรูที่คุณเจาะไว้ เพื่อยิงแพ็กเก็ตเอ็กซ์พลอยต์เป็นชุด การคลิกบนอาคารทึบจะไม่ยิงอะไรออกไป</p><p>แพ็กเก็ตจะเด้งไปมาระหว่างอาคารและสร้างดาเมจให้ทุกเซลล์ที่ชน</p><p>เซลล์ที่แตกจะกลายเป็นอักขระและสลายเป็น BIT ซึ่งเป็นสกุลเงินของรอบนั้น</p><p>แพ็กเก็ตถาวรจะเด้งต่อไปเอง เมืองจึงพังทลายลงแม้คุณจะแค่นั่งดู เมื่อเอเจนต์ทำลายไปหนึ่งลูก ลูกใหม่จะตกลงมาแทน</p><p>เมื่อเริ่มชั้นใหม่หรือเวลาชั้นหมด หน้าจอจะถูกเคลียร์ และแพ็กเก็ตถาวรของคุณจะตกลงมาใหม่ทีละลูก</p></div>
-    <div class="topic" id="topic-bandwidth"><h3>แบนด์วิดท์</h3><p>การยิงชุดแต่ละครั้งจะใช้ชาร์จแบนด์วิดท์หนึ่งหน่วย ซึ่งแสดงเป็นจุดสีส้มบนแถบด้านบน</p><p>ชาร์จจะเติมเองเมื่อเวลาผ่านไป เมื่อชาร์จหมด การคลิกจะไม่ยิงอะไรออกไปจนกว่าชาร์จจะกลับมา</p><p>อัปเกรด “แบนด์วิดท์” จะเพิ่มจำนวนชาร์จและเติมชาร์จได้เร็วขึ้น</p></div>
-    <div class="topic" id="topic-upgrades"><h3>อัปเกรด</h3><p>ใช้ BIT ในแท็บ “อัปเกรด” การซื้อแต่ละครั้งจะเพิ่มเลเวลของอัปเกรดและราคาครั้งถัดไป</p><p>อัปเกรดใหม่จะปรากฏเมื่อคุณไปถึงเซกเตอร์ที่ลึกขึ้น</p><p>อัปเกรดของรอบจะรีเซ็ตเมื่อคุณรีบูต</p></div>
-    <div class="topic" id="topic-corruption"><h3>การกัดกร่อนและเซกเตอร์</h3><p>แถบกัดกร่อนแสดงว่าคุณทำลายเซกเตอร์ปัจจุบันไปมากแค่ไหน</p><p>ดันให้เลยเครื่องหมายสีทองเพื่อเจาะทะลวงเซกเตอร์และไปยังเซกเตอร์ถัดไป</p><p>เซกเตอร์หลัง ๆ จะใหญ่ขึ้นและสร้างจากวัสดุที่แข็งแกร่งขึ้น แต่ให้ BIT มากกว่า</p></div>
-    <div class="topic" id="topic-combo"><h3>คอมโบ</h3><p>เมื่อมีอัปเกรด “คอมโบเอนจิน” การทำให้เซลล์จำนวนมากพังลงติด ๆ กันจะสะสมตัวคูณคอมโบให้กับรายได้ BIT ของคุณ</p><p>ตัวคูณจะค่อย ๆ ลดลงเมื่อการทำลายช้าลง</p><p>เลเวล “คอมโบเอนจิน” ที่สูงขึ้น พาสซีฟ “แรงส่ง” และโหนดบางส่วนในต้นไม้สกิลจะทำให้มันแรงขึ้น</p></div>
-    <div class="topic" id="topic-materials"><h3>วัสดุและเกราะ</h3><p>อาคารสร้างจากวัสดุหลายชนิด วัสดุที่แข็งกว่าต้องยิงโดนมากกว่าและให้ BIT มากกว่า</p><p>วัสดุหุ้มเกราะแทบไม่สะทกสะท้านต่อแพ็กเก็ตที่อ่อนแอ เพิ่มดาเมจ “เพย์โหลด” หรือซื้อ “เจาะเกราะ” เพื่อเจาะทะลุ</p><p>เครื่องกำเนิดโล่จะปกป้องอาคารรอบ ๆ ดังนั้นให้ทำลายเครื่องกำเนิดก่อน</p><ul><li>กำแพงเกราะ · สิ่งกีดขวางที่แข็งมาก</li><li>กำแพงกระจก · ทำลายไม่ได้ สะท้อนแพ็กเก็ตกลับ</li><li>อาคารฟื้นฟู · ส่วนที่พังจะกลับมาหนึ่งครั้ง</li><li>เครื่องกำเนิดโล่ · ทำลายเครื่องกำเนิดก่อน</li></ul></div>
-    <div class="topic" id="topic-agents"><h3>เอเจนต์</h3><p>โปรแกรมเอเจนต์ปกป้องเมือง บางตัวซ่อมเซลล์ที่แตก บางตัวไล่ล่าหรือสกัดแพ็กเก็ตของคุณ</p><p>ยิงแพ็กเก็ตใส่เอเจนต์เพื่อทำลายและรับค่าหัวเป็น BIT</p><p>เอเจนต์ประเภทใหม่ทุกชนิดจะมีแบนเนอร์ประกาศเมื่อปรากฏครั้งแรก</p><p>ตัวนับบนแถบด้านบนแสดงจำนวนเอเจนต์ที่กำลังทำงานอยู่</p></div>
-    <div class="topic" id="topic-reboot"><h3>รีบูต</h3><p>เมื่อคุณลงไปลึกพอ แท็บ “ซอร์ส” จะให้คุณรีบูตได้</p><p>การรีบูตจะจบรอบนั้นและส่งคุณกลับไปชั้นแรก: BIT อัปเกรดของรอบ และพาสซีฟจะรีเซ็ต และรายได้ของรอบจะกลายเป็นซอร์ส</p><p>ซอร์ส อัปเกรดซอร์ส ชิ้นส่วน และต้นไม้สกิลจะยังคงอยู่</p><p>ยิ่งรอบนั้นได้รายได้มาก ก็ยิ่งได้ซอร์สมาก</p></div>
-    <div class="topic" id="topic-viruses"><h3>เอ็กซ์พลอยต์พิเศษ</h3><p>เซกเตอร์ที่ลึกขึ้นจะเปิดเผยเอ็กซ์พลอยต์พิเศษในแท็บ “อัปเกรด”</p><p>แทนที่จะทำให้แพ็กเก็ตแรงขึ้น พวกมันจะเพิ่มวิธีโจมตีแบบใหม่ เช่น ปฏิกิริยาลูกโซ่ แพ็กเก็ตแยกตัว ระเบิด สายฟ้า และอื่น ๆ อีกมากมาย</p><p>ใช้ร่วมกับอัปเกรดแพ็กเก็ตเพื่อเจาะทะลวงเซกเตอร์ได้เร็วขึ้น</p></div>
-    <div class="topic" id="topic-guardian"><h3>ผู้พิทักษ์</h3><p>การเจาะทะลวงเซกเตอร์สุดท้ายของชั้นจะเรียกผู้พิทักษ์ของชั้นนั้นออกมา ซึ่งเป็นบอสที่มีสกิลเป็นของตัวเอง</p><p>ผู้พิทักษ์บางตัวเรียกลูกแก้วโล่ออกมา ขณะที่ลูกแก้วโคจรรอบผู้พิทักษ์ มันจะไม่รับดาเมจ จึงต้องทำลายลูกแก้วก่อน</p><p>การยิงโดนแต่ละครั้งลดพลังชีวิตของผู้พิทักษ์ได้เพียงเล็กน้อย จึงต้องระดมยิงแพ็กเก็ตใส่มันอย่างต่อเนื่อง</p><p>เอาชนะผู้พิทักษ์ก่อนเวลาชั้นหมดเพื่อผ่านชั้นนั้น ผู้พิทักษ์ทุกตัวดรอปชิ้นส่วน</p></div>
-    <div class="topic" id="topic-layers"><h3>ชั้น</h3><p>แต่ละชั้นคือเมืองใหม่ที่สร้างแบบโพรซีเจอรัล มีโซนและสีสันเป็นของตัวเอง</p><p>เมื่อผ่านชั้นหนึ่ง เมืองจะละลายกลายเป็นชั้นถัดไปที่ลึกกว่า</p><p>ชั้นที่ลึกกว่าให้ BIT มากขึ้น แต่มีวัสดุที่แข็งแกร่งขึ้นและเอเจนต์ที่แข็งแกร่งกว่า</p><p>ตั้งแต่ชั้นที่สองเป็นต้นไป ทุกชั้นมีเวลาจำกัด</p><p>การผ่านชั้นเป็นครั้งแรกในรอบนั้นจะได้สิทธิ์เลือกพาสซีฟหนึ่งครั้ง</p></div>
-    <div class="topic" id="topic-deadline"><h3>เวลาชั้น</h3><p>ตั้งแต่ชั้นที่สองเป็นต้นไป ทุกชั้นมีเวลาจำกัด ตัวจับเวลาใต้ชื่อชั้นจะแสดงเวลาที่เหลือ และจะเป็นสีแดงเมื่อเวลาใกล้หมด</p><p>เอาชนะผู้พิทักษ์ของชั้นก่อนเวลาหมด ตัวจับเวลานับต่อเนื่องตลอดทุกเซกเตอร์ของชั้น และเดินเฉพาะตอนที่คุณกำลังเล่น</p><p>หากเวลาหมด คุณจะถอยกลับไปหนึ่งชั้นและต้องผ่านชั้นนั้นอีกครั้ง คุณจะไม่ถอยห่างเกินหนึ่งชั้นจากชั้นที่ลึกที่สุดของรอบนี้ ที่ชั้นนั้นคุณแค่ลองใหม่</p><p>เมื่อหมดเวลา คุณยังเก็บ BIT อัปเกรด และพาสซีฟไว้ได้ เมืองจะถูกสร้างใหม่และแพ็กเก็ตของคุณจะตกลงมาอีกครั้ง</p><p>“ช่วงผ่อนผัน” ในแท็บ “ซอร์ส” พาสซีฟ “เวลายืม” และสาย “นาฬิกา” ในต้นไม้สกิลจะให้เวลาคุณมากขึ้น</p></div>
-    <div class="topic" id="topic-passives"><h3>พาสซีฟ</h3><p>พาสซีฟจะปลดล็อกเมื่อคุณผ่านชั้นแรก ทุกชั้นที่คุณผ่านเป็นครั้งแรกในรอบนั้นจะได้สิทธิ์เลือกพาสซีฟหนึ่งครั้ง</p><p>เปิดปุ่มพาสซีฟที่แถบด้านล่าง แล้วเลือกการ์ดหนึ่งใบจากสามใบ สิทธิ์เลือกจะรอคุณอยู่ เกมจะไม่หยุดชั่วคราวเพื่อสิ่งนี้</p><p>การ์ดมีระดับทั่วไป หายาก และในตำนาน พาสซีฟส่วนใหญ่ซ้อนกันได้ ส่วนการ์ดในตำนานจะปรากฏเฉพาะในชั้นลึกเท่านั้น</p><p>พาสซีฟจะอยู่จนถึงการรีบูตครั้งถัดไป การผ่านชั้นซ้ำหลังหมดเวลาจะไม่ได้สิทธิ์เลือกใหม่</p><p>อัปเกรดซอร์ส “จับสลากโชคดี” และ “เห็นแจ้งตอนเลือก” จะช่วยให้ตัวเลือกของคุณดีขึ้น</p></div>
-    <div class="topic" id="topic-skilltree"><h3>ต้นไม้สกิลและชิ้นส่วน</h3><p>บางครั้งเอเจนต์จะดรอปชิ้นส่วนสีม่วง เอเจนต์ระดับอีลีตดรอปบ่อยกว่า และผู้พิทักษ์ทุกตัวดรอปเสมอ ชิ้นส่วนเป็นของถาวร การรีบูตจะไม่เอามันไป</p><p>เมื่อคุณลงไปลึกพอ ปุ่มต้นไม้สกิลจะปรากฏที่แถบด้านล่าง</p><p>เริ่มจากแกนกลาง แล้วใช้ชิ้นส่วนกับโหนดที่เชื่อมกับโหนดที่คุณมีอยู่แล้ว หกสายจะเสริมดาเมจ BIT แพ็กเก็ต เอ็กซ์พลอยต์พิเศษ การล่าเอเจนต์ และเวลาชั้น</p><p>คีย์สโตนที่วงนอกสุดทรงพลังแต่มีข้อเสียที่แสดงเป็นสีแดง</p><p>การรีเซ็ตจะคืนชิ้นส่วนทั้งหมดให้ฟรี ต้นไม้จะคงอยู่หลังทุกการรีบูต</p></div>
-    <div class="topic" id="topic-elites"><h3>เอเจนต์ระดับอีลีต</h3><p>ชั้นที่ลึกขึ้นจะส่งเอเจนต์ระดับอีลีตที่มีสกิลเสริม เช่น เกราะ การฟื้นฟู โล่ หรือการเทเลพอร์ต</p><p>ชื่อของพวกมันจะบอกสกิลที่มี ระดมยิงใส่พวกมันก่อนที่พวกมันจะทำลายผลงานของคุณ</p></div>
-    <div class="topic" id="topic-source"><h3>ซอร์ส</h3><p>ใช้ซอร์สซื้ออัปเกรดถาวรในแท็บ “ซอร์ส” อัปเกรดเหล่านี้คงอยู่ผ่านทุกการรีบูต</p><p>ซอร์สยังเพิ่มรายได้ BIT ของคุณด้วย</p></div>
-    <div class="topic" id="topic-offline"><h3>รายได้ออฟไลน์</h3><p>เมืองยังคงรั่วไหล BIT ออกมาแม้ขณะปิดเกม</p><p>เมื่อคุณกลับมาหลังจากหายไปสักพัก รายได้ส่วนหนึ่งจะรอคุณอยู่</p></div>
-    <div class="topic" id="topic-controls"><h3>การควบคุม</h3><p>คลิกซ้ายหรือกดค้างบนพื้นที่ว่างเพื่อยิง</p><p>หมุนลูกกลิ้งเมาส์เหนือเมืองเพื่อซูมเข้าและออก เมื่อซูมออกสุด คุณจะเห็นทั้งเซกเตอร์</p><p>ขณะซูมเข้า ให้กดลูกกลิ้งเมาส์ค้างแล้วลากเพื่อเลื่อนมุมมอง</p><p>ในทูลทิปที่รองรับ ให้กด Shift ค้างเพื่อดูสูตร</p><p>แผงและแท็บส่วนใหญ่เปิดจากคีย์บอร์ดได้เช่นกัน กดปุ่มเดิมอีกครั้งเพื่อปิดแผง</p><p>ปุ่ม Esc จะปิดแผงที่อยู่บนสุด</p><p>ปุ่มลัดจะไม่ทำงานขณะที่คุณพิมพ์ในช่องข้อความ</p></div>
-  </section>
-  <section id="agents">
-    <h2>เอเจนต์</h2>
-    <dl class="entries agents">
+<main class="wrap" id="top">
+<div class="guide">
+  <nav class="guide-toc" aria-label="สารบัญ">
+    <p class="toc-label">สารบัญ</p>
+    <ol>
+      <li><a href="#howto"><span class="toc-num">01</span><span>คู่มือ</span></a></li>
+      <li><a href="#agents"><span class="toc-num">02</span><span>เอเจนต์</span></a></li>
+      <li><a href="#elites"><span class="toc-num">03</span><span>อีลีต</span></a></li>
+      <li><a href="#exploits"><span class="toc-num">04</span><span>เอ็กซ์พลอยต์</span></a></li>
+      <li><a href="#upgrades"><span class="toc-num">05</span><span>อัปเกรด</span></a></li>
+      <li><a href="#source"><span class="toc-num">06</span><span>ซอร์ส &middot; อัปเกรดถาวร</span></a></li>
+      <li><a href="#achievements"><span class="toc-num">07</span><span>ความสำเร็จ</span></a></li>
+      <li><a href="#leaderboards"><span class="toc-num">08</span><span>กระดานผู้นำ</span></a></li>
+    </ol>
+  </nav>
+  <div class="guide-main">
+    <header class="guide-head">
+      <a class="kicker" href="th/" lang="en" translate="no">Pixel Glitch</a>
+      <h1>คู่มือ</h1>
+      
+    </header>
+    <details class="guide-toc-mobile">
+      <summary>สารบัญ</summary>
+      <ol>
+      <li><a href="#howto"><span class="toc-num">01</span><span>คู่มือ</span></a></li>
+      <li><a href="#agents"><span class="toc-num">02</span><span>เอเจนต์</span></a></li>
+      <li><a href="#elites"><span class="toc-num">03</span><span>อีลีต</span></a></li>
+      <li><a href="#exploits"><span class="toc-num">04</span><span>เอ็กซ์พลอยต์</span></a></li>
+      <li><a href="#upgrades"><span class="toc-num">05</span><span>อัปเกรด</span></a></li>
+      <li><a href="#source"><span class="toc-num">06</span><span>ซอร์ส &middot; อัปเกรดถาวร</span></a></li>
+      <li><a href="#achievements"><span class="toc-num">07</span><span>ความสำเร็จ</span></a></li>
+      <li><a href="#leaderboards"><span class="toc-num">08</span><span>กระดานผู้นำ</span></a></li>
+      </ol>
+    </details>
+    <section class="guide-section" id="howto">
+      <div class="section-head"><span class="section-num">01</span><h2>คู่มือ</h2></div>
+      <div class="topic" id="topic-basics"><h3>แพ็กเก็ตและ BIT</h3><p>คลิกหรือกดค้างบนพื้นที่ว่างภายในเซกเตอร์ เช่น ท้องฟ้าหรือรูที่คุณเจาะไว้ เพื่อยิงแพ็กเก็ตเอ็กซ์พลอยต์เป็นชุด การคลิกบนอาคารทึบจะไม่ยิงอะไรออกไป</p><p>แพ็กเก็ตจะเด้งไปมาระหว่างอาคารและสร้างดาเมจให้ทุกเซลล์ที่ชน</p><p>เซลล์ที่แตกจะกลายเป็นอักขระและสลายเป็น BIT ซึ่งเป็นสกุลเงินของรอบนั้น</p><p>แพ็กเก็ตถาวรจะเด้งต่อไปเอง เมืองจึงพังทลายลงแม้คุณจะแค่นั่งดู เมื่อเอเจนต์ทำลายไปหนึ่งลูก ลูกใหม่จะตกลงมาแทน</p><p>เมื่อเริ่มชั้นใหม่หรือเวลาชั้นหมด หน้าจอจะถูกเคลียร์ และแพ็กเก็ตถาวรของคุณจะตกลงมาใหม่ทีละลูก</p></div>
+      <div class="topic" id="topic-bandwidth"><h3>แบนด์วิดท์</h3><p>การยิงชุดแต่ละครั้งจะใช้ชาร์จแบนด์วิดท์หนึ่งหน่วย ซึ่งแสดงเป็นจุดสีส้มบนแถบด้านบน</p><p>ชาร์จจะเติมเองเมื่อเวลาผ่านไป เมื่อชาร์จหมด การคลิกจะไม่ยิงอะไรออกไปจนกว่าชาร์จจะกลับมา</p><p>อัปเกรด “แบนด์วิดท์” จะเพิ่มจำนวนชาร์จและเติมชาร์จได้เร็วขึ้น</p></div>
+      <div class="topic" id="topic-upgrades"><h3>อัปเกรด</h3><p>ใช้ BIT ในแท็บ “อัปเกรด” การซื้อแต่ละครั้งจะเพิ่มเลเวลของอัปเกรดและราคาครั้งถัดไป</p><p>อัปเกรดใหม่จะปรากฏเมื่อคุณไปถึงเซกเตอร์ที่ลึกขึ้น</p><p>อัปเกรดของรอบจะรีเซ็ตเมื่อคุณรีบูต</p></div>
+      <div class="topic" id="topic-corruption"><h3>การกัดกร่อนและเซกเตอร์</h3><p>แถบกัดกร่อนแสดงว่าคุณทำลายเซกเตอร์ปัจจุบันไปมากแค่ไหน</p><p>ดันให้เลยเครื่องหมายสีทองเพื่อเจาะทะลวงเซกเตอร์และไปยังเซกเตอร์ถัดไป</p><p>เซกเตอร์หลัง ๆ จะใหญ่ขึ้นและสร้างจากวัสดุที่แข็งแกร่งขึ้น แต่ให้ BIT มากกว่า</p></div>
+      <div class="topic" id="topic-combo"><h3>คอมโบ</h3><p>เมื่อมีอัปเกรด “คอมโบเอนจิน” การทำให้เซลล์จำนวนมากพังลงติด ๆ กันจะสะสมตัวคูณคอมโบให้กับรายได้ BIT ของคุณ</p><p>ตัวคูณจะค่อย ๆ ลดลงเมื่อการทำลายช้าลง</p><p>เลเวล “คอมโบเอนจิน” ที่สูงขึ้น พาสซีฟ “แรงส่ง” และโหนดบางส่วนในต้นไม้สกิลจะทำให้มันแรงขึ้น</p></div>
+      <div class="topic" id="topic-materials"><h3>วัสดุและเกราะ</h3><p>อาคารสร้างจากวัสดุหลายชนิด วัสดุที่แข็งกว่าต้องยิงโดนมากกว่าและให้ BIT มากกว่า</p><p>วัสดุหุ้มเกราะแทบไม่สะทกสะท้านต่อแพ็กเก็ตที่อ่อนแอ เพิ่มดาเมจ “เพย์โหลด” หรือซื้อ “เจาะเกราะ” เพื่อเจาะทะลุ</p><p>เครื่องกำเนิดโล่จะปกป้องอาคารรอบ ๆ ดังนั้นให้ทำลายเครื่องกำเนิดก่อน</p><ul><li>กำแพงเกราะ · สิ่งกีดขวางที่แข็งมาก</li><li>กำแพงกระจก · ทำลายไม่ได้ สะท้อนแพ็กเก็ตกลับ</li><li>อาคารฟื้นฟู · ส่วนที่พังจะกลับมาหนึ่งครั้ง</li><li>เครื่องกำเนิดโล่ · ทำลายเครื่องกำเนิดก่อน</li></ul></div>
+      <div class="topic" id="topic-agents"><h3>เอเจนต์</h3><p>โปรแกรมเอเจนต์ปกป้องเมือง บางตัวซ่อมเซลล์ที่แตก บางตัวไล่ล่าหรือสกัดแพ็กเก็ตของคุณ</p><p>ยิงแพ็กเก็ตใส่เอเจนต์เพื่อทำลายและรับค่าหัวเป็น BIT</p><p>เอเจนต์ประเภทใหม่ทุกชนิดจะมีแบนเนอร์ประกาศเมื่อปรากฏครั้งแรก</p><p>ตัวนับบนแถบด้านบนแสดงจำนวนเอเจนต์ที่กำลังทำงานอยู่</p></div>
+      <div class="topic" id="topic-reboot"><h3>รีบูต</h3><p>เมื่อคุณลงไปลึกพอ แท็บ “ซอร์ส” จะให้คุณรีบูตได้</p><p>การรีบูตจะจบรอบนั้นและส่งคุณกลับไปชั้นแรก: BIT อัปเกรดของรอบ และพาสซีฟจะรีเซ็ต และรายได้ของรอบจะกลายเป็นซอร์ส</p><p>ซอร์ส อัปเกรดซอร์ส ชิ้นส่วน และต้นไม้สกิลจะยังคงอยู่</p><p>ยิ่งรอบนั้นได้รายได้มาก ก็ยิ่งได้ซอร์สมาก</p></div>
+      <div class="topic" id="topic-viruses"><h3>เอ็กซ์พลอยต์พิเศษ</h3><p>เซกเตอร์ที่ลึกขึ้นจะเปิดเผยเอ็กซ์พลอยต์พิเศษในแท็บ “อัปเกรด”</p><p>แทนที่จะทำให้แพ็กเก็ตแรงขึ้น พวกมันจะเพิ่มวิธีโจมตีแบบใหม่ เช่น ปฏิกิริยาลูกโซ่ แพ็กเก็ตแยกตัว ระเบิด สายฟ้า และอื่น ๆ อีกมากมาย</p><p>ใช้ร่วมกับอัปเกรดแพ็กเก็ตเพื่อเจาะทะลวงเซกเตอร์ได้เร็วขึ้น</p></div>
+      <div class="topic" id="topic-guardian"><h3>ผู้พิทักษ์</h3><p>การเจาะทะลวงเซกเตอร์สุดท้ายของชั้นจะเรียกผู้พิทักษ์ของชั้นนั้นออกมา ซึ่งเป็นบอสที่มีสกิลเป็นของตัวเอง</p><p>ผู้พิทักษ์บางตัวเรียกลูกแก้วโล่ออกมา ขณะที่ลูกแก้วโคจรรอบผู้พิทักษ์ มันจะไม่รับดาเมจ จึงต้องทำลายลูกแก้วก่อน</p><p>การยิงโดนแต่ละครั้งลดพลังชีวิตของผู้พิทักษ์ได้เพียงเล็กน้อย จึงต้องระดมยิงแพ็กเก็ตใส่มันอย่างต่อเนื่อง</p><p>เอาชนะผู้พิทักษ์ก่อนเวลาชั้นหมดเพื่อผ่านชั้นนั้น ผู้พิทักษ์ทุกตัวดรอปชิ้นส่วน</p></div>
+      <div class="topic" id="topic-layers"><h3>ชั้น</h3><p>แต่ละชั้นคือเมืองใหม่ที่สร้างแบบโพรซีเจอรัล มีโซนและสีสันเป็นของตัวเอง</p><p>เมื่อผ่านชั้นหนึ่ง เมืองจะละลายกลายเป็นชั้นถัดไปที่ลึกกว่า</p><p>ชั้นที่ลึกกว่าให้ BIT มากขึ้น แต่มีวัสดุที่แข็งแกร่งขึ้นและเอเจนต์ที่แข็งแกร่งกว่า</p><p>ตั้งแต่ชั้นที่สองเป็นต้นไป ทุกชั้นมีเวลาจำกัด</p><p>การผ่านชั้นเป็นครั้งแรกในรอบนั้นจะได้สิทธิ์เลือกพาสซีฟหนึ่งครั้ง</p></div>
+      <div class="topic" id="topic-deadline"><h3>เวลาชั้น</h3><p>ตั้งแต่ชั้นที่สองเป็นต้นไป ทุกชั้นมีเวลาจำกัด ตัวจับเวลาใต้ชื่อชั้นจะแสดงเวลาที่เหลือ และจะเป็นสีแดงเมื่อเวลาใกล้หมด</p><p>เอาชนะผู้พิทักษ์ของชั้นก่อนเวลาหมด ตัวจับเวลานับต่อเนื่องตลอดทุกเซกเตอร์ของชั้น และเดินเฉพาะตอนที่คุณกำลังเล่น</p><p>หากเวลาหมด คุณจะถอยกลับไปหนึ่งชั้นและต้องผ่านชั้นนั้นอีกครั้ง คุณจะไม่ถอยห่างเกินหนึ่งชั้นจากชั้นที่ลึกที่สุดของรอบนี้ ที่ชั้นนั้นคุณแค่ลองใหม่</p><p>เมื่อหมดเวลา คุณยังเก็บ BIT อัปเกรด และพาสซีฟไว้ได้ เมืองจะถูกสร้างใหม่และแพ็กเก็ตของคุณจะตกลงมาอีกครั้ง</p><p>“ช่วงผ่อนผัน” ในแท็บ “ซอร์ส” พาสซีฟ “เวลายืม” และสาย “นาฬิกา” ในต้นไม้สกิลจะให้เวลาคุณมากขึ้น</p></div>
+      <div class="topic" id="topic-passives"><h3>พาสซีฟ</h3><p>พาสซีฟจะปลดล็อกเมื่อคุณผ่านชั้นแรก ทุกชั้นที่คุณผ่านเป็นครั้งแรกในรอบนั้นจะได้สิทธิ์เลือกพาสซีฟหนึ่งครั้ง</p><p>เปิดปุ่มพาสซีฟที่แถบด้านล่าง แล้วเลือกการ์ดหนึ่งใบจากสามใบ สิทธิ์เลือกจะรอคุณอยู่ เกมจะไม่หยุดชั่วคราวเพื่อสิ่งนี้</p><p>การ์ดมีระดับทั่วไป หายาก และในตำนาน พาสซีฟส่วนใหญ่ซ้อนกันได้ ส่วนการ์ดในตำนานจะปรากฏเฉพาะในชั้นลึกเท่านั้น</p><p>พาสซีฟจะอยู่จนถึงการรีบูตครั้งถัดไป การผ่านชั้นซ้ำหลังหมดเวลาจะไม่ได้สิทธิ์เลือกใหม่</p><p>อัปเกรดซอร์ส “จับสลากโชคดี” และ “เห็นแจ้งตอนเลือก” จะช่วยให้ตัวเลือกของคุณดีขึ้น</p></div>
+      <div class="topic" id="topic-skilltree"><h3>ต้นไม้สกิลและชิ้นส่วน</h3><p>บางครั้งเอเจนต์จะดรอปชิ้นส่วนสีม่วง เอเจนต์ระดับอีลีตดรอปบ่อยกว่า และผู้พิทักษ์ทุกตัวดรอปเสมอ ชิ้นส่วนเป็นของถาวร การรีบูตจะไม่เอามันไป</p><p>เมื่อคุณลงไปลึกพอ ปุ่มต้นไม้สกิลจะปรากฏที่แถบด้านล่าง</p><p>เริ่มจากแกนกลาง แล้วใช้ชิ้นส่วนกับโหนดที่เชื่อมกับโหนดที่คุณมีอยู่แล้ว หกสายจะเสริมดาเมจ BIT แพ็กเก็ต เอ็กซ์พลอยต์พิเศษ การล่าเอเจนต์ และเวลาชั้น</p><p>คีย์สโตนที่วงนอกสุดทรงพลังแต่มีข้อเสียที่แสดงเป็นสีแดง</p><p>การรีเซ็ตจะคืนชิ้นส่วนทั้งหมดให้ฟรี ต้นไม้จะคงอยู่หลังทุกการรีบูต</p></div>
+      <div class="topic" id="topic-elites"><h3>เอเจนต์ระดับอีลีต</h3><p>ชั้นที่ลึกขึ้นจะส่งเอเจนต์ระดับอีลีตที่มีสกิลเสริม เช่น เกราะ การฟื้นฟู โล่ หรือการเทเลพอร์ต</p><p>ชื่อของพวกมันจะบอกสกิลที่มี ระดมยิงใส่พวกมันก่อนที่พวกมันจะทำลายผลงานของคุณ</p></div>
+      <div class="topic" id="topic-source"><h3>ซอร์ส</h3><p>ใช้ซอร์สซื้ออัปเกรดถาวรในแท็บ “ซอร์ส” อัปเกรดเหล่านี้คงอยู่ผ่านทุกการรีบูต</p><p>ซอร์สยังเพิ่มรายได้ BIT ของคุณด้วย</p></div>
+      <div class="topic" id="topic-offline"><h3>รายได้ออฟไลน์</h3><p>เมืองยังคงรั่วไหล BIT ออกมาแม้ขณะปิดเกม</p><p>เมื่อคุณกลับมาหลังจากหายไปสักพัก รายได้ส่วนหนึ่งจะรอคุณอยู่</p></div>
+      <div class="topic" id="topic-controls"><h3>การควบคุม</h3><p>คลิกซ้ายหรือกดค้างบนพื้นที่ว่างเพื่อยิง</p><p>หมุนลูกกลิ้งเมาส์เหนือเมืองเพื่อซูมเข้าและออก เมื่อซูมออกสุด คุณจะเห็นทั้งเซกเตอร์</p><p>ขณะซูมเข้า ให้กดลูกกลิ้งเมาส์ค้างแล้วลากเพื่อเลื่อนมุมมอง</p><p>ในทูลทิปที่รองรับ ให้กด Shift ค้างเพื่อดูสูตร</p><p>แผงและแท็บส่วนใหญ่เปิดจากคีย์บอร์ดได้เช่นกัน กดปุ่มเดิมอีกครั้งเพื่อปิดแผง</p><p>ปุ่ม Esc จะปิดแผงที่อยู่บนสุด</p><p>ปุ่มลัดจะไม่ทำงานขณะที่คุณพิมพ์ในช่องข้อความ</p></div>
+    </section>
+    <section class="guide-section" id="agents">
+      <div class="section-head"><span class="section-num">02</span><h2>เอเจนต์</h2></div>
+      <dl class="entries agents">
       <dt>SENTINEL</dt><dd>ซ่อมการกัดกร่อน ลบแพ็กเก็ตด้วยลำแสง</dd>
       <dt>HUNTER</dt><dd>ไล่ล่าและกินแพ็กเก็ตของคุณ</dd>
       <dt>FIREWALL</dt><dd>สร้างกำแพงในที่ว่าง ขวางการฉีด</dd>
@@ -508,10 +132,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>DRONE</dt><dd>โดรนล่าแพ็กเก็ตที่ CARRIER ปล่อยออกมา</dd>
       <dt>ลูกแก้วโล่</dt><dd>โคจรรอบผู้พิทักษ์ ผู้พิทักษ์ไม่รับดาเมจขณะที่ลูกแก้วยังอยู่</dd>
     </dl>
-  </section>
-  <section id="elites">
-    <h2>อีลีต</h2>
-    <dl class="entries agents">
+    </section>
+    <section class="guide-section" id="elites">
+      <div class="section-head"><span class="section-num">03</span><h2>อีลีต</h2></div>
+      <dl class="entries agents">
       <dt>หุ้มเกราะ</dt><dd>ดูดซับดาเมจ 65%</dd>
       <dt>ฟื้นฟู</dt><dd>ซ่อมแซมตัวเอง</dd>
       <dt>แยกร่าง</dt><dd>แยกเป็นสองเมื่อตาย</dd>
@@ -521,10 +145,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>ระเบิดได้</dt><dd>ระเบิดแพ็กเก็ตใกล้เคียงเมื่อตาย</dd>
       <dt>วาร์ป</dt><dd>เทเลพอร์ต</dd>
     </dl>
-  </section>
-  <section id="exploits">
-    <h2>เอ็กซ์พลอยต์</h2>
-    <dl class="entries ">
+    </section>
+    <section class="guide-section" id="exploits">
+      <div class="section-head"><span class="section-num">04</span><h2>เอ็กซ์พลอยต์</h2></div>
+      <dl class="entries ">
       <dt>แพ็กเก็ต</dt><dd>แพ็กเก็ตเอ็กซ์พลอยต์พื้นฐานของคุณ เด้งไปมาไม่สิ้นสุดและทำลายทุกพิกเซลที่ชน</dd>
       <dt>การฉีด</dt><dd>คลิกที่ว่างเพื่อยิงแพ็กเก็ตเป็นชุด แพ็กเก็ตจะเด้งได้จำนวนครั้งจำกัด</dd>
       <dt>แบ็กดอร์</dt><dd>เครื่องยิงที่ซ่อนอยู่ ยิงแพ็กเก็ตเป็นชุดได้เอง</dd>
@@ -538,10 +162,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>ป้อมปืนเดมอน</dt><dd>ป้อมปืนบนยอดเซกเตอร์ที่ยิงใส่เอเจนต์</dd>
       <dt>หลุมดำ</dt><dd>หลุมดำที่ฉีกเมืองและกลืนพิกเซลรอบตัว</dd>
     </dl>
-  </section>
-  <section id="upgrades">
-    <h2>อัปเกรด</h2>
-    <dl class="entries ">
+    </section>
+    <section class="guide-section" id="upgrades">
+      <div class="section-head"><span class="section-num">05</span><h2>อัปเกรด</h2></div>
+      <dl class="entries ">
       <dt>แพ็กเก็ต</dt><dd>แพ็กเก็ตเอ็กซ์พลอยต์เด้งถาวร +1</dd>
       <dt>แบนด์วิดท์</dt><dd>ชาร์จฉีด +2 ความเร็วเติม +30%</dd>
       <dt>การฉีด</dt><dd>คลิกยิงชุด +1 แพ็กเก็ต</dd>
@@ -568,10 +192,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>ป้อมปืนเดมอน</dt><dd>ป้อมปืน +1 ยิงเอเจนต์อัตโนมัติ</dd>
       <dt>หลุมดำ</dt><dd>ภาวะเอกฐานที่ดึงแพ็กเก็ตและกลืนอาคาร</dd>
     </dl>
-  </section>
-  <section id="source">
-    <h2>ซอร์ส &middot; อัปเกรดถาวร</h2>
-    <dl class="entries source">
+    </section>
+    <section class="guide-section" id="source">
+      <div class="section-head"><span class="section-num">06</span><h2>ซอร์ส &middot; อัปเกรดถาวร</h2></div>
+      <dl class="entries source">
       <dt>แคชเริ่มต้น</dt><dd>แพ็กเก็ตถาวร +2 ทุกรอบ</dd>
       <dt>กองทุนตั้งต้น</dt><dd>BIT เริ่มต้นหลังรีบูต (150 · 600 · 2.4K…)</dd>
       <dt>ความเร็วนาฬิกา</dt><dd>ความเร็วแพ็กเก็ต +8%</dd>
@@ -584,10 +208,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>จับสลากโชคดี</dt><dd>โอกาสพาสซีฟหายาก +15% ในตำนาน +25%</dd>
       <dt>เห็นแจ้งตอนเลือก</dt><dd>เลือกพาสซีฟแสดงการ์ด 4 ใบ</dd>
     </dl>
-  </section>
-  <section id="achievements">
-    <h2>ความสำเร็จ</h2>
-    <div class="achievements">
+    </section>
+    <section class="guide-section" id="achievements">
+      <div class="section-head"><span class="section-num">07</span><h2>ความสำเร็จ</h2></div>
+      <div class="achievements">
       <div class="achievement"><img src="assets/achievements/ACH_FIRST_BREACH.png" alt="" width="48" height="48" loading="lazy"><div><strong>เจาะระบบครั้งแรก</strong><span>ฉีดเอ็กซ์พลอยต์ครั้งแรก</span></div></div>
       <div class="achievement"><img src="assets/achievements/ACH_FIRST_SECTOR.png" alt="" width="48" height="48" loading="lazy"><div><strong>เซกเตอร์แตก</strong><span>เคลียร์เซกเตอร์แรก</span></div></div>
       <div class="achievement"><img src="assets/achievements/ACH_SECTORS_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>เมืองล่มสลาย</strong><span>เคลียร์ 100 เซกเตอร์</span></div></div>
@@ -623,17 +247,18 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <div class="achievement"><img src="assets/achievements/ACH_PLAY_1H.png" alt="" width="48" height="48" loading="lazy"><div><strong>ล็อกอินแล้ว</strong><span>เล่น 1 ชั่วโมง</span></div></div>
       <div class="achievement"><img src="assets/achievements/ACH_PLAY_10H.png" alt="" width="48" height="48" loading="lazy"><div><strong>โพรเซสเบื้องหลัง</strong><span>เล่น 10 ชั่วโมง</span></div></div>
     </div>
-  </section>
-  <section id="leaderboards">
-    <h2>กระดานผู้นำ</h2>
-    <ul class="boards"><li>เวลาจบเกม</li><li>ผู้พิทักษ์ที่ชนะ</li><li>เอเจนต์ที่ทำลาย</li></ul>
-  </section>
-  <p class="sources" lang="en" dir="ltr">ภาษา: <a href="player_guide_en.html" hreflang="en">English</a> <a href="player_guide_tr.html" hreflang="tr">Türkçe</a> <a href="player_guide_fr.html" hreflang="fr">Français</a> <a href="player_guide_it.html" hreflang="it">Italiano</a> <a href="player_guide_de.html" hreflang="de">Deutsch</a> <a href="player_guide_es.html" hreflang="es">Español</a> <a href="player_guide_es_la.html" hreflang="es-419">Español (Latinoamérica)</a> <a href="player_guide_pt.html" hreflang="pt-PT">Português</a> <a href="player_guide_pt_br.html" hreflang="pt-BR">Português (Brasil)</a> <a href="player_guide_nl.html" hreflang="nl">Nederlands</a> <a href="player_guide_da.html" hreflang="da">Dansk</a> <a href="player_guide_no.html" hreflang="nb">Norsk</a> <a href="player_guide_sv.html" hreflang="sv">Svenska</a> <a href="player_guide_fi.html" hreflang="fi">Suomi</a> <a href="player_guide_pl.html" hreflang="pl">Polski</a> <a href="player_guide_cs.html" hreflang="cs">Čeština</a> <a href="player_guide_hu.html" hreflang="hu">Magyar</a> <a href="player_guide_ro.html" hreflang="ro">Română</a> <a href="player_guide_bg.html" hreflang="bg">Български</a> <a href="player_guide_el.html" hreflang="el">Ελληνικά</a> <a href="player_guide_ru.html" hreflang="ru">Русский</a> <a href="player_guide_uk.html" hreflang="uk">Українська</a> <a href="player_guide_zh_hans.html" hreflang="zh-Hans">简体中文</a> <a href="player_guide_zh_hant.html" hreflang="zh-Hant">繁體中文</a> <a href="player_guide_ja.html" hreflang="ja">日本語</a> <a href="player_guide_ko.html" hreflang="ko">한국어</a> <a href="player_guide_vi.html" hreflang="vi">Tiếng Việt</a> <a href="player_guide_id.html" hreflang="id">Bahasa Indonesia</a> <a href="player_guide_ms.html" hreflang="ms">Bahasa Melayu</a> <a href="player_guide_ar.html" hreflang="ar">العربية</a></p>
+    </section>
+    <section class="guide-section" id="leaderboards">
+      <div class="section-head"><span class="section-num">08</span><h2>กระดานผู้นำ</h2></div>
+      <ul class="boards"><li>เวลาจบเกม</li><li>ผู้พิทักษ์ที่ชนะ</li><li>เอเจนต์ที่ทำลาย</li></ul>
+    </section>
+  </div>
+</div>
 </main>
 <div class="wrap">
   <footer class="site">
-    <span>&copy; 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> &middot; <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
-    <span><a href="privacy-policy.html">นโยบายความเป็นส่วนตัว</a> &middot; <a href="terms-of-service.html">ข้อกำหนดการให้บริการ</a></span>
+    <span>© 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> · <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
+    <span><a href="privacy-policy.html" hreflang="en">นโยบายความเป็นส่วนตัว</a> · <a href="terms-of-service.html" hreflang="en">ข้อกำหนดในการให้บริการ</a></span>
   </footer>
 </div>
 </body>

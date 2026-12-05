@@ -1,0 +1,1275 @@
+{
+ "pixel-glitch": {
+  "en": {
+   "short": "Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch the damage, hunt your packets and fight back. Upgrade your exploits, break each layer's guardian and corrupt your way 100 layers deep.",
+   "features": [
+    {
+     "text": "Thousands of bouncing packets and a city that breaks cell by cell"
+    },
+    {
+     "text": "17 agent types, plus elite variants with armor, shields, regeneration, haste, splitting, phasing, blinking and explosions"
+    },
+    {
+     "text": "100 layers with a guardian boss at the end of each one"
+    },
+    {
+     "text": "25 run upgrades, 26 passive cards and 11 permanent Source upgrades, with a Reboot loop"
+    },
+    {
+     "text": "A 109-node skill tree paid with Fragments"
+    },
+    {
+     "text": "Idle friendly: Backdoor auto injection and offline earnings"
+    },
+    {
+     "text": "A codex of every agent, elite, guardian and exploit, a run journal and detailed stats"
+    },
+    {
+     "text": "Photo mode"
+    },
+    {
+     "text": "34 Steam achievements and 3 leaderboards"
+    },
+    {
+     "text": "Full controller support, including Steam Deck controls and the on-screen keyboard"
+    },
+    {
+     "text": "Steam Cloud saves"
+    },
+    {
+     "text": "31 languages"
+    }
+   ]
+  },
+  "tr": {
+   "short": "Kusursuz bir piksel şehre exploit paketleri ateşle ve şehrin koda dönüşüp dağılmasını izle. Ajan programlar hasarı yamar, paketlerini avlar ve karşılık verir. Exploit'lerini yükselt, her katmanın bekçisini kır ve 100 katman derine in.",
+   "features": [
+    {
+     "text": "Binlerce seken paket ve hücre hücre kırılan bir şehir"
+    },
+    {
+     "text": "17 ajan türü ve zırh, kalkan, yenilenme, hız, bölünme, faz geçme, ışınlanma ve patlama özellikli elit varyantlar"
+    },
+    {
+     "text": "Her birinin sonunda bir bekçi boss olan 100 katman"
+    },
+    {
+     "text": "25 tur yükseltmesi, 26 pasif kart ve 11 kalıcı Kaynak yükseltmesi, Reboot döngüsüyle"
+    },
+    {
+     "text": "Fragment'larla açılan 109 düğümlü yetenek ağacı"
+    },
+    {
+     "text": "Idle dostu: Backdoor otomatik enjeksiyon ve çevrimdışı kazanç"
+    },
+    {
+     "text": "Her ajanı, elit ajanı, bekçiyi ve exploit'i anlatan bir ansiklopedi, tur günlüğü ve ayrıntılı istatistikler"
+    },
+    {
+     "text": "Fotoğraf modu"
+    },
+    {
+     "text": "34 Steam başarımı ve 3 liderlik tablosu"
+    },
+    {
+     "text": "Steam Deck kontrolleri ve ekran klavyesi dahil tam kontrolcü desteği"
+    },
+    {
+     "text": "Steam Cloud kayıtları"
+    },
+    {
+     "text": "31 dil"
+    }
+   ]
+  },
+  "fr": {
+   "short": "Tirez des paquets d'exploit sur une ville en pixels parfaite et regardez-la se dissoudre en code. Des programmes agents réparent les dégâts, chassent vos paquets et ripostent. Améliorez vos exploits, brisez le gardien de chaque couche et corrompez 100 couches.",
+   "features": [
+    {
+     "text": "Des milliers de paquets qui rebondissent et une ville qui se brise cellule par cellule"
+    },
+    {
+     "text": "17 types d'agents, plus des variantes d'élite avec armure, boucliers, régénération, hâte, division, déphasage, téléportation et explosions"
+    },
+    {
+     "text": "100 couches, avec un boss gardien à la fin de chacune"
+    },
+    {
+     "text": "25 améliorations de partie, 26 cartes passives et 11 améliorations de Source permanentes, avec une boucle de Reboot"
+    },
+    {
+     "text": "Un arbre de compétences de 109 nœuds payé en Fragments"
+    },
+    {
+     "text": "Pensé pour l'idle : injection automatique Backdoor et gains hors ligne"
+    },
+    {
+     "text": "Un codex de chaque agent, élite, gardien et exploit, un journal de partie et des statistiques détaillées"
+    },
+    {
+     "text": "Mode photo"
+    },
+    {
+     "text": "34 succès Steam et 3 classements"
+    },
+    {
+     "text": "Prise en charge complète des manettes, y compris les commandes du Steam Deck et le clavier virtuel"
+    },
+    {
+     "text": "Sauvegardes Steam Cloud"
+    },
+    {
+     "text": "31 langues"
+    }
+   ]
+  },
+  "it": {
+   "short": "Spara pacchetti exploit su una città di pixel perfetta e guardala dissolversi in codice. I programmi agente riparano i danni, danno la caccia ai tuoi pacchetti e reagiscono. Potenzia i tuoi exploit, spezza il guardiano di ogni strato e corrompi 100 strati in profondità.",
+   "features": [
+    {
+     "text": "Migliaia di pacchetti che rimbalzano e una città che si spezza cella dopo cella"
+    },
+    {
+     "text": "17 tipi di agenti, più varianti d'élite con armatura, scudi, rigenerazione, rapidità, scissione, sfasamento, teletrasporto ed esplosioni"
+    },
+    {
+     "text": "100 strati con un boss guardiano alla fine di ciascuno"
+    },
+    {
+     "text": "25 potenziamenti di partita, 26 carte passive e 11 potenziamenti Sorgente permanenti, con un ciclo di Reboot"
+    },
+    {
+     "text": "Un albero delle abilità da 109 nodi pagato con Frammenti"
+    },
+    {
+     "text": "Adatto all'idle: iniezione automatica Backdoor e guadagni offline"
+    },
+    {
+     "text": "Un codex di ogni agente, élite, guardiano ed exploit, un diario di partita e statistiche dettagliate"
+    },
+    {
+     "text": "Modalità foto"
+    },
+    {
+     "text": "34 obiettivi di Steam e 3 classifiche"
+    },
+    {
+     "text": "Supporto completo per controller, inclusi i comandi di Steam Deck e la tastiera su schermo"
+    },
+    {
+     "text": "Salvataggi Steam Cloud"
+    },
+    {
+     "text": "31 lingue"
+    }
+   ]
+  },
+  "de": {
+   "short": "Feuere Exploit-Pakete auf eine perfekte Pixelstadt und sieh zu, wie sie sich in Code auflöst. Agentenprogramme flicken den Schaden, jagen deine Pakete und schlagen zurück. Verbessere deine Exploits, brich den Wächter jeder Ebene und dringe 100 Ebenen tief vor.",
+   "features": [
+    {
+     "text": "Tausende abprallende Pakete und eine Stadt, die Zelle für Zelle zerbricht"
+    },
+    {
+     "text": "17 Agententypen plus Elite-Varianten mit Panzerung, Schilden, Regeneration, Eile, Teilung, Phasen, Teleport und Explosionen"
+    },
+    {
+     "text": "100 Ebenen mit einem Wächter-Boss am Ende jeder Ebene"
+    },
+    {
+     "text": "25 Durchlauf-Upgrades, 26 passive Karten und 11 dauerhafte Quelle-Upgrades mit Reboot-Schleife"
+    },
+    {
+     "text": "Ein Fertigkeitenbaum mit 109 Knoten, bezahlt mit Fragmenten"
+    },
+    {
+     "text": "Idle-freundlich: automatische Backdoor-Injektion und Offline-Einnahmen"
+    },
+    {
+     "text": "Ein Kodex aller Agenten, Eliten, Wächter und Exploits, ein Durchlauf-Journal und ausführliche Statistiken"
+    },
+    {
+     "text": "Fotomodus"
+    },
+    {
+     "text": "34 Steam-Errungenschaften und 3 Bestenlisten"
+    },
+    {
+     "text": "Volle Controller-Unterstützung, inklusive Steam-Deck-Steuerung und Bildschirmtastatur"
+    },
+    {
+     "text": "Steam-Cloud-Spielstände"
+    },
+    {
+     "text": "31 Sprachen"
+    }
+   ]
+  },
+  "es": {
+   "short": "Dispara paquetes de exploit a una ciudad de píxeles perfecta y mira cómo se disuelve en código. Los programas agente reparan el daño, cazan tus paquetes y contraatacan. Mejora tus exploits, rompe al guardián de cada capa y corrompe 100 capas de profundidad.",
+   "features": [
+    {
+     "text": "Miles de paquetes rebotando y una ciudad que se rompe celda a celda"
+    },
+    {
+     "text": "17 tipos de agentes, además de variantes de élite con armadura, escudos, regeneración, prisa, división, fase, teletransporte y explosiones"
+    },
+    {
+     "text": "100 capas con un jefe guardián al final de cada una"
+    },
+    {
+     "text": "25 mejoras de partida, 26 cartas pasivas y 11 mejoras permanentes de Fuente, con un ciclo de Reboot"
+    },
+    {
+     "text": "Un árbol de habilidades de 109 nodos que se paga con Fragmentos"
+    },
+    {
+     "text": "Apto para idle: inyección automática Backdoor y ganancias sin conexión"
+    },
+    {
+     "text": "Un códice de cada agente, élite, guardián y exploit, un diario de partida y estadísticas detalladas"
+    },
+    {
+     "text": "Modo foto"
+    },
+    {
+     "text": "34 logros de Steam y 3 clasificaciones"
+    },
+    {
+     "text": "Compatibilidad total con mando, incluidos los controles de Steam Deck y el teclado en pantalla"
+    },
+    {
+     "text": "Partidas guardadas en Steam Cloud"
+    },
+    {
+     "text": "31 idiomas"
+    }
+   ]
+  },
+  "es_la": {
+   "short": "Dispara paquetes de exploit a una ciudad de píxeles perfecta y mira cómo se disuelve en código. Los programas agente reparan el daño, cazan tus paquetes y contraatacan. Mejora tus exploits, rompe al guardián de cada capa y corrompe 100 capas de profundidad.",
+   "features": [
+    {
+     "text": "Miles de paquetes rebotando y una ciudad que se rompe celda a celda"
+    },
+    {
+     "text": "17 tipos de agentes, además de variantes de élite con armadura, escudos, regeneración, prisa, división, fase, teletransporte y explosiones"
+    },
+    {
+     "text": "100 capas con un jefe guardián al final de cada una"
+    },
+    {
+     "text": "25 mejoras de partida, 26 cartas pasivas y 11 mejoras permanentes de Fuente, con un ciclo de Reboot"
+    },
+    {
+     "text": "Un árbol de habilidades de 109 nodos que se paga con Fragmentos"
+    },
+    {
+     "text": "Apto para idle: inyección automática Backdoor y ganancias sin conexión"
+    },
+    {
+     "text": "Un códice de cada agente, élite, guardián y exploit, un diario de partida y estadísticas detalladas"
+    },
+    {
+     "text": "Modo foto"
+    },
+    {
+     "text": "34 logros de Steam y 3 tablas de clasificación"
+    },
+    {
+     "text": "Compatibilidad total con control, incluidos los controles del Steam Deck y el teclado en pantalla"
+    },
+    {
+     "text": "Partidas guardadas en Steam Cloud"
+    },
+    {
+     "text": "31 idiomas"
+    }
+   ]
+  },
+  "pt": {
+   "short": "Dispara pacotes de exploit contra uma cidade de píxeis perfeita e vê-a dissolver-se em código. Programas agentes reparam o dano, caçam os teus pacotes e contra-atacam. Melhora os teus exploits, quebra o guardião de cada camada e corrompe 100 camadas de profundidade.",
+   "features": [
+    {
+     "text": "Milhares de pacotes a ressaltar e uma cidade que se parte célula a célula"
+    },
+    {
+     "text": "17 tipos de agentes, mais variantes de elite com armadura, escudos, regeneração, pressa, divisão, fase, teletransporte e explosões"
+    },
+    {
+     "text": "100 camadas com um chefe guardião no fim de cada uma"
+    },
+    {
+     "text": "25 melhorias de partida, 26 cartas passivas e 11 melhorias permanentes de Fonte, com um ciclo de Reboot"
+    },
+    {
+     "text": "Uma árvore de competências de 109 nós paga com Fragmentos"
+    },
+    {
+     "text": "Pensado para idle: injeção automática Backdoor e ganhos offline"
+    },
+    {
+     "text": "Um códice de cada agente, elite, guardião e exploit, um diário de partida e estatísticas detalhadas"
+    },
+    {
+     "text": "Modo de fotografia"
+    },
+    {
+     "text": "34 conquistas Steam e 3 tabelas de classificação"
+    },
+    {
+     "text": "Suporte total para comando, incluindo os controlos do Steam Deck e o teclado no ecrã"
+    },
+    {
+     "text": "Gravações na Steam Cloud"
+    },
+    {
+     "text": "31 idiomas"
+    }
+   ]
+  },
+  "pt_br": {
+   "short": "Dispare pacotes de exploit em uma cidade de pixels perfeita e veja-a se dissolver em código. Programas agentes consertam o dano, caçam seus pacotes e revidam. Melhore seus exploits, quebre o guardião de cada camada e corrompa 100 camadas de profundidade.",
+   "features": [
+    {
+     "text": "Milhares de pacotes quicando e uma cidade que quebra célula por célula"
+    },
+    {
+     "text": "17 tipos de agentes, além de variantes de elite com armadura, escudos, regeneração, pressa, divisão, fase, teleporte e explosões"
+    },
+    {
+     "text": "100 camadas com um chefe guardião no fim de cada uma"
+    },
+    {
+     "text": "25 melhorias de partida, 26 cartas passivas e 11 melhorias permanentes de Fonte, com um ciclo de Reboot"
+    },
+    {
+     "text": "Uma árvore de habilidades de 109 nós paga com Fragmentos"
+    },
+    {
+     "text": "Feito para idle: injeção automática Backdoor e ganhos offline"
+    },
+    {
+     "text": "Um códice de cada agente, elite, guardião e exploit, um diário de partida e estatísticas detalhadas"
+    },
+    {
+     "text": "Modo foto"
+    },
+    {
+     "text": "34 conquistas da Steam e 3 placares"
+    },
+    {
+     "text": "Suporte completo a controle, incluindo os controles do Steam Deck e o teclado na tela"
+    },
+    {
+     "text": "Saves na Steam Cloud"
+    },
+    {
+     "text": "31 idiomas"
+    }
+   ]
+  },
+  "nl": {
+   "short": "Vuur exploitpakketten af op een perfecte pixelstad en zie hoe die oplost in code. Agentprogramma's herstellen de schade, jagen op je pakketten en vechten terug. Upgrade je exploits, breek de wachter van elke laag en corrumpeer je een weg 100 lagen diep.",
+   "features": [
+    {
+     "text": "Duizenden stuiterende pakketten en een stad die cel voor cel breekt"
+    },
+    {
+     "text": "17 agenttypen, plus elitevarianten met pantser, schilden, regeneratie, haast, splitsing, faseverschuiving, teleportatie en explosies"
+    },
+    {
+     "text": "100 lagen met een wachter als eindbaas van elke laag"
+    },
+    {
+     "text": "25 run-upgrades, 26 passieve kaarten en 11 permanente Bron-upgrades, met een Reboot-lus"
+    },
+    {
+     "text": "Een vaardighedenboom van 109 knooppunten, betaald met Fragmenten"
+    },
+    {
+     "text": "Idle-vriendelijk: automatische Backdoor-injectie en offline inkomsten"
+    },
+    {
+     "text": "Een codex van elke agent, elite, wachter en exploit, een runlogboek en uitgebreide statistieken"
+    },
+    {
+     "text": "Fotomodus"
+    },
+    {
+     "text": "34 Steam-prestaties en 3 ranglijsten"
+    },
+    {
+     "text": "Volledige controllerondersteuning, inclusief Steam Deck-besturing en het schermtoetsenbord"
+    },
+    {
+     "text": "Steam Cloud-opslag"
+    },
+    {
+     "text": "31 talen"
+    }
+   ]
+  },
+  "da": {
+   "short": "Affyr exploit-pakker mod en perfekt pixelby, og se den opløses i kode. Agentprogrammer lapper skaderne, jager dine pakker og slår igen. Opgradér dine exploits, knus vogteren på hvert lag, og korrumpér dig 100 lag ned.",
+   "features": [
+    {
+     "text": "Tusindvis af hoppende pakker og en by, der går i stykker celle for celle"
+    },
+    {
+     "text": "17 agenttyper plus elitevarianter med panser, skjolde, regenerering, fart, deling, faseskift, teleportering og eksplosioner"
+    },
+    {
+     "text": "100 lag med en vogter-boss for enden af hvert lag"
+    },
+    {
+     "text": "25 run-opgraderinger, 26 passive kort og 11 permanente Kilde-opgraderinger med et Reboot-loop"
+    },
+    {
+     "text": "Et færdighedstræ med 109 knuder, betalt med Fragmenter"
+    },
+    {
+     "text": "Idle-venligt: automatisk Backdoor-injektion og offline-indtjening"
+    },
+    {
+     "text": "En kodeks over alle agenter, eliter, vogtere og exploits, en run-dagbog og detaljerede statistikker"
+    },
+    {
+     "text": "Fototilstand"
+    },
+    {
+     "text": "34 Steam-præstationer og 3 ranglister"
+    },
+    {
+     "text": "Fuld controllerunderstøttelse, inklusive Steam Deck-styring og skærmtastaturet"
+    },
+    {
+     "text": "Gemte spil i Steam Cloud"
+    },
+    {
+     "text": "31 sprog"
+    }
+   ]
+  },
+  "no": {
+   "short": "Skyt exploit-pakker mot en perfekt pikselby og se den løses opp i kode. Agentprogrammer lapper skadene, jakter på pakkene dine og slår tilbake. Oppgrader exploitene dine, knus vokteren på hvert lag og korrumper deg 100 lag ned.",
+   "features": [
+    {
+     "text": "Tusenvis av sprettende pakker og en by som brytes ned celle for celle"
+    },
+    {
+     "text": "17 agenttyper pluss elitevarianter med rustning, skjold, regenerering, fart, deling, faseskift, teleportering og eksplosjoner"
+    },
+    {
+     "text": "100 lag med en vokter-boss på slutten av hvert lag"
+    },
+    {
+     "text": "25 løpsoppgraderinger, 26 passive kort og 11 permanente Kilde-oppgraderinger, med en Reboot-sløyfe"
+    },
+    {
+     "text": "Et ferdighetstre med 109 noder, betalt med Fragmenter"
+    },
+    {
+     "text": "Idle-vennlig: automatisk Backdoor-injeksjon og inntekter mens du er borte"
+    },
+    {
+     "text": "En kodeks over alle agenter, eliter, voktere og exploits, en løpsdagbok og detaljert statistikk"
+    },
+    {
+     "text": "Fotomodus"
+    },
+    {
+     "text": "34 Steam-prestasjoner og 3 ledertavler"
+    },
+    {
+     "text": "Full kontrollerstøtte, inkludert Steam Deck-kontroller og skjermtastaturet"
+    },
+    {
+     "text": "Lagring i Steam Cloud"
+    },
+    {
+     "text": "31 språk"
+    }
+   ]
+  },
+  "sv": {
+   "short": "Skjut exploit-paket mot en perfekt pixelstad och se den lösas upp i kod. Agentprogram lagar skadorna, jagar dina paket och slår tillbaka. Uppgradera dina exploits, krossa väktaren på varje lager och korrumpera dig 100 lager ner.",
+   "features": [
+    {
+     "text": "Tusentals studsande paket och en stad som går sönder cell för cell"
+    },
+    {
+     "text": "17 agenttyper plus elitvarianter med rustning, sköldar, regenerering, snabbhet, delning, fasförskjutning, teleportering och explosioner"
+    },
+    {
+     "text": "100 lager med en väktarboss i slutet av varje lager"
+    },
+    {
+     "text": "25 rundeuppgraderingar, 26 passiva kort och 11 permanenta Källa-uppgraderingar, med en Reboot-loop"
+    },
+    {
+     "text": "Ett färdighetsträd med 109 noder som betalas med Fragment"
+    },
+    {
+     "text": "Idle-vänligt: automatisk Backdoor-injektion och offlineinkomster"
+    },
+    {
+     "text": "En kodex över alla agenter, eliter, väktare och exploits, en rundjournal och detaljerad statistik"
+    },
+    {
+     "text": "Fotoläge"
+    },
+    {
+     "text": "34 Steam-prestationer och 3 topplistor"
+    },
+    {
+     "text": "Fullt stöd för handkontroll, inklusive Steam Deck-kontroller och skärmtangentbordet"
+    },
+    {
+     "text": "Sparfiler i Steam Cloud"
+    },
+    {
+     "text": "31 språk"
+    }
+   ]
+  },
+  "fi": {
+   "short": "Ammu exploit-paketteja täydelliseen pikselikaupunkiin ja katso, kun se hajoaa koodiksi. Agenttiohjelmat paikkaavat vauriot, jahtaavat pakettejasi ja iskevät takaisin. Päivitä exploitisi, murra jokaisen kerroksen vartija ja korruptoi tiesi 100 kerroksen syvyyteen.",
+   "features": [
+    {
+     "text": "Tuhansia pomppivia paketteja ja kaupunki, joka hajoaa solu solulta"
+    },
+    {
+     "text": "17 agenttityyppiä sekä eliittiversiot, joilla on panssari, kilvet, uusiutuminen, kiire, jakautuminen, vaiheistus, teleporttaus ja räjähdykset"
+    },
+    {
+     "text": "100 kerrosta, joiden jokaisen lopussa on vartijapomo"
+    },
+    {
+     "text": "25 kierrospäivitystä, 26 passiivikorttia ja 11 pysyvää Lähde-päivitystä Reboot-silmukalla"
+    },
+    {
+     "text": "109 solmun taitopuu, joka maksetaan Fragmenteilla"
+    },
+    {
+     "text": "Idle-ystävällinen: automaattinen Backdoor-injektio ja offline-tulot"
+    },
+    {
+     "text": "Koodeksi kaikista agenteista, eliiteistä, vartijoista ja exploiteista, kierrospäiväkirja ja yksityiskohtaiset tilastot"
+    },
+    {
+     "text": "Valokuvatila"
+    },
+    {
+     "text": "34 Steam-saavutusta ja 3 tulostaulua"
+    },
+    {
+     "text": "Täysi ohjaintuki, mukaan lukien Steam Deckin ohjaimet ja näyttönäppäimistö"
+    },
+    {
+     "text": "Steam Cloud -tallennukset"
+    },
+    {
+     "text": "31 kieltä"
+    }
+   ]
+  },
+  "pl": {
+   "short": "Wystrzel pakiety exploitów w idealne pikselowe miasto i patrz, jak rozpada się na kod. Programy agentów łatają szkody, polują na twoje pakiety i kontratakują. Ulepszaj exploity, rozbij strażnika każdej warstwy i przebij się 100 warstw w głąb.",
+   "features": [
+    {
+     "text": "Tysiące odbijających się pakietów i miasto, które pęka komórka po komórce"
+    },
+    {
+     "text": "17 typów agentów oraz elitarne warianty z pancerzem, tarczami, regeneracją, przyspieszeniem, podziałem, przenikaniem, teleportacją i eksplozjami"
+    },
+    {
+     "text": "100 warstw ze strażnikiem-bossem na końcu każdej z nich"
+    },
+    {
+     "text": "25 ulepszeń podejścia, 26 kart pasywnych i 11 trwałych ulepszeń Źródła z pętlą Reboot"
+    },
+    {
+     "text": "Drzewko umiejętności ze 109 węzłami opłacane Fragmentami"
+    },
+    {
+     "text": "Przyjazne dla idle: automatyczne wstrzykiwanie Backdoor i zarobki offline"
+    },
+    {
+     "text": "Kodeks wszystkich agentów, elit, strażników i exploitów, dziennik podejść i szczegółowe statystyki"
+    },
+    {
+     "text": "Tryb fotograficzny"
+    },
+    {
+     "text": "34 osiągnięcia Steam i 3 rankingi"
+    },
+    {
+     "text": "Pełna obsługa kontrolerów, w tym sterowanie na Steam Decku i klawiatura ekranowa"
+    },
+    {
+     "text": "Zapisy w Steam Cloud"
+    },
+    {
+     "text": "31 języków"
+    }
+   ]
+  },
+  "cs": {
+   "short": "Pal exploitové pakety do dokonalého pixelového města a sleduj, jak se rozpouští v kód. Agentní programy záplatují škody, loví tvé pakety a vrací úder. Vylepšuj exploity, rozbij strážce každé vrstvy a pronikni 100 vrstev do hloubky.",
+   "features": [
+    {
+     "text": "Tisíce odrážejících se paketů a město, které se rozpadá buňku po buňce"
+    },
+    {
+     "text": "17 typů agentů a elitní varianty s pancířem, štíty, regenerací, zrychlením, dělením, fázováním, teleportací a explozemi"
+    },
+    {
+     "text": "100 vrstev se strážcem-bossem na konci každé z nich"
+    },
+    {
+     "text": "25 vylepšení běhu, 26 pasivních karet a 11 trvalých vylepšení Zdroje se smyčkou Reboot"
+    },
+    {
+     "text": "Strom dovedností se 109 uzly placený Fragmenty"
+    },
+    {
+     "text": "Vhodné pro idle: automatické vkládání Backdoor a offline výdělky"
+    },
+    {
+     "text": "Kodex všech agentů, elit, strážců a exploitů, deník běhů a podrobné statistiky"
+    },
+    {
+     "text": "Fotorežim"
+    },
+    {
+     "text": "34 achievementů na Steamu a 3 žebříčky"
+    },
+    {
+     "text": "Plná podpora ovladačů včetně ovládání Steam Decku a klávesnice na obrazovce"
+    },
+    {
+     "text": "Uložené pozice ve Steam Cloud"
+    },
+    {
+     "text": "31 jazyků"
+    }
+   ]
+  },
+  "hu": {
+   "short": "Lőj exploitcsomagokat egy tökéletes pixelvárosra, és nézd, ahogy kóddá foszlik. Az ügynökprogramok befoltozzák a károkat, levadásszák a csomagjaidat és visszavágnak. Fejleszd az exploitjaidat, törd meg minden réteg őrzőjét, és ásd magad 100 réteg mélyre.",
+   "features": [
+    {
+     "text": "Több ezer pattogó csomag és egy város, amely celláról cellára törik szét"
+    },
+    {
+     "text": "17 ügynöktípus, valamint elit változatok páncéllal, pajzzsal, regenerációval, gyorsítással, osztódással, fázisváltással, teleportálással és robbanással"
+    },
+    {
+     "text": "100 réteg, mindegyik végén egy őrző főellenséggel"
+    },
+    {
+     "text": "25 futásfejlesztés, 26 passzív kártya és 11 állandó Forrás-fejlesztés Reboot-körrel"
+    },
+    {
+     "text": "109 csomópontos képességfa, Töredékekből fizetve"
+    },
+    {
+     "text": "Idle-barát: automatikus Backdoor-befecskendezés és offline bevétel"
+    },
+    {
+     "text": "Kódex minden ügynökről, elitről, őrzőről és exploitról, futásnapló és részletes statisztikák"
+    },
+    {
+     "text": "Fotómód"
+    },
+    {
+     "text": "34 Steam-teljesítmény és 3 ranglista"
+    },
+    {
+     "text": "Teljes kontrollertámogatás, beleértve a Steam Deck vezérlést és a képernyő-billentyűzetet"
+    },
+    {
+     "text": "Steam Cloud-mentések"
+    },
+    {
+     "text": "31 nyelv"
+    }
+   ]
+  },
+  "ro": {
+   "short": "Trage pachete exploit într-un oraș de pixeli perfect și privește-l cum se dizolvă în cod. Programele agent repară daunele, îți vânează pachetele și ripostează. Îmbunătățește-ți exploiturile, sparge gardianul fiecărui strat și corupe-ți drumul 100 de straturi în adânc.",
+   "features": [
+    {
+     "text": "Mii de pachete care ricoșează și un oraș care se sparge celulă cu celulă"
+    },
+    {
+     "text": "17 tipuri de agenți, plus variante de elită cu armură, scuturi, regenerare, grabă, divizare, defazare, teleportare și explozii"
+    },
+    {
+     "text": "100 de straturi cu un boss gardian la finalul fiecăruia"
+    },
+    {
+     "text": "25 de îmbunătățiri de tură, 26 de cărți pasive și 11 îmbunătățiri permanente de Sursă, cu o buclă de Reboot"
+    },
+    {
+     "text": "Un arbore de abilități cu 109 noduri, plătit cu Fragmente"
+    },
+    {
+     "text": "Potrivit pentru idle: injecție automată Backdoor și câștiguri offline"
+    },
+    {
+     "text": "Un codex cu fiecare agent, elită, gardian și exploit, un jurnal de tură și statistici detaliate"
+    },
+    {
+     "text": "Mod foto"
+    },
+    {
+     "text": "34 de realizări Steam și 3 clasamente"
+    },
+    {
+     "text": "Suport complet pentru controller, inclusiv controalele Steam Deck și tastatura de pe ecran"
+    },
+    {
+     "text": "Salvări în Steam Cloud"
+    },
+    {
+     "text": "31 de limbi"
+    }
+   ]
+  },
+  "bg": {
+   "short": "Изстрелвай пакети с експлойти по съвършен пикселен град и гледай как се разтваря в код. Програми агенти закърпват щетите, преследват пакетите ти и отвръщат на удара. Подобрявай експлойтите си, разбий пазителя на всеки слой и пробий 100 слоя надълбоко.",
+   "features": [
+    {
+     "text": "Хиляди отскачащи пакети и град, който се руши клетка по клетка"
+    },
+    {
+     "text": "17 вида агенти плюс елитни варианти с броня, щитове, регенерация, ускорение, разделяне, фазово изместване, телепортиране и експлозии"
+    },
+    {
+     "text": "100 слоя с пазител-бос в края на всеки"
+    },
+    {
+     "text": "25 подобрения за преминаване, 26 пасивни карти и 11 постоянни подобрения на Код с цикъл Reboot"
+    },
+    {
+     "text": "Дърво на умения със 109 възела, платено с Фрагменти"
+    },
+    {
+     "text": "Подходяща за idle: автоматично инжектиране с Backdoor и офлайн печалби"
+    },
+    {
+     "text": "Кодекс на всички агенти, елитни варианти, пазители и експлойти, дневник на преминаванията и подробна статистика"
+    },
+    {
+     "text": "Фоторежим"
+    },
+    {
+     "text": "34 постижения в Steam и 3 класации"
+    },
+    {
+     "text": "Пълна поддръжка на контролери, включително управлението на Steam Deck и екранната клавиатура"
+    },
+    {
+     "text": "Запазване в Steam Cloud"
+    },
+    {
+     "text": "31 езика"
+    }
+   ]
+  },
+  "el": {
+   "short": "Ρίξε πακέτα exploit σε μια τέλεια pixel πόλη και δες τη να διαλύεται σε κώδικα. Προγράμματα πράκτορες μπαλώνουν τη ζημιά, κυνηγούν τα πακέτα σου και αντεπιτίθενται. Αναβάθμισε τα exploit σου, σπάσε τον φύλακα κάθε στρώματος και φτάσε 100 στρώματα βαθιά.",
+   "features": [
+    {
+     "text": "Χιλιάδες πακέτα που αναπηδούν και μια πόλη που σπάει κελί προς κελί"
+    },
+    {
+     "text": "17 τύποι πρακτόρων, καθώς και ελίτ παραλλαγές με θωράκιση, ασπίδες, αναγέννηση, ταχύτητα, διάσπαση, μετατόπιση φάσης, τηλεμεταφορά και εκρήξεις"
+    },
+    {
+     "text": "100 στρώματα με έναν φύλακα-boss στο τέλος του καθενός"
+    },
+    {
+     "text": "25 αναβαθμίσεις διαδρομής, 26 παθητικές κάρτες και 11 μόνιμες αναβαθμίσεις Πηγής, με κύκλο Reboot"
+    },
+    {
+     "text": "Ένα δέντρο δεξιοτήτων 109 κόμβων που πληρώνεται με Θραύσματα"
+    },
+    {
+     "text": "Φιλικό για idle: αυτόματη έγχυση Backdoor και κέρδη εκτός σύνδεσης"
+    },
+    {
+     "text": "Κώδικας με κάθε πράκτορα, ελίτ, φύλακα και exploit, ημερολόγιο διαδρομών και λεπτομερή στατιστικά"
+    },
+    {
+     "text": "Λειτουργία φωτογραφίας"
+    },
+    {
+     "text": "34 επιτεύγματα Steam και 3 πίνακες κατάταξης"
+    },
+    {
+     "text": "Πλήρης υποστήριξη χειριστηρίου, μαζί με τα χειριστήρια του Steam Deck και το πληκτρολόγιο οθόνης"
+    },
+    {
+     "text": "Αποθήκευση στο Steam Cloud"
+    },
+    {
+     "text": "31 γλώσσες"
+    }
+   ]
+  },
+  "ru": {
+   "short": "Стреляй пакетами эксплойтов по идеальному пиксельному городу и смотри, как он растворяется в коде. Программы-агенты латают повреждения, охотятся на твои пакеты и дают отпор. Улучшай эксплойты, ломай стража каждого слоя и прорывайся на 100 слоёв вглубь.",
+   "features": [
+    {
+     "text": "Тысячи отскакивающих пакетов и город, который рушится клетка за клеткой"
+    },
+    {
+     "text": "17 типов агентов и элитные варианты с бронёй, щитами, регенерацией, ускорением, делением, фазовым сдвигом, телепортацией и взрывами"
+    },
+    {
+     "text": "100 слоёв со стражем-боссом в конце каждого"
+    },
+    {
+     "text": "25 улучшений забега, 26 пассивных карт и 11 постоянных улучшений Кода с циклом Reboot"
+    },
+    {
+     "text": "Древо навыков из 109 узлов, оплачиваемое Фрагментами"
+    },
+    {
+     "text": "Подходит для idle: автоматическая инъекция Backdoor и доход офлайн"
+    },
+    {
+     "text": "Кодекс всех агентов, элитных вариантов, стражей и эксплойтов, журнал забегов и подробная статистика"
+    },
+    {
+     "text": "Фоторежим"
+    },
+    {
+     "text": "34 достижения Steam и 3 таблицы лидеров"
+    },
+    {
+     "text": "Полная поддержка контроллеров, включая управление на Steam Deck и экранную клавиатуру"
+    },
+    {
+     "text": "Сохранения в Steam Cloud"
+    },
+    {
+     "text": "31 язык"
+    }
+   ]
+  },
+  "uk": {
+   "short": "Стріляй пакетами експлойтів по ідеальному піксельному місту й дивись, як воно розчиняється в коді. Програми-агенти латають пошкодження, полюють на твої пакети й дають відсіч. Покращуй експлойти, ламай вартового кожного шару й прорвися на 100 шарів углиб.",
+   "features": [
+    {
+     "text": "Тисячі пакетів, що відскакують, і місто, яке руйнується клітинка за клітинкою"
+    },
+    {
+     "text": "17 типів агентів та елітні варіанти з бронею, щитами, регенерацією, прискоренням, поділом, фазовим зсувом, телепортацією й вибухами"
+    },
+    {
+     "text": "100 шарів із вартовим-босом наприкінці кожного"
+    },
+    {
+     "text": "25 покращень забігу, 26 пасивних карт і 11 постійних покращень Коду з циклом Reboot"
+    },
+    {
+     "text": "Дерево навичок із 109 вузлів, яке оплачується Фрагментами"
+    },
+    {
+     "text": "Підходить для idle: автоматична ін'єкція Backdoor і дохід офлайн"
+    },
+    {
+     "text": "Кодекс усіх агентів, елітних варіантів, вартових і експлойтів, журнал забігів і детальна статистика"
+    },
+    {
+     "text": "Фоторежим"
+    },
+    {
+     "text": "34 досягнення Steam і 3 таблиці лідерів"
+    },
+    {
+     "text": "Повна підтримка контролерів, зокрема керування на Steam Deck та екранна клавіатура"
+    },
+    {
+     "text": "Збереження в Steam Cloud"
+    },
+    {
+     "text": "31 мова"
+    }
+   ]
+  },
+  "zh_hans": {
+   "short": "向一座完美的像素城市发射漏洞数据包，看着它溶解成代码。代理程序会修补损伤、追杀你的数据包并展开反击。升级你的漏洞攻击，击破每一层的守护者，一路腐蚀到 100 层深处。",
+   "features": [
+    {
+     "text": "成千上万弹跳的数据包，以及一个逐格崩坏的城市"
+    },
+    {
+     "text": "17 种代理，以及拥有护甲、护盾、再生、加速、分裂、相位、闪烁和爆炸能力的精英变体"
+    },
+    {
+     "text": "100 层，每层尽头都有守护者首领"
+    },
+    {
+     "text": "25 种单局升级、26 张被动卡和 11 种永久源码升级，配合 Reboot 循环"
+    },
+    {
+     "text": "用碎片解锁的 109 节点技能树"
+    },
+    {
+     "text": "放置友好：Backdoor 自动注入和离线收益"
+    },
+    {
+     "text": "涵盖所有代理、精英、守护者与漏洞的图鉴、单局日志和详细统计"
+    },
+    {
+     "text": "拍照模式"
+    },
+    {
+     "text": "34 项 Steam 成就和 3 个排行榜"
+    },
+    {
+     "text": "完整手柄支持，包括 Steam Deck 操控和屏幕键盘"
+    },
+    {
+     "text": "Steam 云存档"
+    },
+    {
+     "text": "31 种语言"
+    }
+   ]
+  },
+  "zh_hant": {
+   "short": "向一座完美的像素城市發射漏洞封包，看著它溶解成程式碼。代理程式會修補損傷、追殺你的封包並展開反擊。升級你的漏洞攻擊，擊破每一層的守護者，一路腐蝕到 100 層深處。",
+   "features": [
+    {
+     "text": "成千上萬彈跳的封包，以及一座逐格崩壞的城市"
+    },
+    {
+     "text": "17 種代理，以及擁有護甲、護盾、再生、加速、分裂、相位、閃現和爆炸能力的精英變體"
+    },
+    {
+     "text": "100 層，每層盡頭都有守護者頭目"
+    },
+    {
+     "text": "25 種單局升級、26 張被動卡和 11 種永久原始碼升級，搭配 Reboot 循環"
+    },
+    {
+     "text": "以碎片解鎖的 109 節點技能樹"
+    },
+    {
+     "text": "放置友善：Backdoor 自動注入與離線收益"
+    },
+    {
+     "text": "涵蓋所有代理、精英、守護者與漏洞的圖鑑、單局日誌和詳細統計"
+    },
+    {
+     "text": "拍照模式"
+    },
+    {
+     "text": "34 項 Steam 成就和 3 個排行榜"
+    },
+    {
+     "text": "完整控制器支援，包括 Steam Deck 操控與螢幕鍵盤"
+    },
+    {
+     "text": "Steam 雲端存檔"
+    },
+    {
+     "text": "31 種語言"
+    }
+   ]
+  },
+  "ja": {
+   "short": "完璧なピクセル都市にエクスプロイトパケットを撃ち込み、街がコードへと溶けていく様を見届けよう。エージェントプログラムは損傷を修復し、パケットを狩り、反撃してくる。エクスプロイトを強化し、各レイヤーのガーディアンを打ち破り、100層の深みまで侵食せよ。",
+   "features": [
+    {
+     "text": "何千ものパケットが跳ね回り、街がセル単位で崩れていく"
+    },
+    {
+     "text": "17種類のエージェントに加え、装甲、シールド、再生、加速、分裂、位相、ブリンク、爆発を持つエリート個体"
+    },
+    {
+     "text": "100のレイヤー、それぞれの最後にガーディアンのボス"
+    },
+    {
+     "text": "25種類のランアップグレード、26枚のパッシブカード、11種類の永続ソースアップグレードと Reboot ループ"
+    },
+    {
+     "text": "フラグメントで解放する109ノードのスキルツリー"
+    },
+    {
+     "text": "放置プレイ向け：Backdoor の自動注入とオフライン収益"
+    },
+    {
+     "text": "全エージェント、エリート、ガーディアン、エクスプロイトの図鑑、ラン記録、詳細な統計"
+    },
+    {
+     "text": "フォトモード"
+    },
+    {
+     "text": "34個の Steam 実績と3つのリーダーボード"
+    },
+    {
+     "text": "コントローラー完全対応（Steam Deck の操作と画面キーボードにも対応）"
+    },
+    {
+     "text": "Steamクラウドセーブ"
+    },
+    {
+     "text": "31言語対応"
+    }
+   ]
+  },
+  "ko": {
+   "short": "완벽한 픽셀 도시에 익스플로잇 패킷을 쏘고, 도시가 코드로 녹아내리는 모습을 지켜보세요. 에이전트 프로그램은 피해를 복구하고, 패킷을 사냥하며, 반격해 옵니다. 익스플로잇을 강화하고 각 레이어의 가디언을 부수며 100개 레이어 깊숙이 침투하세요.",
+   "features": [
+    {
+     "text": "튕겨 다니는 수천 개의 패킷과 셀 단위로 무너지는 도시"
+    },
+    {
+     "text": "17가지 에이전트, 그리고 장갑, 보호막, 재생, 가속, 분열, 위상 변환, 순간이동, 폭발 능력을 지닌 엘리트 변종"
+    },
+    {
+     "text": "각 레이어의 끝에 가디언 보스가 있는 100개의 레이어"
+    },
+    {
+     "text": "25가지 런 업그레이드, 26장의 패시브 카드, 11가지 영구 소스 업그레이드와 Reboot 루프"
+    },
+    {
+     "text": "프래그먼트로 여는 109개 노드의 스킬 트리"
+    },
+    {
+     "text": "방치형 친화: Backdoor 자동 주입과 오프라인 수익"
+    },
+    {
+     "text": "모든 에이전트, 엘리트, 가디언, 익스플로잇을 담은 도감, 런 기록, 상세 통계"
+    },
+    {
+     "text": "사진 모드"
+    },
+    {
+     "text": "Steam 도전 과제 34개와 순위표 3개"
+    },
+    {
+     "text": "Steam Deck 조작과 화면 키보드를 포함한 컨트롤러 완벽 지원"
+    },
+    {
+     "text": "Steam 클라우드 저장"
+    },
+    {
+     "text": "31개 언어"
+    }
+   ]
+  },
+  "th": {
+   "short": "ยิงแพ็กเก็ตเอ็กซ์พลอยต์ใส่เมืองพิกเซลที่สมบูรณ์แบบ แล้วดูมันสลายกลายเป็นโค้ด โปรแกรมเอเจนต์จะซ่อมความเสียหาย ล่าแพ็กเก็ตของคุณ และโต้กลับ อัปเกรดเอ็กซ์พลอยต์ ทำลายผู้พิทักษ์ของแต่ละชั้น แล้วเจาะลึกลงไป 100 ชั้น",
+   "features": [
+    {
+     "text": "แพ็กเก็ตเด้งไปมานับพัน และเมืองที่แตกออกทีละเซลล์"
+    },
+    {
+     "text": "เอเจนต์ 17 ประเภท พร้อมรุ่นอีลีตที่มีเกราะ โล่ ฟื้นฟู เร่งความเร็ว แยกร่าง เปลี่ยนเฟส วาร์ป และระเบิด"
+    },
+    {
+     "text": "100 ชั้น พร้อมบอสผู้พิทักษ์ตอนท้ายของแต่ละชั้น"
+    },
+    {
+     "text": "อัปเกรดรอบการเล่น 25 แบบ การ์ดพาสซีฟ 26 ใบ และอัปเกรดซอร์สถาวร 11 แบบ พร้อมวงจร Reboot"
+    },
+    {
+     "text": "ต้นไม้ทักษะ 109 โหนด จ่ายด้วยชิ้นส่วน"
+    },
+    {
+     "text": "เหมาะกับการเล่นแบบ idle: Backdoor ฉีดอัตโนมัติ และรายได้ขณะออฟไลน์"
+    },
+    {
+     "text": "สารานุกรมของเอเจนต์ อีลีต ผู้พิทักษ์ และเอ็กซ์พลอยต์ทุกตัว บันทึกรอบการเล่น และสถิติโดยละเอียด"
+    },
+    {
+     "text": "โหมดถ่ายภาพ"
+    },
+    {
+     "text": "ความสำเร็จ Steam 34 รายการ และกระดานผู้นำ 3 อัน"
+    },
+    {
+     "text": "รองรับคอนโทรลเลอร์เต็มรูปแบบ รวมถึงการควบคุมบน Steam Deck และคีย์บอร์ดบนหน้าจอ"
+    },
+    {
+     "text": "บันทึกเกมบน Steam Cloud"
+    },
+    {
+     "text": "31 ภาษา"
+    }
+   ]
+  },
+  "vi": {
+   "short": "Bắn các gói exploit vào một thành phố pixel hoàn hảo và xem nó tan thành mã. Các chương trình đặc vụ vá thiệt hại, săn gói của bạn và đánh trả. Nâng cấp exploit, phá hộ vệ của từng tầng và xâm nhập sâu 100 tầng.",
+   "features": [
+    {
+     "text": "Hàng nghìn gói nảy tung và một thành phố vỡ vụn từng ô"
+    },
+    {
+     "text": "17 loại đặc vụ, cùng các biến thể tinh nhuệ có giáp, khiên, hồi phục, tăng tốc, phân tách, chuyển pha, dịch chuyển tức thời và phát nổ"
+    },
+    {
+     "text": "100 tầng với một trùm hộ vệ ở cuối mỗi tầng"
+    },
+    {
+     "text": "25 nâng cấp lượt chơi, 26 thẻ bị động và 11 nâng cấp Nguồn vĩnh viễn, với vòng lặp Reboot"
+    },
+    {
+     "text": "Cây kỹ năng 109 nút trả bằng Mảnh"
+    },
+    {
+     "text": "Thân thiện với idle: Backdoor tự động tiêm và thu nhập ngoại tuyến"
+    },
+    {
+     "text": "Bách khoa về mọi đặc vụ, đặc vụ tinh nhuệ, hộ vệ và exploit, nhật ký lượt chơi và thống kê chi tiết"
+    },
+    {
+     "text": "Chế độ chụp ảnh"
+    },
+    {
+     "text": "34 thành tựu Steam và 3 bảng xếp hạng"
+    },
+    {
+     "text": "Hỗ trợ tay cầm đầy đủ, bao gồm điều khiển trên Steam Deck và bàn phím ảo"
+    },
+    {
+     "text": "Lưu game trên Steam Cloud"
+    },
+    {
+     "text": "31 ngôn ngữ"
+    }
+   ]
+  },
+  "id": {
+   "short": "Tembakkan paket exploit ke kota piksel yang sempurna dan saksikan kota itu larut menjadi kode. Program agen menambal kerusakan, memburu paketmu, dan melawan balik. Tingkatkan exploit-mu, hancurkan penjaga setiap lapisan, dan terobos hingga 100 lapisan.",
+   "features": [
+    {
+     "text": "Ribuan paket yang memantul dan kota yang pecah sel demi sel"
+    },
+    {
+     "text": "17 jenis agen, ditambah varian elite dengan baju zirah, perisai, regenerasi, percepatan, pembelahan, perpindahan fase, teleportasi, dan ledakan"
+    },
+    {
+     "text": "100 lapisan dengan bos penjaga di akhir setiap lapisan"
+    },
+    {
+     "text": "25 peningkatan run, 26 kartu pasif, dan 11 peningkatan Sumber permanen, dengan siklus Reboot"
+    },
+    {
+     "text": "Pohon keterampilan 109 simpul yang dibayar dengan Fragmen"
+    },
+    {
+     "text": "Ramah idle: injeksi otomatis Backdoor dan penghasilan offline"
+    },
+    {
+     "text": "Kodeks setiap agen, elite, penjaga, dan exploit, jurnal run, dan statistik terperinci"
+    },
+    {
+     "text": "Mode foto"
+    },
+    {
+     "text": "34 pencapaian Steam dan 3 papan peringkat"
+    },
+    {
+     "text": "Dukungan penuh untuk kontroler, termasuk kontrol Steam Deck dan keyboard di layar"
+    },
+    {
+     "text": "Simpanan Steam Cloud"
+    },
+    {
+     "text": "31 bahasa"
+    }
+   ]
+  },
+  "ms": {
+   "short": "Tembak paket eksploit ke arah bandar piksel yang sempurna dan lihat ia larut menjadi kod. Program ejen menampal kerosakan, memburu paket anda dan menyerang balas. Naik taraf eksploit anda, pecahkan penjaga setiap lapisan dan tembusi hingga 100 lapisan.",
+   "features": [
+    {
+     "text": "Beribu-ribu paket yang melantun dan bandar yang pecah sel demi sel"
+    },
+    {
+     "text": "17 jenis ejen, serta varian elit dengan perisai badan, perisai tenaga, pemulihan, kelajuan, pembahagian, peralihan fasa, teleportasi dan letupan"
+    },
+    {
+     "text": "100 lapisan dengan bos penjaga di hujung setiap satu"
+    },
+    {
+     "text": "25 naik taraf pusingan, 26 kad pasif dan 11 naik taraf Sumber kekal, dengan kitaran Reboot"
+    },
+    {
+     "text": "Pokok kemahiran 109 nod yang dibayar dengan Serpihan"
+    },
+    {
+     "text": "Mesra idle: suntikan automatik Backdoor dan pendapatan luar talian"
+    },
+    {
+     "text": "Kodeks bagi setiap ejen, elit, penjaga dan eksploit, jurnal pusingan dan statistik terperinci"
+    },
+    {
+     "text": "Mod foto"
+    },
+    {
+     "text": "34 pencapaian Steam dan 3 papan pendahulu"
+    },
+    {
+     "text": "Sokongan penuh pengawal, termasuk kawalan Steam Deck dan papan kekunci pada skrin"
+    },
+    {
+     "text": "Simpanan Steam Cloud"
+    },
+    {
+     "text": "31 bahasa"
+    }
+   ]
+  },
+  "ar": {
+   "short": "أطلق حزم الثغرات على مدينة بكسل مثالية وشاهدها تذوب إلى شيفرة. برامج العملاء ترمّم الضرر وتطارد حزمك وترد الهجوم. طوّر ثغراتك واكسر حارس كل طبقة واخترق طريقك 100 طبقة إلى الأعماق.",
+   "features": [
+    {
+     "text": "آلاف الحزم المرتدة ومدينة تتحطم خلية بعد خلية"
+    },
+    {
+     "text": "17 نوعًا من العملاء، إضافة إلى نسخ نخبة بالتصفيح والدروع والتجدد والسرعة والانقسام وتبدّل الطور والانتقال الفوري والانفجارات"
+    },
+    {
+     "text": "100 طبقة مع زعيم حارس في نهاية كل منها"
+    },
+    {
+     "text": "25 ترقية للجولة و26 بطاقة سلبية و11 ترقية دائمة للمصدر، مع حلقة Reboot"
+    },
+    {
+     "text": "شجرة مهارات من 109 عقدة تُدفع بالشظايا"
+    },
+    {
+     "text": "مناسبة للعب الخامل: حقن تلقائي عبر Backdoor وأرباح أثناء الغياب"
+    },
+    {
+     "text": "موسوعة لكل عميل ونخبة وحارس وثغرة، وسجل للجولات وإحصاءات مفصلة"
+    },
+    {
+     "text": "وضع التصوير"
+    },
+    {
+     "text": "34 إنجازًا على Steam و3 لوحات صدارة"
+    },
+    {
+     "text": "دعم كامل لوحدات التحكم، بما في ذلك عناصر تحكم Steam Deck ولوحة المفاتيح على الشاشة"
+    },
+    {
+     "text": "حفظ عبر Steam Cloud"
+    },
+    {
+     "text": "31 لغة"
+    }
+   ]
+  }
+ }
+}

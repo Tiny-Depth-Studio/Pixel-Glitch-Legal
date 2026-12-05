@@ -2,18 +2,16 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark light">
 <title>Pixel Glitch - PANDUAN</title>
-<meta name="description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta name="description" content="Tembakkan paket exploit ke kota piksel yang sempurna dan saksikan kota itu larut menjadi kode. Program agen menambal kerusakan, memburu paketmu, dan melawan balik. Tingkatkan exploit-mu, hancurkan penjaga setiap lapisan, dan terobos hingga 100 lapisan.">
 <meta property="og:title" content="Pixel Glitch - PANDUAN">
-<meta property="og:description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta property="og:description" content="Tembakkan paket exploit ke kota piksel yang sempurna dan saksikan kota itu larut menjadi kode. Program agen menambal kerusakan, memburu paketmu, dan melawan balik. Tingkatkan exploit-mu, hancurkan penjaga setiap lapisan, dan terobos hingga 100 lapisan.">
 <meta property="og:image" content="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/assets/header.jpg">
-<meta property="og:type" content="website">
-<link rel="icon" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_id.html">
 <link rel="alternate" hreflang="en" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_en.html">
 <link rel="alternate" hreflang="tr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_tr.html">
 <link rel="alternate" hreflang="fr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_fr.html">
@@ -45,450 +43,76 @@
 <link rel="alternate" hreflang="id" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_id.html">
 <link rel="alternate" hreflang="ms" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ms.html">
 <link rel="alternate" hreflang="ar" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ar.html">
-<style>
-  :root {
-    --font: "Segoe UI Variable Text", "Segoe UI", ui-sans-serif, system-ui, -apple-system, Inter, Roboto,
-            "Helvetica Neue", Arial, sans-serif;
-    --font-display: "Segoe UI Variable Display", "Segoe UI", ui-sans-serif, system-ui, -apple-system, Inter, Roboto,
-                    "Helvetica Neue", Arial, sans-serif;
-    --font-mono: "Cascadia Mono", "SF Mono", "JetBrains Mono", Menlo, Consolas, ui-monospace, monospace;
-    --radius: 14px;
-    --radius-sm: 12px;
-    --radius-btn: 10px;
-    --radius-chip: 999px;
-    --wrap: 1120px;
-  }
-
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: var(--font);
-    font-size: 17px;
-    line-height: 1.6;
-    text-align: center;
-    -webkit-font-smoothing: antialiased;
-  }
-  img { max-width: 100%; height: auto; display: block; }
-  a { color: var(--link, var(--accent-strong)); text-decoration: none; }
-  a:hover { color: var(--link-hover, var(--accent)); }
-  a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
-  h1, h2, h3 {
-    margin: 0;
-    font-family: var(--font-display);
-    font-weight: 700;
-    line-height: 1.15;
-    letter-spacing: -0.02em;
-    text-wrap: balance;
-  }
-
-  .wrap {
-    width: min(var(--wrap), 100%);
-    margin: 0 auto;
-    padding: 0 clamp(1.1rem, 5vw, 2.6rem);
-  }
-  .narrow { --wrap: 820px; }
-
-  /* ---------- top bar ---------- */
-  .topbar {
-    position: sticky;
-    top: 0;
-    z-index: 30;
-    background: color-mix(in srgb, var(--bg) 85%, transparent);
-    border-bottom: 1px solid var(--line);
-    backdrop-filter: blur(14px) saturate(140%);
-  }
-  .topbar-inner {
-    width: min(var(--wrap), 100%);
-    min-height: 3.6rem;
-    margin: 0 auto;
-    padding: 0.6rem clamp(1.1rem, 5vw, 2.6rem);
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    align-items: center;
-    gap: 1rem;
-  }
-  .topbar-brand {
-    justify-self: start;
-    display: inline-flex;
-    align-items: center;
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: 0.98rem;
-    color: var(--text);
-  }
-  .topbar-brand:hover { color: var(--text); }
-  .topbar-brand img { width: 28px; height: 28px; margin-inline-end: 0.55rem; }
-  .topbar-nav { display: flex; gap: 1.4rem; font-size: 0.9rem; font-weight: 500; }
-  .topbar-nav a { color: var(--text-dim); }
-  .topbar-nav a:hover { color: var(--text); }
-  .topbar-cta { justify-self: end; }
-
-  /* ---------- buttons ---------- */
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    font-family: inherit;
-    font-size: 0.95rem;
-    font-weight: 600;
-    line-height: 1.3;
-    padding: 0.7rem 1.4rem;
-    border-radius: var(--radius-btn);
-    border: 1px solid transparent;
-    background: var(--accent);
-    color: var(--on-accent);
-    transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
-  }
-  .btn:hover { color: var(--on-accent); transform: translateY(-1px); }
-  .btn.sm { padding: 0.45rem 1rem; font-size: 0.86rem; }
-  .btn.ghost { background: var(--card); color: var(--text); border-color: var(--line-strong); box-shadow: none; }
-  .btn.ghost:hover { background: var(--card-hover); color: var(--text); }
-  .btn.soon, .btn.soon:hover {
-    cursor: default;
-    transform: none;
-    background: var(--card);
-    color: var(--text-dim);
-    border: 1px dashed var(--line-strong);
-    box-shadow: none;
-  }
-
-  /* ---------- hero ---------- */
-  .hero {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    padding: clamp(4rem, 11vw, 7rem) 0 clamp(3rem, 8vw, 5rem);
-  }
-  .hero-bg {
-    position: absolute;
-    inset: 0;
-    z-index: -2;
-    background-size: cover;
-    background-position: center;
-  }
-  .kicker {
-    display: inline-block;
-    font-size: 0.74rem;
-    font-weight: 600;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 1rem;
-  }
-  .hero h1 { font-size: clamp(2.6rem, 8vw, 4.6rem); line-height: 1.04; margin-bottom: 1rem; }
-  .lede {
-    color: var(--text-dim);
-    font-size: clamp(1.02rem, 2.3vw, 1.2rem);
-    max-width: 58ch;
-    margin: 0 auto 1.8rem;
-  }
-  .hero-actions {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-bottom: 1.7rem;
-  }
-  .chips { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.4rem; }
-  .chip {
-    font-size: 0.77rem;
-    font-weight: 500;
-    padding: 0.27rem 0.72rem;
-    border-radius: var(--radius-chip);
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: var(--text-dim);
-  }
-  .chip.hot { color: var(--accent-strong); border-color: var(--line-strong); }
-  .hero-art {
-    display: block;
-    width: min(760px, 100%);
-    margin: clamp(2.2rem, 6vw, 3.4rem) auto 0;
-    border-radius: var(--radius);
-    overflow: hidden;
-    border: 1px solid var(--line-strong);
-  }
-
-  /* ---------- sections ---------- */
-  section.block { padding: clamp(3rem, 8vw, 5rem) 0; }
-  section.block + section.block { border-top: 1px solid var(--line); }
-  .block-head { margin-bottom: clamp(1.6rem, 4vw, 2.4rem); }
-  .block-head .kicker { margin-bottom: 0.6rem; }
-  .block-head h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); }
-  .block-dek { color: var(--text-dim); font-size: 1rem; max-width: 58ch; margin: 0.7rem auto 0; }
-  .block-more { margin-top: clamp(1.6rem, 4vw, 2.2rem); }
-
-  /* ---------- cards ---------- */
-  .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 1rem; }
-  .card {
-    display: flex;
-    flex-direction: column;
-    gap: 0.6rem;
-    text-align: left;
-    padding: 1.4rem 1.5rem;
-    border-radius: var(--radius);
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: inherit;
-    transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
-  }
-  a.card:hover, .card.lift:hover {
-    color: inherit;
-    transform: translateY(-3px);
-    background: var(--card-hover);
-    border-color: var(--line-strong);
-  }
-  .card h3 { font-size: 1.06rem; line-height: 1.32; }
-  .card p { margin: 0; font-size: 0.93rem; color: var(--text-dim); }
-  .card-meta { display: flex; gap: 0.55rem; flex-wrap: wrap; font-size: 0.75rem; color: var(--text-faint); }
-  .card .more { margin-top: auto; font-size: 0.86rem; font-weight: 600; color: var(--link, var(--accent-strong)); }
-
-  /* ---------- media ---------- */
-  .media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(248px, 100%), 1fr)); gap: 0.85rem; }
-  .shot {
-    position: relative;
-    display: block;
-    border-radius: var(--radius-sm);
-    overflow: hidden;
-    border: 1px solid var(--line);
-    background: var(--bg-soft);
-    transition: transform 0.18s ease, border-color 0.18s ease;
-  }
-  .shot:hover { transform: translateY(-3px); border-color: var(--line-strong); }
-  .shot img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform 0.35s ease; }
-  .shot:hover img { transform: scale(1.04); }
-  .shot.trailer { grid-column: span 2; }
-  .shot.trailer::after {
-    content: "\25B6";
-    position: absolute;
-    inset: 0;
-    display: grid;
-    place-items: center;
-    font-size: 2.2rem;
-    color: #ffffff;
-    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.6);
-    background: linear-gradient(180deg, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.4));
-  }
-
-  /* ---------- languages ---------- */
-  .lang-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 0.7rem; }
-  .lang-card {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    text-align: left;
-    padding: 0.85rem 1rem;
-    border-radius: var(--radius-sm);
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: var(--text);
-    transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease;
-  }
-  .lang-card:hover { color: var(--text); transform: translateY(-2px); background: var(--card-hover); border-color: var(--line-strong); }
-
-  /* ---------- legal row + footer ---------- */
-  .legal-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.7rem; }
-  footer.site {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.45rem;
-    padding: 2.4rem 0 3.4rem;
-    border-top: 1px solid var(--line);
-    color: var(--text-faint);
-    font-size: 0.86rem;
-  }
-  footer.site a { color: var(--text-dim); }
-  footer.site a:hover { color: var(--text); }
-
-  /* ---------- long text pages ---------- */
-  .doc { text-align: start; padding: clamp(2rem, 5vw, 3.5rem) 0 2rem; }
-
-  @media (max-width: 860px) {
-    .topbar-inner { grid-template-columns: 1fr auto; }
-    .topbar-nav { display: none; }
-    .shot.trailer { grid-column: span 1; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .btn, .card, .shot, .shot img, .lang-card { transition: none; }
-  }
-
-:root {
-  --bg: #050b08;
-  --bg-soft: #0a140f;
-  --card: #0c1912;
-  --card-hover: #102117;
-  --text: #d8f5e2;
-  --text-dim: #8fb89d;
-  --text-faint: #5d7f69;
-  --accent: #3dff7a;
-  --accent-strong: #7dffa6;
-  --on-accent: #04110a;
-  --agent: #ff4d6d;
-  --amber: #ffb347;
-  --line: #12261a;
-  --line-strong: #1c3a28;
-  --font-display: var(--font-mono);
-  --radius: 6px;
-  --radius-sm: 4px;
-  --radius-btn: 4px;
-  --radius-chip: 3px;
-}
-@media (prefers-color-scheme: light) {
-  :root {
-    --bg: #eef5f0;
-    --bg-soft: #e2ece5;
-    --card: #f6fbf8;
-    --card-hover: #ffffff;
-    --text: #0f2418;
-    --text-dim: #3f5d4a;
-    --text-faint: #6b8574;
-    --accent: #0e8a3c;
-    --accent-strong: #0a6b2e;
-    --on-accent: #ffffff;
-    --agent: #c4243f;
-    --amber: #a85d00;
-    --line: #d6e4da;
-    --line-strong: #c3d6c9;
-  }
-}
-::selection { background: var(--accent); color: var(--on-accent); }
-h1, h2, h3 { letter-spacing: 0.01em; }
-.kicker { font-family: var(--font-mono); }
-
-.topbar-brand { letter-spacing: 0.06em; }
-.topbar-brand span { color: var(--accent); }
-
-.btn {
-  font-family: var(--font-mono); font-weight: 700; letter-spacing: 0.04em;
-  box-shadow: 0 0 24px color-mix(in srgb, var(--accent) 28%, transparent);
-}
-.btn:hover { background: var(--accent-strong); }
-.btn.ghost { background: transparent; color: var(--accent-strong); border-color: var(--line-strong); }
-.btn.ghost:hover { background: transparent; color: var(--accent-strong); border-color: var(--accent); }
-
-.hero::after {
-  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background:
-    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.18) 0 1px, transparent 1px 3px),
-    linear-gradient(180deg, transparent 40%, var(--bg) 100%);
-}
-.hero-bg { opacity: 0.38; filter: saturate(1.1); }
-.hero-logo { width: min(560px, 90%); margin: 0 auto; image-rendering: pixelated; }
-.hero h1.title { color: var(--accent); }
-.lede { color: var(--text); }
-.chip { font-family: var(--font-mono); letter-spacing: 0.05em; }
-.chip.hot { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--line-strong)); }
-
-.card.feature h3 { color: var(--accent-strong); }
-.card.feature.agent h3 { color: var(--agent); }
-.card.feature.amber h3 { color: var(--amber); }
-.shot { background: #000; }
-.lang-card:hover { border-color: var(--accent); }
-.lang-code {
-  font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; color: var(--on-accent); background: var(--accent);
-  padding: 0.15rem 0.35rem; border-radius: 2px; min-width: 3.2rem; text-align: center; text-transform: uppercase;
-}
-
-.doc a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--accent-strong) 40%, transparent); }
-.doc a:hover { text-decoration-color: var(--accent-strong); }
-.doc a.kicker, .doc .guide-nav a { text-decoration: none; }
-.doc h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); margin: 0 0 0.4rem; color: var(--accent); }
-.doc h2 { font-size: clamp(1.3rem, 3vw, 1.6rem); margin: 0 0 0.6rem; }
-.doc h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
-.doc .updated { font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-faint); margin: 0 0 2rem; }
-.doc .intro {
-  color: var(--text-dim); padding: 1rem 1.2rem; background: var(--card);
-  border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; margin: 0 0 2.4rem;
-}
-.doc section { margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
-.doc section:last-of-type { border-bottom: none; }
-.doc section h2 { font-size: 1.35rem; display: flex; gap: 0.7rem; align-items: baseline; color: var(--text); margin-bottom: 1.2rem; }
-.doc h2 .num { color: var(--accent); font-size: 0.85rem; font-weight: 400; }
-.doc p { margin: 0 0 0.9rem; }
-.doc ul { margin: 0.5rem 0 0.9rem; padding-left: 1.3rem; }
-.doc li { margin-bottom: 0.45rem; }
-.doc strong { color: var(--accent-strong); font-weight: 600; }
-.contact {
-  background: var(--card); border: 1px solid var(--line-strong); border-radius: 6px; padding: 1rem 1.2rem;
-  font-family: var(--font-mono);
-}
-
-.guide-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 2.4rem; }
-.guide-nav a {
-  font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.05em;
-  padding: 0.3rem 0.7rem; border: 1px solid var(--line-strong); border-radius: 3px; color: var(--text-dim);
-}
-.guide-nav a:hover { color: var(--accent-strong); border-color: var(--accent); }
-.topic { margin-bottom: 1.6rem; }
-.topic h3 { color: var(--accent-strong); font-size: 1.1rem; }
-.topic p { margin: 0 0 0.5rem; }
-dl.entries { display: grid; grid-template-columns: minmax(150px, max-content) 1fr; gap: 0.55rem 1.4rem; margin: 0; }
-dl.entries dt { font-family: var(--font-mono); font-weight: 700; color: var(--accent-strong); }
-dl.entries.agents dt { color: var(--agent); }
-dl.entries.source dt { color: var(--amber); }
-dl.entries dd { margin: 0; color: var(--text-dim); }
-.achievements { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 0.6rem; }
-.achievement {
-  display: flex; gap: 0.8rem; align-items: center; padding: 0.6rem 0.8rem;
-  background: var(--card); border: 1px solid var(--line); border-radius: 4px;
-}
-.achievement img { width: 48px; height: 48px; image-rendering: pixelated; border-radius: 3px; flex: none; }
-.achievement strong { display: block; font-family: var(--font-mono); font-size: 0.92rem; color: var(--text); }
-.achievement span { color: var(--text-dim); font-size: 0.88rem; }
-.boards { margin: 0; padding-left: 1.2rem; }
-.sources { color: var(--text-faint); font-size: 0.85rem; margin-top: 2.4rem; }
-
-[dir="rtl"] .doc .intro { border-left: none; border-right: 3px solid var(--accent); border-radius: 6px 0 0 6px; }
-[dir="rtl"] .doc ul, [dir="rtl"] .boards { padding-left: 0; padding-right: 1.3rem; }
-
-@media (max-width: 640px) {
-  dl.entries { grid-template-columns: 1fr; gap: 0.1rem; }
-  dl.entries dd { margin-bottom: 0.7rem; }
-}
-</style>
+<link rel="alternate" hreflang="x-default" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_en.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="topbar">
   <div class="topbar-inner">
-    <a class="topbar-brand" href="index.html">PIXEL<span>_</span>GLITCH</a>
-    <nav class="topbar-nav" aria-label="Sections"><a href="index.html">Home</a></nav>
-    <a class="btn sm topbar-cta" href="https://store.steampowered.com/app/5792760/">Wishlist</a>
+    <a class="topbar-brand" href="id/"><span lang="en" translate="no">Pixel Glitch</span></a>
+    <nav class="topbar-nav" aria-label="Pixel Glitch"><a href="id/">Beranda</a><a href="id/#guide">Panduan</a><a href="id/#legal">Hukum</a></nav>
+    <div class="topbar-end"><span class="btn sm soon topbar-cta" aria-disabled="true">Segera hadir</span><details class="lang-menu"><summary aria-label="Bahasa: Bahasa Indonesia"><img src="/assets/flags/id.svg" alt="" width="24" height="16"><span>ID</span></summary><ul class="lang-list"><li><a href="player_guide_en.html" hreflang="en" lang="en"><img src="/assets/flags/en.svg" alt="" width="24" height="16" loading="lazy"><span>English</span></a></li><li><a href="player_guide_tr.html" hreflang="tr" lang="tr"><img src="/assets/flags/tr.svg" alt="" width="24" height="16" loading="lazy"><span>Türkçe</span></a></li><li><a href="player_guide_fr.html" hreflang="fr" lang="fr"><img src="/assets/flags/fr.svg" alt="" width="24" height="16" loading="lazy"><span>Français</span></a></li><li><a href="player_guide_it.html" hreflang="it" lang="it"><img src="/assets/flags/it.svg" alt="" width="24" height="16" loading="lazy"><span>Italiano</span></a></li><li><a href="player_guide_de.html" hreflang="de" lang="de"><img src="/assets/flags/de.svg" alt="" width="24" height="16" loading="lazy"><span>Deutsch</span></a></li><li><a href="player_guide_es.html" hreflang="es" lang="es"><img src="/assets/flags/es.svg" alt="" width="24" height="16" loading="lazy"><span>Español (España)</span></a></li><li><a href="player_guide_es_la.html" hreflang="es-419" lang="es-419"><img src="/assets/flags/es_la.svg" alt="" width="24" height="16" loading="lazy"><span>Español (Latinoamérica)</span></a></li><li><a href="player_guide_pt.html" hreflang="pt-PT" lang="pt-PT"><img src="/assets/flags/pt.svg" alt="" width="24" height="16" loading="lazy"><span>Português (Portugal)</span></a></li><li><a href="player_guide_pt_br.html" hreflang="pt-BR" lang="pt-BR"><img src="/assets/flags/pt_br.svg" alt="" width="24" height="16" loading="lazy"><span>Português (Brasil)</span></a></li><li><a href="player_guide_nl.html" hreflang="nl" lang="nl"><img src="/assets/flags/nl.svg" alt="" width="24" height="16" loading="lazy"><span>Nederlands</span></a></li><li><a href="player_guide_da.html" hreflang="da" lang="da"><img src="/assets/flags/da.svg" alt="" width="24" height="16" loading="lazy"><span>Dansk</span></a></li><li><a href="player_guide_no.html" hreflang="nb" lang="nb"><img src="/assets/flags/no.svg" alt="" width="24" height="16" loading="lazy"><span>Norsk</span></a></li><li><a href="player_guide_sv.html" hreflang="sv" lang="sv"><img src="/assets/flags/sv.svg" alt="" width="24" height="16" loading="lazy"><span>Svenska</span></a></li><li><a href="player_guide_fi.html" hreflang="fi" lang="fi"><img src="/assets/flags/fi.svg" alt="" width="24" height="16" loading="lazy"><span>Suomi</span></a></li><li><a href="player_guide_pl.html" hreflang="pl" lang="pl"><img src="/assets/flags/pl.svg" alt="" width="24" height="16" loading="lazy"><span>Polski</span></a></li><li><a href="player_guide_cs.html" hreflang="cs" lang="cs"><img src="/assets/flags/cs.svg" alt="" width="24" height="16" loading="lazy"><span>Čeština</span></a></li><li><a href="player_guide_hu.html" hreflang="hu" lang="hu"><img src="/assets/flags/hu.svg" alt="" width="24" height="16" loading="lazy"><span>Magyar</span></a></li><li><a href="player_guide_ro.html" hreflang="ro" lang="ro"><img src="/assets/flags/ro.svg" alt="" width="24" height="16" loading="lazy"><span>Română</span></a></li><li><a href="player_guide_bg.html" hreflang="bg" lang="bg"><img src="/assets/flags/bg.svg" alt="" width="24" height="16" loading="lazy"><span>Български</span></a></li><li><a href="player_guide_el.html" hreflang="el" lang="el"><img src="/assets/flags/el.svg" alt="" width="24" height="16" loading="lazy"><span>Ελληνικά</span></a></li><li><a href="player_guide_ru.html" hreflang="ru" lang="ru"><img src="/assets/flags/ru.svg" alt="" width="24" height="16" loading="lazy"><span>Русский</span></a></li><li><a href="player_guide_uk.html" hreflang="uk" lang="uk"><img src="/assets/flags/uk.svg" alt="" width="24" height="16" loading="lazy"><span>Українська</span></a></li><li><a href="player_guide_zh_hans.html" hreflang="zh-Hans" lang="zh-Hans"><img src="/assets/flags/zh_hans.svg" alt="" width="24" height="16" loading="lazy"><span>简体中文</span></a></li><li><a href="player_guide_zh_hant.html" hreflang="zh-Hant" lang="zh-Hant"><img src="/assets/flags/zh_hant.svg" alt="" width="24" height="16" loading="lazy"><span>繁體中文</span></a></li><li><a href="player_guide_ja.html" hreflang="ja" lang="ja"><img src="/assets/flags/ja.svg" alt="" width="24" height="16" loading="lazy"><span>日本語</span></a></li><li><a href="player_guide_ko.html" hreflang="ko" lang="ko"><img src="/assets/flags/ko.svg" alt="" width="24" height="16" loading="lazy"><span>한국어</span></a></li><li><a href="player_guide_th.html" hreflang="th" lang="th"><img src="/assets/flags/th.svg" alt="" width="24" height="16" loading="lazy"><span>ไทย</span></a></li><li><a href="player_guide_vi.html" hreflang="vi" lang="vi"><img src="/assets/flags/vi.svg" alt="" width="24" height="16" loading="lazy"><span>Tiếng Việt</span></a></li><li><a href="player_guide_id.html" hreflang="id" lang="id" aria-current="page"><img src="/assets/flags/id.svg" alt="" width="24" height="16" loading="lazy"><span>Bahasa Indonesia</span></a></li><li><a href="player_guide_ms.html" hreflang="ms" lang="ms"><img src="/assets/flags/ms.svg" alt="" width="24" height="16" loading="lazy"><span>Bahasa Melayu</span></a></li><li><a href="player_guide_ar.html" hreflang="ar" lang="ar" dir="rtl"><img src="/assets/flags/ar.svg" alt="" width="24" height="16" loading="lazy"><span>العربية</span></a></li></ul></details></div>
   </div>
 </div>
-<main class="wrap narrow doc">
-  <a class="kicker" href="index.html">&larr; Pixel Glitch</a>
-  <h1>Pixel Glitch &middot; PANDUAN</h1>
-  <nav class="guide-nav" aria-label="PANDUAN"><a href="#howto">PANDUAN</a><a href="#agents">AGEN</a><a href="#elites">ELITE</a><a href="#exploits">EXPLOIT</a><a href="#upgrades">UPGRADE</a><a href="#source">SUMBER</a><a href="#achievements">PENCAPAIAN</a><a href="#leaderboards">PAPAN PERINGKAT</a></nav>
-  <section id="howto">
-    <h2>PANDUAN</h2>
-    <div class="topic" id="topic-basics"><h3>Paket dan BIT</h3><p>Klik atau tahan di ruang kosong di dalam sektor, seperti langit atau lubang yang sudah kamu jebol, untuk menembakkan rentetan paket exploit. Mengeklik gedung yang utuh tidak menembakkan apa pun.</p><p>Paket memantul di antara gedung dan merusak setiap sel yang dikenainya.</p><p>Sel yang hancur berubah menjadi glif lalu larut menjadi BIT, mata uang run.</p><p>Paket permanen terus memantul sendiri, jadi kota tetap runtuh meski kamu hanya menonton. Saat agen menghancurkan satu paket, paket baru akan jatuh menggantikannya.</p><p>Saat lapisan dimulai atau waktu lapisan habis, layar dibersihkan dan paket permanenmu jatuh kembali satu per satu.</p></div>
-    <div class="topic" id="topic-bandwidth"><h3>Bandwidth</h3><p>Setiap tembakan memakai satu muatan bandwidth, yang ditunjukkan oleh titik oranye di bilah atas.</p><p>Muatan terisi ulang seiring waktu. Saat habis, klik tidak menembakkan apa pun sampai ada muatan yang kembali.</p><p>Upgrade Bandwidth menambah muatan dan mengisinya ulang lebih cepat.</p></div>
-    <div class="topic" id="topic-upgrades"><h3>Upgrade</h3><p>Belanjakan BIT di tab UPGRADE. Setiap pembelian menaikkan level upgrade dan harga berikutnya.</p><p>Upgrade baru muncul saat kamu mencapai sektor yang lebih dalam.</p><p>Upgrade run direset saat kamu Reboot.</p></div>
-    <div class="topic" id="topic-corruption"><h3>Kerusakan dan sektor</h3><p>Bilah kerusakan menunjukkan seberapa banyak sektor saat ini yang sudah kamu hancurkan.</p><p>Dorong melewati penanda emas untuk menembus sektor dan lanjut ke sektor berikutnya.</p><p>Sektor selanjutnya lebih besar dan dibangun dari material yang lebih keras, tetapi memberi lebih banyak BIT.</p></div>
-    <div class="topic" id="topic-combo"><h3>Kombo</h3><p>Setelah kamu memiliki upgrade Mesin Kombo, meruntuhkan banyak sel secara beruntun dengan cepat membangun pengali kombo untuk pendapatan BIT-mu.</p><p>Pengali memudar saat penghancuran melambat.</p><p>Level Mesin Kombo yang lebih tinggi, pasif Momentum, dan beberapa node pohon skill membuatnya lebih kuat.</p></div>
-    <div class="topic" id="topic-materials"><h3>Material dan armor</h3><p>Gedung terbuat dari berbagai material. Yang lebih keras butuh lebih banyak tembakan dan memberi lebih banyak BIT.</p><p>Material berarmor tak terpengaruh paket lemah: naikkan damage Payload atau beli Penembus Armor untuk menembusnya.</p><p>Generator perisai melindungi gedung di sekitarnya, jadi hancurkan generatornya dulu.</p><ul><li>DINDING ARMOR · rintangan sangat kuat</li><li>DINDING CERMIN · tak bisa hancur, memantulkan paket</li><li>GEDUNG REGENERASI · bagian runtuh kembali sekali</li><li>GENERATOR PERISAI · hancurkan generator dulu</li></ul></div>
-    <div class="topic" id="topic-agents"><h3>Agen</h3><p>Program agen mempertahankan kota. Ada yang menambal sel yang hancur, ada yang memburu atau menghalangi paketmu.</p><p>Tembak agen dengan paket untuk menghancurkannya dan dapatkan hadiah BIT.</p><p>Setiap jenis agen baru diumumkan dengan banner saat pertama kali muncul.</p><p>Penghitung di bilah atas menunjukkan berapa banyak agen yang aktif.</p></div>
-    <div class="topic" id="topic-reboot"><h3>Reboot</h3><p>Setelah kamu masuk cukup dalam, tab SUMBER memungkinkanmu melakukan Reboot.</p><p>Reboot mengakhiri run dan mengembalikanmu ke lapisan pertama: BIT, upgrade run, dan pasif direset, dan penghasilan run berubah menjadi Sumber.</p><p>Sumber, upgrade Sumber, Fragmen, dan pohon skill tetap ada.</p><p>Semakin banyak yang kamu hasilkan selama run, semakin banyak Sumber yang kamu dapat.</p></div>
-    <div class="topic" id="topic-viruses"><h3>Exploit khusus</h3><p>Sektor yang lebih dalam memunculkan exploit khusus di tab UPGRADE.</p><p>Alih-alih memperkuat paket, exploit ini menambah cara baru untuk menyerang: reaksi berantai, paket yang membelah, bom, petir, dan banyak lagi.</p><p>Padukan dengan upgrade paketmu untuk menembus sektor lebih cepat.</p></div>
-    <div class="topic" id="topic-guardian"><h3>Penjaga</h3><p>Menembus sektor terakhir sebuah lapisan memanggil penjaganya, bos dengan skill-nya sendiri.</p><p>Beberapa penjaga memanggil orb perisai: selama orb mengitari penjaga, ia kebal, jadi hancurkan orb-nya dulu.</p><p>Setiap tembakan hanya mengurangi sedikit nyawa penjaga, jadi hujani ia dengan paket tanpa henti.</p><p>Kalahkan penjaga sebelum waktu lapisan habis untuk menyelesaikan lapisan. Setiap penjaga menjatuhkan Fragmen.</p></div>
-    <div class="topic" id="topic-layers"><h3>Lapisan</h3><p>Setiap lapisan adalah kota prosedural baru dengan zona dan warnanya sendiri.</p><p>Menyelesaikan sebuah lapisan melelehkan kota ke lapisan berikutnya yang lebih dalam.</p><p>Lapisan yang lebih dalam memberi lebih banyak BIT, tetapi membawa material yang lebih keras dan agen yang lebih kuat.</p><p>Mulai lapisan kedua, setiap lapisan punya batas waktu.</p><p>Menyelesaikan sebuah lapisan untuk pertama kalinya dalam satu run memberimu satu pilihan pasif.</p></div>
-    <div class="topic" id="topic-deadline"><h3>Waktu lapisan</h3><p>Mulai lapisan kedua, setiap lapisan punya batas waktu. Pengatur waktu di bawah nama lapisan menunjukkan sisa waktu dan berubah merah saat hampir habis.</p><p>Kalahkan penjaga lapisan sebelum waktunya habis. Pengatur waktu berjalan di semua sektor lapisan dan hanya berjalan saat kamu bermain.</p><p>Jika waktu habis, kamu mundur satu lapisan dan harus menyelesaikannya lagi. Kamu tidak pernah mundur lebih dari satu lapisan dari lapisan terdalam run ini; di sana kamu cukup mencoba lagi.</p><p>Kehabisan waktu tidak menghapus BIT, upgrade, dan pasifmu. Kota dibangun ulang dan paketmu jatuh kembali.</p><p>Masa Tenggang di tab SUMBER, pasif Waktu Pinjaman, dan cabang Waktu di pohon skill memberimu lebih banyak waktu.</p></div>
-    <div class="topic" id="topic-passives"><h3>Pasif</h3><p>Pasif terbuka saat kamu menyelesaikan lapisan pertamamu. Setiap lapisan yang kamu selesaikan untuk pertama kalinya dalam satu run memberi satu pilihan pasif.</p><p>Buka tombol pasif di bilah bawah dan pilih satu dari tiga kartu. Pilihan akan menunggumu; game tidak pernah dijeda karenanya.</p><p>Kartu bisa umum, langka, atau legendaris. Sebagian besar pasif bertumpuk; kartu legendaris hanya muncul di lapisan dalam.</p><p>Pasif bertahan sampai Reboot berikutnya. Menyelesaikan lapisan lagi setelah kehabisan waktu tidak memberi pilihan baru.</p><p>Upgrade Sumber Undian Beruntung dan Wawasan Pilihan meningkatkan pilihanmu.</p></div>
-    <div class="topic" id="topic-skilltree"><h3>Pohon skill dan Fragmen</h3><p>Agen kadang menjatuhkan Fragmen ungu, agen elite lebih sering, dan setiap penjaga selalu menjatuhkan beberapa. Fragmen bersifat permanen: Reboot tidak pernah mengambilnya.</p><p>Setelah kamu masuk cukup dalam, tombol pohon skill muncul di bilah bawah.</p><p>Mulai dari inti, habiskan Fragmen untuk node yang terhubung dengan node yang sudah kamu miliki. Enam cabangnya memperkuat kerusakan, BIT, paket, exploit khusus, perburuan agen, dan waktu lapisan.</p><p>Keystone di cincin terluar kuat, tetapi membawa kelemahan yang ditampilkan dengan warna merah.</p><p>Reset mengembalikan semua Fragmen secara gratis. Pohon tetap ada setelah setiap Reboot.</p></div>
-    <div class="topic" id="topic-elites"><h3>Agen elite</h3><p>Lapisan yang lebih dalam mengirim agen elite dengan skill tambahan seperti armor, regenerasi, perisai, atau teleportasi.</p><p>Nama mereka mencantumkan skill-nya. Fokuskan tembakanmu pada mereka sebelum mereka membatalkan hasil kerjamu.</p></div>
-    <div class="topic" id="topic-source"><h3>Sumber</h3><p>Sumber dipakai untuk membeli upgrade permanen di tab SUMBER. Upgrade ini bertahan di setiap Reboot.</p><p>Sumber juga menaikkan pendapatan BIT-mu.</p></div>
-    <div class="topic" id="topic-offline"><h3>Pendapatan offline</h3><p>Kota terus membocorkan BIT selama game ditutup.</p><p>Saat kamu kembali setelah beberapa waktu, sebagian pendapatanmu sudah menunggu.</p></div>
-    <div class="topic" id="topic-controls"><h3>Kontrol</h3><p>Klik kiri atau tahan di ruang kosong untuk menembak.</p><p>Putar roda mouse di atas kota untuk memperbesar dan memperkecil. Saat diperkecil sepenuhnya, kamu melihat seluruh sektor.</p><p>Saat diperbesar, tahan roda mouse dan seret untuk menggeser tampilan.</p><p>Jika tooltip menawarkannya, tahan Shift untuk melihat rumusnya.</p><p>Sebagian besar panel dan tab juga bisa dibuka lewat keyboard. Tekan tombol yang sama sekali lagi untuk menutup panel.</p><p>Esc menutup panel teratas.</p><p>Pintasan diabaikan saat kamu mengetik di kolom teks.</p></div>
-  </section>
-  <section id="agents">
-    <h2>AGEN</h2>
-    <dl class="entries agents">
+<main class="wrap" id="top">
+<div class="guide">
+  <nav class="guide-toc" aria-label="Daftar isi">
+    <p class="toc-label">Daftar isi</p>
+    <ol>
+      <li><a href="#howto"><span class="toc-num">01</span><span>PANDUAN</span></a></li>
+      <li><a href="#agents"><span class="toc-num">02</span><span>AGEN</span></a></li>
+      <li><a href="#elites"><span class="toc-num">03</span><span>ELITE</span></a></li>
+      <li><a href="#exploits"><span class="toc-num">04</span><span>EXPLOIT</span></a></li>
+      <li><a href="#upgrades"><span class="toc-num">05</span><span>UPGRADE</span></a></li>
+      <li><a href="#source"><span class="toc-num">06</span><span>SUMBER &middot; UPGRADE PERMANEN</span></a></li>
+      <li><a href="#achievements"><span class="toc-num">07</span><span>PENCAPAIAN</span></a></li>
+      <li><a href="#leaderboards"><span class="toc-num">08</span><span>PAPAN PERINGKAT</span></a></li>
+    </ol>
+  </nav>
+  <div class="guide-main">
+    <header class="guide-head">
+      <a class="kicker" href="id/" lang="en" translate="no">Pixel Glitch</a>
+      <h1>PANDUAN</h1>
+      
+    </header>
+    <details class="guide-toc-mobile">
+      <summary>Daftar isi</summary>
+      <ol>
+      <li><a href="#howto"><span class="toc-num">01</span><span>PANDUAN</span></a></li>
+      <li><a href="#agents"><span class="toc-num">02</span><span>AGEN</span></a></li>
+      <li><a href="#elites"><span class="toc-num">03</span><span>ELITE</span></a></li>
+      <li><a href="#exploits"><span class="toc-num">04</span><span>EXPLOIT</span></a></li>
+      <li><a href="#upgrades"><span class="toc-num">05</span><span>UPGRADE</span></a></li>
+      <li><a href="#source"><span class="toc-num">06</span><span>SUMBER &middot; UPGRADE PERMANEN</span></a></li>
+      <li><a href="#achievements"><span class="toc-num">07</span><span>PENCAPAIAN</span></a></li>
+      <li><a href="#leaderboards"><span class="toc-num">08</span><span>PAPAN PERINGKAT</span></a></li>
+      </ol>
+    </details>
+    <section class="guide-section" id="howto">
+      <div class="section-head"><span class="section-num">01</span><h2>PANDUAN</h2></div>
+      <div class="topic" id="topic-basics"><h3>Paket dan BIT</h3><p>Klik atau tahan di ruang kosong di dalam sektor, seperti langit atau lubang yang sudah kamu jebol, untuk menembakkan rentetan paket exploit. Mengeklik gedung yang utuh tidak menembakkan apa pun.</p><p>Paket memantul di antara gedung dan merusak setiap sel yang dikenainya.</p><p>Sel yang hancur berubah menjadi glif lalu larut menjadi BIT, mata uang run.</p><p>Paket permanen terus memantul sendiri, jadi kota tetap runtuh meski kamu hanya menonton. Saat agen menghancurkan satu paket, paket baru akan jatuh menggantikannya.</p><p>Saat lapisan dimulai atau waktu lapisan habis, layar dibersihkan dan paket permanenmu jatuh kembali satu per satu.</p></div>
+      <div class="topic" id="topic-bandwidth"><h3>Bandwidth</h3><p>Setiap tembakan memakai satu muatan bandwidth, yang ditunjukkan oleh titik oranye di bilah atas.</p><p>Muatan terisi ulang seiring waktu. Saat habis, klik tidak menembakkan apa pun sampai ada muatan yang kembali.</p><p>Upgrade Bandwidth menambah muatan dan mengisinya ulang lebih cepat.</p></div>
+      <div class="topic" id="topic-upgrades"><h3>Upgrade</h3><p>Belanjakan BIT di tab UPGRADE. Setiap pembelian menaikkan level upgrade dan harga berikutnya.</p><p>Upgrade baru muncul saat kamu mencapai sektor yang lebih dalam.</p><p>Upgrade run direset saat kamu Reboot.</p></div>
+      <div class="topic" id="topic-corruption"><h3>Kerusakan dan sektor</h3><p>Bilah kerusakan menunjukkan seberapa banyak sektor saat ini yang sudah kamu hancurkan.</p><p>Dorong melewati penanda emas untuk menembus sektor dan lanjut ke sektor berikutnya.</p><p>Sektor selanjutnya lebih besar dan dibangun dari material yang lebih keras, tetapi memberi lebih banyak BIT.</p></div>
+      <div class="topic" id="topic-combo"><h3>Kombo</h3><p>Setelah kamu memiliki upgrade Mesin Kombo, meruntuhkan banyak sel secara beruntun dengan cepat membangun pengali kombo untuk pendapatan BIT-mu.</p><p>Pengali memudar saat penghancuran melambat.</p><p>Level Mesin Kombo yang lebih tinggi, pasif Momentum, dan beberapa node pohon skill membuatnya lebih kuat.</p></div>
+      <div class="topic" id="topic-materials"><h3>Material dan armor</h3><p>Gedung terbuat dari berbagai material. Yang lebih keras butuh lebih banyak tembakan dan memberi lebih banyak BIT.</p><p>Material berarmor tak terpengaruh paket lemah: naikkan damage Payload atau beli Penembus Armor untuk menembusnya.</p><p>Generator perisai melindungi gedung di sekitarnya, jadi hancurkan generatornya dulu.</p><ul><li>DINDING ARMOR · rintangan sangat kuat</li><li>DINDING CERMIN · tak bisa hancur, memantulkan paket</li><li>GEDUNG REGENERASI · bagian runtuh kembali sekali</li><li>GENERATOR PERISAI · hancurkan generator dulu</li></ul></div>
+      <div class="topic" id="topic-agents"><h3>Agen</h3><p>Program agen mempertahankan kota. Ada yang menambal sel yang hancur, ada yang memburu atau menghalangi paketmu.</p><p>Tembak agen dengan paket untuk menghancurkannya dan dapatkan hadiah BIT.</p><p>Setiap jenis agen baru diumumkan dengan banner saat pertama kali muncul.</p><p>Penghitung di bilah atas menunjukkan berapa banyak agen yang aktif.</p></div>
+      <div class="topic" id="topic-reboot"><h3>Reboot</h3><p>Setelah kamu masuk cukup dalam, tab SUMBER memungkinkanmu melakukan Reboot.</p><p>Reboot mengakhiri run dan mengembalikanmu ke lapisan pertama: BIT, upgrade run, dan pasif direset, dan penghasilan run berubah menjadi Sumber.</p><p>Sumber, upgrade Sumber, Fragmen, dan pohon skill tetap ada.</p><p>Semakin banyak yang kamu hasilkan selama run, semakin banyak Sumber yang kamu dapat.</p></div>
+      <div class="topic" id="topic-viruses"><h3>Exploit khusus</h3><p>Sektor yang lebih dalam memunculkan exploit khusus di tab UPGRADE.</p><p>Alih-alih memperkuat paket, exploit ini menambah cara baru untuk menyerang: reaksi berantai, paket yang membelah, bom, petir, dan banyak lagi.</p><p>Padukan dengan upgrade paketmu untuk menembus sektor lebih cepat.</p></div>
+      <div class="topic" id="topic-guardian"><h3>Penjaga</h3><p>Menembus sektor terakhir sebuah lapisan memanggil penjaganya, bos dengan skill-nya sendiri.</p><p>Beberapa penjaga memanggil orb perisai: selama orb mengitari penjaga, ia kebal, jadi hancurkan orb-nya dulu.</p><p>Setiap tembakan hanya mengurangi sedikit nyawa penjaga, jadi hujani ia dengan paket tanpa henti.</p><p>Kalahkan penjaga sebelum waktu lapisan habis untuk menyelesaikan lapisan. Setiap penjaga menjatuhkan Fragmen.</p></div>
+      <div class="topic" id="topic-layers"><h3>Lapisan</h3><p>Setiap lapisan adalah kota prosedural baru dengan zona dan warnanya sendiri.</p><p>Menyelesaikan sebuah lapisan melelehkan kota ke lapisan berikutnya yang lebih dalam.</p><p>Lapisan yang lebih dalam memberi lebih banyak BIT, tetapi membawa material yang lebih keras dan agen yang lebih kuat.</p><p>Mulai lapisan kedua, setiap lapisan punya batas waktu.</p><p>Menyelesaikan sebuah lapisan untuk pertama kalinya dalam satu run memberimu satu pilihan pasif.</p></div>
+      <div class="topic" id="topic-deadline"><h3>Waktu lapisan</h3><p>Mulai lapisan kedua, setiap lapisan punya batas waktu. Pengatur waktu di bawah nama lapisan menunjukkan sisa waktu dan berubah merah saat hampir habis.</p><p>Kalahkan penjaga lapisan sebelum waktunya habis. Pengatur waktu berjalan di semua sektor lapisan dan hanya berjalan saat kamu bermain.</p><p>Jika waktu habis, kamu mundur satu lapisan dan harus menyelesaikannya lagi. Kamu tidak pernah mundur lebih dari satu lapisan dari lapisan terdalam run ini; di sana kamu cukup mencoba lagi.</p><p>Kehabisan waktu tidak menghapus BIT, upgrade, dan pasifmu. Kota dibangun ulang dan paketmu jatuh kembali.</p><p>Masa Tenggang di tab SUMBER, pasif Waktu Pinjaman, dan cabang Waktu di pohon skill memberimu lebih banyak waktu.</p></div>
+      <div class="topic" id="topic-passives"><h3>Pasif</h3><p>Pasif terbuka saat kamu menyelesaikan lapisan pertamamu. Setiap lapisan yang kamu selesaikan untuk pertama kalinya dalam satu run memberi satu pilihan pasif.</p><p>Buka tombol pasif di bilah bawah dan pilih satu dari tiga kartu. Pilihan akan menunggumu; game tidak pernah dijeda karenanya.</p><p>Kartu bisa umum, langka, atau legendaris. Sebagian besar pasif bertumpuk; kartu legendaris hanya muncul di lapisan dalam.</p><p>Pasif bertahan sampai Reboot berikutnya. Menyelesaikan lapisan lagi setelah kehabisan waktu tidak memberi pilihan baru.</p><p>Upgrade Sumber Undian Beruntung dan Wawasan Pilihan meningkatkan pilihanmu.</p></div>
+      <div class="topic" id="topic-skilltree"><h3>Pohon skill dan Fragmen</h3><p>Agen kadang menjatuhkan Fragmen ungu, agen elite lebih sering, dan setiap penjaga selalu menjatuhkan beberapa. Fragmen bersifat permanen: Reboot tidak pernah mengambilnya.</p><p>Setelah kamu masuk cukup dalam, tombol pohon skill muncul di bilah bawah.</p><p>Mulai dari inti, habiskan Fragmen untuk node yang terhubung dengan node yang sudah kamu miliki. Enam cabangnya memperkuat kerusakan, BIT, paket, exploit khusus, perburuan agen, dan waktu lapisan.</p><p>Keystone di cincin terluar kuat, tetapi membawa kelemahan yang ditampilkan dengan warna merah.</p><p>Reset mengembalikan semua Fragmen secara gratis. Pohon tetap ada setelah setiap Reboot.</p></div>
+      <div class="topic" id="topic-elites"><h3>Agen elite</h3><p>Lapisan yang lebih dalam mengirim agen elite dengan skill tambahan seperti armor, regenerasi, perisai, atau teleportasi.</p><p>Nama mereka mencantumkan skill-nya. Fokuskan tembakanmu pada mereka sebelum mereka membatalkan hasil kerjamu.</p></div>
+      <div class="topic" id="topic-source"><h3>Sumber</h3><p>Sumber dipakai untuk membeli upgrade permanen di tab SUMBER. Upgrade ini bertahan di setiap Reboot.</p><p>Sumber juga menaikkan pendapatan BIT-mu.</p></div>
+      <div class="topic" id="topic-offline"><h3>Pendapatan offline</h3><p>Kota terus membocorkan BIT selama game ditutup.</p><p>Saat kamu kembali setelah beberapa waktu, sebagian pendapatanmu sudah menunggu.</p></div>
+      <div class="topic" id="topic-controls"><h3>Kontrol</h3><p>Klik kiri atau tahan di ruang kosong untuk menembak.</p><p>Putar roda mouse di atas kota untuk memperbesar dan memperkecil. Saat diperkecil sepenuhnya, kamu melihat seluruh sektor.</p><p>Saat diperbesar, tahan roda mouse dan seret untuk menggeser tampilan.</p><p>Jika tooltip menawarkannya, tahan Shift untuk melihat rumusnya.</p><p>Sebagian besar panel dan tab juga bisa dibuka lewat keyboard. Tekan tombol yang sama sekali lagi untuk menutup panel.</p><p>Esc menutup panel teratas.</p><p>Pintasan diabaikan saat kamu mengetik di kolom teks.</p></div>
+    </section>
+    <section class="guide-section" id="agents">
+      <div class="section-head"><span class="section-num">02</span><h2>AGEN</h2></div>
+      <dl class="entries agents">
       <dt>SENTINEL</dt><dd>menambal kerusakan, menghapus paket dengan sinar</dd>
       <dt>HUNTER</dt><dd>mengejar dan memakan paketmu</dd>
       <dt>FIREWALL</dt><dd>membangun dinding di ruang kosong, blokir injeksi</dd>
@@ -508,10 +132,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>DRONE</dt><dd>drone pemburu paket yang diluncurkan Carrier</dd>
       <dt>ORB PERISAI</dt><dd>mengitari penjaga; penjaga kebal selama orb masih hidup</dd>
     </dl>
-  </section>
-  <section id="elites">
-    <h2>ELITE</h2>
-    <dl class="entries agents">
+    </section>
+    <section class="guide-section" id="elites">
+      <div class="section-head"><span class="section-num">03</span><h2>ELITE</h2></div>
+      <dl class="entries agents">
       <dt>BERARMOR</dt><dd>menyerap 65% damage</dd>
       <dt>REGENERASI</dt><dd>memperbaiki diri</dd>
       <dt>MEMBELAH</dt><dd>terbelah dua saat mati</dd>
@@ -521,10 +145,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>EKSPLOSIF</dt><dd>saat mati meledakkan paket di dekatnya</dd>
       <dt>BERKEDIP</dt><dd>teleportasi</dd>
     </dl>
-  </section>
-  <section id="exploits">
-    <h2>EXPLOIT</h2>
-    <dl class="entries ">
+    </section>
+    <section class="guide-section" id="exploits">
+      <div class="section-head"><span class="section-num">04</span><h2>EXPLOIT</h2></div>
+      <dl class="entries ">
       <dt>Paket</dt><dd>Paket exploit dasarmu. Memantul selamanya dan merusak setiap piksel yang ditabraknya.</dd>
       <dt>Injeksi</dt><dd>Klik ruang kosong untuk menembakkan rentetan paket. Paket hanya hidup untuk jumlah pantulan terbatas.</dd>
       <dt>Backdoor</dt><dd>Peluncur tersembunyi yang menembakkan rentetan sendiri.</dd>
@@ -538,10 +162,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>Menara Daemon</dt><dd>Menara tembak di puncak sektor yang menembaki agen.</dd>
       <dt>Lubang Hitam</dt><dd>Lubang hitam yang merobek kota dan menelan piksel di sekitarnya.</dd>
     </dl>
-  </section>
-  <section id="upgrades">
-    <h2>UPGRADE</h2>
-    <dl class="entries ">
+    </section>
+    <section class="guide-section" id="upgrades">
+      <div class="section-head"><span class="section-num">05</span><h2>UPGRADE</h2></div>
+      <dl class="entries ">
       <dt>Paket</dt><dd>+1 paket exploit pantul permanen</dd>
       <dt>Bandwidth</dt><dd>Muatan injeksi +2, isi ulang +30%</dd>
       <dt>Injeksi</dt><dd>Tembakan klik +1 paket</dd>
@@ -568,10 +192,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>Menara Daemon</dt><dd>+1 menara, menembak agen otomatis</dd>
       <dt>Lubang Hitam</dt><dd>Singularitas yang menarik paket dan menelan gedung</dd>
     </dl>
-  </section>
-  <section id="source">
-    <h2>SUMBER &middot; UPGRADE PERMANEN</h2>
-    <dl class="entries source">
+    </section>
+    <section class="guide-section" id="source">
+      <div class="section-head"><span class="section-num">06</span><h2>SUMBER &middot; UPGRADE PERMANEN</h2></div>
+      <dl class="entries source">
       <dt>Cache Awal</dt><dd>+2 paket permanen setiap run</dd>
       <dt>Dana Awal</dt><dd>BIT awal setelah reboot (150 · 600 · 2.4K…)</dd>
       <dt>Clock Speed</dt><dd>Kecepatan paket +8%</dd>
@@ -584,10 +208,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>Undian Beruntung</dt><dd>Peluang pasif langka +15%, legendaris +25%</dd>
       <dt>Wawasan Pilihan</dt><dd>Pilihan pasif menawarkan 4 kartu</dd>
     </dl>
-  </section>
-  <section id="achievements">
-    <h2>PENCAPAIAN</h2>
-    <div class="achievements">
+    </section>
+    <section class="guide-section" id="achievements">
+      <div class="section-head"><span class="section-num">07</span><h2>PENCAPAIAN</h2></div>
+      <div class="achievements">
       <div class="achievement"><img src="assets/achievements/ACH_FIRST_BREACH.png" alt="" width="48" height="48" loading="lazy"><div><strong>Pembobolan Pertama</strong><span>Injeksikan exploit pertamamu.</span></div></div>
       <div class="achievement"><img src="assets/achievements/ACH_FIRST_SECTOR.png" alt="" width="48" height="48" loading="lazy"><div><strong>Sektor Jatuh</strong><span>Bersihkan sektor pertamamu.</span></div></div>
       <div class="achievement"><img src="assets/achievements/ACH_SECTORS_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>Kota Runtuh</strong><span>Bersihkan 100 sektor.</span></div></div>
@@ -623,17 +247,18 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <div class="achievement"><img src="assets/achievements/ACH_PLAY_1H.png" alt="" width="48" height="48" loading="lazy"><div><strong>Sudah Login</strong><span>Main selama 1 jam.</span></div></div>
       <div class="achievement"><img src="assets/achievements/ACH_PLAY_10H.png" alt="" width="48" height="48" loading="lazy"><div><strong>Proses Latar</strong><span>Main selama 10 jam.</span></div></div>
     </div>
-  </section>
-  <section id="leaderboards">
-    <h2>PAPAN PERINGKAT</h2>
-    <ul class="boards"><li>Waktu Tamat</li><li>Penjaga Dikalahkan</li><li>Agen Dihancurkan</li></ul>
-  </section>
-  <p class="sources" lang="en" dir="ltr">Bahasa: <a href="player_guide_en.html" hreflang="en">English</a> <a href="player_guide_tr.html" hreflang="tr">Türkçe</a> <a href="player_guide_fr.html" hreflang="fr">Français</a> <a href="player_guide_it.html" hreflang="it">Italiano</a> <a href="player_guide_de.html" hreflang="de">Deutsch</a> <a href="player_guide_es.html" hreflang="es">Español</a> <a href="player_guide_es_la.html" hreflang="es-419">Español (Latinoamérica)</a> <a href="player_guide_pt.html" hreflang="pt-PT">Português</a> <a href="player_guide_pt_br.html" hreflang="pt-BR">Português (Brasil)</a> <a href="player_guide_nl.html" hreflang="nl">Nederlands</a> <a href="player_guide_da.html" hreflang="da">Dansk</a> <a href="player_guide_no.html" hreflang="nb">Norsk</a> <a href="player_guide_sv.html" hreflang="sv">Svenska</a> <a href="player_guide_fi.html" hreflang="fi">Suomi</a> <a href="player_guide_pl.html" hreflang="pl">Polski</a> <a href="player_guide_cs.html" hreflang="cs">Čeština</a> <a href="player_guide_hu.html" hreflang="hu">Magyar</a> <a href="player_guide_ro.html" hreflang="ro">Română</a> <a href="player_guide_bg.html" hreflang="bg">Български</a> <a href="player_guide_el.html" hreflang="el">Ελληνικά</a> <a href="player_guide_ru.html" hreflang="ru">Русский</a> <a href="player_guide_uk.html" hreflang="uk">Українська</a> <a href="player_guide_zh_hans.html" hreflang="zh-Hans">简体中文</a> <a href="player_guide_zh_hant.html" hreflang="zh-Hant">繁體中文</a> <a href="player_guide_ja.html" hreflang="ja">日本語</a> <a href="player_guide_ko.html" hreflang="ko">한국어</a> <a href="player_guide_th.html" hreflang="th">ไทย</a> <a href="player_guide_vi.html" hreflang="vi">Tiếng Việt</a> <a href="player_guide_ms.html" hreflang="ms">Bahasa Melayu</a> <a href="player_guide_ar.html" hreflang="ar">العربية</a></p>
+    </section>
+    <section class="guide-section" id="leaderboards">
+      <div class="section-head"><span class="section-num">08</span><h2>PAPAN PERINGKAT</h2></div>
+      <ul class="boards"><li>Waktu Tamat</li><li>Penjaga Dikalahkan</li><li>Agen Dihancurkan</li></ul>
+    </section>
+  </div>
+</div>
 </main>
 <div class="wrap">
   <footer class="site">
-    <span>&copy; 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> &middot; <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
-    <span><a href="privacy-policy.html">Kebijakan Privasi</a> &middot; <a href="terms-of-service.html">Ketentuan Layanan</a></span>
+    <span>© 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> · <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
+    <span><a href="privacy-policy.html" hreflang="en">Kebijakan Privasi</a> · <a href="terms-of-service.html" hreflang="en">Ketentuan Layanan</a></span>
   </footer>
 </div>
 </body>

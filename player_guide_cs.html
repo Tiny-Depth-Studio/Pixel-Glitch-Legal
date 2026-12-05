@@ -2,18 +2,16 @@
 <html lang="cs">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark light">
 <title>Pixel Glitch - PŘÍRUČKA</title>
-<meta name="description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta name="description" content="Pal exploitové pakety do dokonalého pixelového města a sleduj, jak se rozpouští v kód. Agentní programy záplatují škody, loví tvé pakety a vrací úder. Vylepšuj exploity, rozbij strážce každé vrstvy a pronikni 100 vrstev do hloubky.">
 <meta property="og:title" content="Pixel Glitch - PŘÍRUČKA">
-<meta property="og:description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta property="og:description" content="Pal exploitové pakety do dokonalého pixelového města a sleduj, jak se rozpouští v kód. Agentní programy záplatují škody, loví tvé pakety a vrací úder. Vylepšuj exploity, rozbij strážce každé vrstvy a pronikni 100 vrstev do hloubky.">
 <meta property="og:image" content="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/assets/header.jpg">
-<meta property="og:type" content="website">
-<link rel="icon" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_cs.html">
 <link rel="alternate" hreflang="en" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_en.html">
 <link rel="alternate" hreflang="tr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_tr.html">
 <link rel="alternate" hreflang="fr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_fr.html">
@@ -45,450 +43,76 @@
 <link rel="alternate" hreflang="id" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_id.html">
 <link rel="alternate" hreflang="ms" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ms.html">
 <link rel="alternate" hreflang="ar" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ar.html">
-<style>
-  :root {
-    --font: "Segoe UI Variable Text", "Segoe UI", ui-sans-serif, system-ui, -apple-system, Inter, Roboto,
-            "Helvetica Neue", Arial, sans-serif;
-    --font-display: "Segoe UI Variable Display", "Segoe UI", ui-sans-serif, system-ui, -apple-system, Inter, Roboto,
-                    "Helvetica Neue", Arial, sans-serif;
-    --font-mono: "Cascadia Mono", "SF Mono", "JetBrains Mono", Menlo, Consolas, ui-monospace, monospace;
-    --radius: 14px;
-    --radius-sm: 12px;
-    --radius-btn: 10px;
-    --radius-chip: 999px;
-    --wrap: 1120px;
-  }
-
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: var(--font);
-    font-size: 17px;
-    line-height: 1.6;
-    text-align: center;
-    -webkit-font-smoothing: antialiased;
-  }
-  img { max-width: 100%; height: auto; display: block; }
-  a { color: var(--link, var(--accent-strong)); text-decoration: none; }
-  a:hover { color: var(--link-hover, var(--accent)); }
-  a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
-  h1, h2, h3 {
-    margin: 0;
-    font-family: var(--font-display);
-    font-weight: 700;
-    line-height: 1.15;
-    letter-spacing: -0.02em;
-    text-wrap: balance;
-  }
-
-  .wrap {
-    width: min(var(--wrap), 100%);
-    margin: 0 auto;
-    padding: 0 clamp(1.1rem, 5vw, 2.6rem);
-  }
-  .narrow { --wrap: 820px; }
-
-  /* ---------- top bar ---------- */
-  .topbar {
-    position: sticky;
-    top: 0;
-    z-index: 30;
-    background: color-mix(in srgb, var(--bg) 85%, transparent);
-    border-bottom: 1px solid var(--line);
-    backdrop-filter: blur(14px) saturate(140%);
-  }
-  .topbar-inner {
-    width: min(var(--wrap), 100%);
-    min-height: 3.6rem;
-    margin: 0 auto;
-    padding: 0.6rem clamp(1.1rem, 5vw, 2.6rem);
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    align-items: center;
-    gap: 1rem;
-  }
-  .topbar-brand {
-    justify-self: start;
-    display: inline-flex;
-    align-items: center;
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: 0.98rem;
-    color: var(--text);
-  }
-  .topbar-brand:hover { color: var(--text); }
-  .topbar-brand img { width: 28px; height: 28px; margin-inline-end: 0.55rem; }
-  .topbar-nav { display: flex; gap: 1.4rem; font-size: 0.9rem; font-weight: 500; }
-  .topbar-nav a { color: var(--text-dim); }
-  .topbar-nav a:hover { color: var(--text); }
-  .topbar-cta { justify-self: end; }
-
-  /* ---------- buttons ---------- */
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    font-family: inherit;
-    font-size: 0.95rem;
-    font-weight: 600;
-    line-height: 1.3;
-    padding: 0.7rem 1.4rem;
-    border-radius: var(--radius-btn);
-    border: 1px solid transparent;
-    background: var(--accent);
-    color: var(--on-accent);
-    transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
-  }
-  .btn:hover { color: var(--on-accent); transform: translateY(-1px); }
-  .btn.sm { padding: 0.45rem 1rem; font-size: 0.86rem; }
-  .btn.ghost { background: var(--card); color: var(--text); border-color: var(--line-strong); box-shadow: none; }
-  .btn.ghost:hover { background: var(--card-hover); color: var(--text); }
-  .btn.soon, .btn.soon:hover {
-    cursor: default;
-    transform: none;
-    background: var(--card);
-    color: var(--text-dim);
-    border: 1px dashed var(--line-strong);
-    box-shadow: none;
-  }
-
-  /* ---------- hero ---------- */
-  .hero {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    padding: clamp(4rem, 11vw, 7rem) 0 clamp(3rem, 8vw, 5rem);
-  }
-  .hero-bg {
-    position: absolute;
-    inset: 0;
-    z-index: -2;
-    background-size: cover;
-    background-position: center;
-  }
-  .kicker {
-    display: inline-block;
-    font-size: 0.74rem;
-    font-weight: 600;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 1rem;
-  }
-  .hero h1 { font-size: clamp(2.6rem, 8vw, 4.6rem); line-height: 1.04; margin-bottom: 1rem; }
-  .lede {
-    color: var(--text-dim);
-    font-size: clamp(1.02rem, 2.3vw, 1.2rem);
-    max-width: 58ch;
-    margin: 0 auto 1.8rem;
-  }
-  .hero-actions {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-bottom: 1.7rem;
-  }
-  .chips { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.4rem; }
-  .chip {
-    font-size: 0.77rem;
-    font-weight: 500;
-    padding: 0.27rem 0.72rem;
-    border-radius: var(--radius-chip);
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: var(--text-dim);
-  }
-  .chip.hot { color: var(--accent-strong); border-color: var(--line-strong); }
-  .hero-art {
-    display: block;
-    width: min(760px, 100%);
-    margin: clamp(2.2rem, 6vw, 3.4rem) auto 0;
-    border-radius: var(--radius);
-    overflow: hidden;
-    border: 1px solid var(--line-strong);
-  }
-
-  /* ---------- sections ---------- */
-  section.block { padding: clamp(3rem, 8vw, 5rem) 0; }
-  section.block + section.block { border-top: 1px solid var(--line); }
-  .block-head { margin-bottom: clamp(1.6rem, 4vw, 2.4rem); }
-  .block-head .kicker { margin-bottom: 0.6rem; }
-  .block-head h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); }
-  .block-dek { color: var(--text-dim); font-size: 1rem; max-width: 58ch; margin: 0.7rem auto 0; }
-  .block-more { margin-top: clamp(1.6rem, 4vw, 2.2rem); }
-
-  /* ---------- cards ---------- */
-  .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 1rem; }
-  .card {
-    display: flex;
-    flex-direction: column;
-    gap: 0.6rem;
-    text-align: left;
-    padding: 1.4rem 1.5rem;
-    border-radius: var(--radius);
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: inherit;
-    transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
-  }
-  a.card:hover, .card.lift:hover {
-    color: inherit;
-    transform: translateY(-3px);
-    background: var(--card-hover);
-    border-color: var(--line-strong);
-  }
-  .card h3 { font-size: 1.06rem; line-height: 1.32; }
-  .card p { margin: 0; font-size: 0.93rem; color: var(--text-dim); }
-  .card-meta { display: flex; gap: 0.55rem; flex-wrap: wrap; font-size: 0.75rem; color: var(--text-faint); }
-  .card .more { margin-top: auto; font-size: 0.86rem; font-weight: 600; color: var(--link, var(--accent-strong)); }
-
-  /* ---------- media ---------- */
-  .media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(248px, 100%), 1fr)); gap: 0.85rem; }
-  .shot {
-    position: relative;
-    display: block;
-    border-radius: var(--radius-sm);
-    overflow: hidden;
-    border: 1px solid var(--line);
-    background: var(--bg-soft);
-    transition: transform 0.18s ease, border-color 0.18s ease;
-  }
-  .shot:hover { transform: translateY(-3px); border-color: var(--line-strong); }
-  .shot img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform 0.35s ease; }
-  .shot:hover img { transform: scale(1.04); }
-  .shot.trailer { grid-column: span 2; }
-  .shot.trailer::after {
-    content: "\25B6";
-    position: absolute;
-    inset: 0;
-    display: grid;
-    place-items: center;
-    font-size: 2.2rem;
-    color: #ffffff;
-    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.6);
-    background: linear-gradient(180deg, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.4));
-  }
-
-  /* ---------- languages ---------- */
-  .lang-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 0.7rem; }
-  .lang-card {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    text-align: left;
-    padding: 0.85rem 1rem;
-    border-radius: var(--radius-sm);
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: var(--text);
-    transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease;
-  }
-  .lang-card:hover { color: var(--text); transform: translateY(-2px); background: var(--card-hover); border-color: var(--line-strong); }
-
-  /* ---------- legal row + footer ---------- */
-  .legal-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.7rem; }
-  footer.site {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.45rem;
-    padding: 2.4rem 0 3.4rem;
-    border-top: 1px solid var(--line);
-    color: var(--text-faint);
-    font-size: 0.86rem;
-  }
-  footer.site a { color: var(--text-dim); }
-  footer.site a:hover { color: var(--text); }
-
-  /* ---------- long text pages ---------- */
-  .doc { text-align: start; padding: clamp(2rem, 5vw, 3.5rem) 0 2rem; }
-
-  @media (max-width: 860px) {
-    .topbar-inner { grid-template-columns: 1fr auto; }
-    .topbar-nav { display: none; }
-    .shot.trailer { grid-column: span 1; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .btn, .card, .shot, .shot img, .lang-card { transition: none; }
-  }
-
-:root {
-  --bg: #050b08;
-  --bg-soft: #0a140f;
-  --card: #0c1912;
-  --card-hover: #102117;
-  --text: #d8f5e2;
-  --text-dim: #8fb89d;
-  --text-faint: #5d7f69;
-  --accent: #3dff7a;
-  --accent-strong: #7dffa6;
-  --on-accent: #04110a;
-  --agent: #ff4d6d;
-  --amber: #ffb347;
-  --line: #12261a;
-  --line-strong: #1c3a28;
-  --font-display: var(--font-mono);
-  --radius: 6px;
-  --radius-sm: 4px;
-  --radius-btn: 4px;
-  --radius-chip: 3px;
-}
-@media (prefers-color-scheme: light) {
-  :root {
-    --bg: #eef5f0;
-    --bg-soft: #e2ece5;
-    --card: #f6fbf8;
-    --card-hover: #ffffff;
-    --text: #0f2418;
-    --text-dim: #3f5d4a;
-    --text-faint: #6b8574;
-    --accent: #0e8a3c;
-    --accent-strong: #0a6b2e;
-    --on-accent: #ffffff;
-    --agent: #c4243f;
-    --amber: #a85d00;
-    --line: #d6e4da;
-    --line-strong: #c3d6c9;
-  }
-}
-::selection { background: var(--accent); color: var(--on-accent); }
-h1, h2, h3 { letter-spacing: 0.01em; }
-.kicker { font-family: var(--font-mono); }
-
-.topbar-brand { letter-spacing: 0.06em; }
-.topbar-brand span { color: var(--accent); }
-
-.btn {
-  font-family: var(--font-mono); font-weight: 700; letter-spacing: 0.04em;
-  box-shadow: 0 0 24px color-mix(in srgb, var(--accent) 28%, transparent);
-}
-.btn:hover { background: var(--accent-strong); }
-.btn.ghost { background: transparent; color: var(--accent-strong); border-color: var(--line-strong); }
-.btn.ghost:hover { background: transparent; color: var(--accent-strong); border-color: var(--accent); }
-
-.hero::after {
-  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background:
-    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.18) 0 1px, transparent 1px 3px),
-    linear-gradient(180deg, transparent 40%, var(--bg) 100%);
-}
-.hero-bg { opacity: 0.38; filter: saturate(1.1); }
-.hero-logo { width: min(560px, 90%); margin: 0 auto; image-rendering: pixelated; }
-.hero h1.title { color: var(--accent); }
-.lede { color: var(--text); }
-.chip { font-family: var(--font-mono); letter-spacing: 0.05em; }
-.chip.hot { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--line-strong)); }
-
-.card.feature h3 { color: var(--accent-strong); }
-.card.feature.agent h3 { color: var(--agent); }
-.card.feature.amber h3 { color: var(--amber); }
-.shot { background: #000; }
-.lang-card:hover { border-color: var(--accent); }
-.lang-code {
-  font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; color: var(--on-accent); background: var(--accent);
-  padding: 0.15rem 0.35rem; border-radius: 2px; min-width: 3.2rem; text-align: center; text-transform: uppercase;
-}
-
-.doc a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--accent-strong) 40%, transparent); }
-.doc a:hover { text-decoration-color: var(--accent-strong); }
-.doc a.kicker, .doc .guide-nav a { text-decoration: none; }
-.doc h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); margin: 0 0 0.4rem; color: var(--accent); }
-.doc h2 { font-size: clamp(1.3rem, 3vw, 1.6rem); margin: 0 0 0.6rem; }
-.doc h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
-.doc .updated { font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-faint); margin: 0 0 2rem; }
-.doc .intro {
-  color: var(--text-dim); padding: 1rem 1.2rem; background: var(--card);
-  border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; margin: 0 0 2.4rem;
-}
-.doc section { margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
-.doc section:last-of-type { border-bottom: none; }
-.doc section h2 { font-size: 1.35rem; display: flex; gap: 0.7rem; align-items: baseline; color: var(--text); margin-bottom: 1.2rem; }
-.doc h2 .num { color: var(--accent); font-size: 0.85rem; font-weight: 400; }
-.doc p { margin: 0 0 0.9rem; }
-.doc ul { margin: 0.5rem 0 0.9rem; padding-left: 1.3rem; }
-.doc li { margin-bottom: 0.45rem; }
-.doc strong { color: var(--accent-strong); font-weight: 600; }
-.contact {
-  background: var(--card); border: 1px solid var(--line-strong); border-radius: 6px; padding: 1rem 1.2rem;
-  font-family: var(--font-mono);
-}
-
-.guide-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 2.4rem; }
-.guide-nav a {
-  font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.05em;
-  padding: 0.3rem 0.7rem; border: 1px solid var(--line-strong); border-radius: 3px; color: var(--text-dim);
-}
-.guide-nav a:hover { color: var(--accent-strong); border-color: var(--accent); }
-.topic { margin-bottom: 1.6rem; }
-.topic h3 { color: var(--accent-strong); font-size: 1.1rem; }
-.topic p { margin: 0 0 0.5rem; }
-dl.entries { display: grid; grid-template-columns: minmax(150px, max-content) 1fr; gap: 0.55rem 1.4rem; margin: 0; }
-dl.entries dt { font-family: var(--font-mono); font-weight: 700; color: var(--accent-strong); }
-dl.entries.agents dt { color: var(--agent); }
-dl.entries.source dt { color: var(--amber); }
-dl.entries dd { margin: 0; color: var(--text-dim); }
-.achievements { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 0.6rem; }
-.achievement {
-  display: flex; gap: 0.8rem; align-items: center; padding: 0.6rem 0.8rem;
-  background: var(--card); border: 1px solid var(--line); border-radius: 4px;
-}
-.achievement img { width: 48px; height: 48px; image-rendering: pixelated; border-radius: 3px; flex: none; }
-.achievement strong { display: block; font-family: var(--font-mono); font-size: 0.92rem; color: var(--text); }
-.achievement span { color: var(--text-dim); font-size: 0.88rem; }
-.boards { margin: 0; padding-left: 1.2rem; }
-.sources { color: var(--text-faint); font-size: 0.85rem; margin-top: 2.4rem; }
-
-[dir="rtl"] .doc .intro { border-left: none; border-right: 3px solid var(--accent); border-radius: 6px 0 0 6px; }
-[dir="rtl"] .doc ul, [dir="rtl"] .boards { padding-left: 0; padding-right: 1.3rem; }
-
-@media (max-width: 640px) {
-  dl.entries { grid-template-columns: 1fr; gap: 0.1rem; }
-  dl.entries dd { margin-bottom: 0.7rem; }
-}
-</style>
+<link rel="alternate" hreflang="x-default" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_en.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="topbar">
   <div class="topbar-inner">
-    <a class="topbar-brand" href="index.html">PIXEL<span>_</span>GLITCH</a>
-    <nav class="topbar-nav" aria-label="Sections"><a href="index.html">Home</a></nav>
-    <a class="btn sm topbar-cta" href="https://store.steampowered.com/app/5792760/">Wishlist</a>
+    <a class="topbar-brand" href="cs/"><span lang="en" translate="no">Pixel Glitch</span></a>
+    <nav class="topbar-nav" aria-label="Pixel Glitch"><a href="cs/">Úvod</a><a href="cs/#guide">Průvodce</a><a href="cs/#legal">Právní informace</a></nav>
+    <div class="topbar-end"><span class="btn sm soon topbar-cta" aria-disabled="true">Již brzy</span><details class="lang-menu"><summary aria-label="Jazyk: Čeština"><img src="/assets/flags/cs.svg" alt="" width="24" height="16"><span>CS</span></summary><ul class="lang-list"><li><a href="player_guide_en.html" hreflang="en" lang="en"><img src="/assets/flags/en.svg" alt="" width="24" height="16" loading="lazy"><span>English</span></a></li><li><a href="player_guide_tr.html" hreflang="tr" lang="tr"><img src="/assets/flags/tr.svg" alt="" width="24" height="16" loading="lazy"><span>Türkçe</span></a></li><li><a href="player_guide_fr.html" hreflang="fr" lang="fr"><img src="/assets/flags/fr.svg" alt="" width="24" height="16" loading="lazy"><span>Français</span></a></li><li><a href="player_guide_it.html" hreflang="it" lang="it"><img src="/assets/flags/it.svg" alt="" width="24" height="16" loading="lazy"><span>Italiano</span></a></li><li><a href="player_guide_de.html" hreflang="de" lang="de"><img src="/assets/flags/de.svg" alt="" width="24" height="16" loading="lazy"><span>Deutsch</span></a></li><li><a href="player_guide_es.html" hreflang="es" lang="es"><img src="/assets/flags/es.svg" alt="" width="24" height="16" loading="lazy"><span>Español (España)</span></a></li><li><a href="player_guide_es_la.html" hreflang="es-419" lang="es-419"><img src="/assets/flags/es_la.svg" alt="" width="24" height="16" loading="lazy"><span>Español (Latinoamérica)</span></a></li><li><a href="player_guide_pt.html" hreflang="pt-PT" lang="pt-PT"><img src="/assets/flags/pt.svg" alt="" width="24" height="16" loading="lazy"><span>Português (Portugal)</span></a></li><li><a href="player_guide_pt_br.html" hreflang="pt-BR" lang="pt-BR"><img src="/assets/flags/pt_br.svg" alt="" width="24" height="16" loading="lazy"><span>Português (Brasil)</span></a></li><li><a href="player_guide_nl.html" hreflang="nl" lang="nl"><img src="/assets/flags/nl.svg" alt="" width="24" height="16" loading="lazy"><span>Nederlands</span></a></li><li><a href="player_guide_da.html" hreflang="da" lang="da"><img src="/assets/flags/da.svg" alt="" width="24" height="16" loading="lazy"><span>Dansk</span></a></li><li><a href="player_guide_no.html" hreflang="nb" lang="nb"><img src="/assets/flags/no.svg" alt="" width="24" height="16" loading="lazy"><span>Norsk</span></a></li><li><a href="player_guide_sv.html" hreflang="sv" lang="sv"><img src="/assets/flags/sv.svg" alt="" width="24" height="16" loading="lazy"><span>Svenska</span></a></li><li><a href="player_guide_fi.html" hreflang="fi" lang="fi"><img src="/assets/flags/fi.svg" alt="" width="24" height="16" loading="lazy"><span>Suomi</span></a></li><li><a href="player_guide_pl.html" hreflang="pl" lang="pl"><img src="/assets/flags/pl.svg" alt="" width="24" height="16" loading="lazy"><span>Polski</span></a></li><li><a href="player_guide_cs.html" hreflang="cs" lang="cs" aria-current="page"><img src="/assets/flags/cs.svg" alt="" width="24" height="16" loading="lazy"><span>Čeština</span></a></li><li><a href="player_guide_hu.html" hreflang="hu" lang="hu"><img src="/assets/flags/hu.svg" alt="" width="24" height="16" loading="lazy"><span>Magyar</span></a></li><li><a href="player_guide_ro.html" hreflang="ro" lang="ro"><img src="/assets/flags/ro.svg" alt="" width="24" height="16" loading="lazy"><span>Română</span></a></li><li><a href="player_guide_bg.html" hreflang="bg" lang="bg"><img src="/assets/flags/bg.svg" alt="" width="24" height="16" loading="lazy"><span>Български</span></a></li><li><a href="player_guide_el.html" hreflang="el" lang="el"><img src="/assets/flags/el.svg" alt="" width="24" height="16" loading="lazy"><span>Ελληνικά</span></a></li><li><a href="player_guide_ru.html" hreflang="ru" lang="ru"><img src="/assets/flags/ru.svg" alt="" width="24" height="16" loading="lazy"><span>Русский</span></a></li><li><a href="player_guide_uk.html" hreflang="uk" lang="uk"><img src="/assets/flags/uk.svg" alt="" width="24" height="16" loading="lazy"><span>Українська</span></a></li><li><a href="player_guide_zh_hans.html" hreflang="zh-Hans" lang="zh-Hans"><img src="/assets/flags/zh_hans.svg" alt="" width="24" height="16" loading="lazy"><span>简体中文</span></a></li><li><a href="player_guide_zh_hant.html" hreflang="zh-Hant" lang="zh-Hant"><img src="/assets/flags/zh_hant.svg" alt="" width="24" height="16" loading="lazy"><span>繁體中文</span></a></li><li><a href="player_guide_ja.html" hreflang="ja" lang="ja"><img src="/assets/flags/ja.svg" alt="" width="24" height="16" loading="lazy"><span>日本語</span></a></li><li><a href="player_guide_ko.html" hreflang="ko" lang="ko"><img src="/assets/flags/ko.svg" alt="" width="24" height="16" loading="lazy"><span>한국어</span></a></li><li><a href="player_guide_th.html" hreflang="th" lang="th"><img src="/assets/flags/th.svg" alt="" width="24" height="16" loading="lazy"><span>ไทย</span></a></li><li><a href="player_guide_vi.html" hreflang="vi" lang="vi"><img src="/assets/flags/vi.svg" alt="" width="24" height="16" loading="lazy"><span>Tiếng Việt</span></a></li><li><a href="player_guide_id.html" hreflang="id" lang="id"><img src="/assets/flags/id.svg" alt="" width="24" height="16" loading="lazy"><span>Bahasa Indonesia</span></a></li><li><a href="player_guide_ms.html" hreflang="ms" lang="ms"><img src="/assets/flags/ms.svg" alt="" width="24" height="16" loading="lazy"><span>Bahasa Melayu</span></a></li><li><a href="player_guide_ar.html" hreflang="ar" lang="ar" dir="rtl"><img src="/assets/flags/ar.svg" alt="" width="24" height="16" loading="lazy"><span>العربية</span></a></li></ul></details></div>
   </div>
 </div>
-<main class="wrap narrow doc">
-  <a class="kicker" href="index.html">&larr; Pixel Glitch</a>
-  <h1>Pixel Glitch &middot; PŘÍRUČKA</h1>
-  <nav class="guide-nav" aria-label="PŘÍRUČKA"><a href="#howto">PRŮVODCE</a><a href="#agents">AGENTI</a><a href="#elites">ELITA</a><a href="#exploits">EXPLOITY</a><a href="#upgrades">VYLEPŠENÍ</a><a href="#source">ZDROJ</a><a href="#achievements">ÚSPĚCHY</a><a href="#leaderboards">ŽEBŘÍČKY</a></nav>
-  <section id="howto">
-    <h2>PRŮVODCE</h2>
-    <div class="topic" id="topic-basics"><h3>Pakety a BIT</h3><p>Klikni nebo podrž na prázdném místě v sektoru, třeba na obloze nebo v dírách, které jsi prorazil, a pal salvy exploitových paketů. Kliknutí na pevnou budovu nevystřelí nic.</p><p>Pakety se odrážejí mezi budovami a poškozují každou buňku, kterou zasáhnou.</p><p>Rozbitá buňka se promění v glyf a rozpustí se na BIT, měnu běhu.</p><p>Trvalé pakety se odrážejí samy, takže se město drolí, i když se jen díváš. Když nějaký zničí agent, přiletí nový.</p><p>Když začne vrstva nebo vyprší čas vrstvy, obrazovka se vyčistí a tvé trvalé pakety se vrátí jeden po druhém.</p></div>
-    <div class="topic" id="topic-bandwidth"><h3>Šířka pásma</h3><p>Každá vypálená salva spotřebuje jedno nabití pásma, které ukazují oranžové body v horní liště.</p><p>Nabití se časem doplňují. Když dojdou, kliknutí nic nevypálí, dokud se nabití nevrátí.</p><p>Vylepšení Šířka pásma přidává nabití a rychleji je doplňuje.</p></div>
-    <div class="topic" id="topic-upgrades"><h3>Vylepšení</h3><p>Utrácej BIT na kartě VYLEPŠENÍ. Každý nákup zvýší úroveň vylepšení i jeho další cenu.</p><p>Nová vylepšení se objevují, jak se dostáváš do hlubších sektorů.</p><p>Vylepšení běhu se při Restartu resetují.</p></div>
-    <div class="topic" id="topic-corruption"><h3>Narušení a sektory</h3><p>Ukazatel narušení zobrazuje, kolik z aktuálního sektoru je už zničeno.</p><p>Dostaň ho za zlatou značku, prolom sektor a postup do dalšího.</p><p>Pozdější sektory jsou větší a postavené z odolnějších materiálů, ale vynášejí víc BIT.</p></div>
-    <div class="topic" id="topic-combo"><h3>Kombo</h3><p>Jakmile máš vylepšení Kombo motor, zhroucení mnoha buněk rychle po sobě buduje kombo násobič tvého příjmu BIT.</p><p>Když ničení zpomalí, násobič slábne.</p><p>Další úrovně vylepšení Kombo motor, pasivum Hybnost a některé uzly stromu dovedností ho zesilují.</p></div>
-    <div class="topic" id="topic-materials"><h3>Materiály a pancíř</h3><p>Budovy jsou z různých materiálů. Odolnější potřebují víc zásahů a vynášejí víc BIT.</p><p>Pancéřované materiály slabé pakety ignorují: zvyš poškození Payload nebo kup Průraz pancíře a prorazíš je.</p><p>Generátory štítů chrání okolní budovy, takže nejdřív znič generátor.</p><ul><li>PANCÉŘOVÉ ZDI · velmi odolné překážky</li><li>ZRCADLOVÉ ZDI · nezničitelné, odrážejí pakety zpět</li><li>REGENERUJÍCÍ BUDOVY · zřícené části se jednou vrátí</li><li>GENERÁTORY ŠTÍTŮ · nejdřív znič generátor</li></ul></div>
-    <div class="topic" id="topic-agents"><h3>Agenti</h3><p>Agentní programy brání město. Některé záplatují rozbité buňky, jiné loví nebo blokují tvé pakety.</p><p>Zasáhni agenta pakety, znič ho a seber odměnu v BIT.</p><p>Každý nový typ agenta ohlásí banner, když se poprvé objeví.</p><p>Počítadlo v horní liště ukazuje, kolik agentů je aktivních.</p></div>
-    <div class="topic" id="topic-reboot"><h3>Restart</h3><p>Jakmile se dostaneš dost hluboko, karta ZDROJ ti umožní Restart.</p><p>Restart ukončí běh a vrátí tě do první vrstvy: BIT, vylepšení běhu a pasiva se resetují a výdělek z běhu se promění na Zdroj.</p><p>Zdroj, vylepšení Zdroje, Fragmenty a strom dovedností zůstávají.</p><p>Čím víc během běhu vyděláš, tím víc Zdroje získáš.</p></div>
-    <div class="topic" id="topic-viruses"><h3>Speciální exploity</h3><p>Hlubší sektory odhalují na kartě VYLEPŠENÍ speciální exploity.</p><p>Místo posilování paketů přidávají nové způsoby útoku: řetězové reakce, dělicí se pakety, bomby, blesky a další.</p><p>Kombinuj je s vylepšeními paketů a prolamuj sektory rychleji.</p></div>
-    <div class="topic" id="topic-guardian"><h3>Strážci</h3><p>Prolomení posledního sektoru vrstvy přivolá jejího strážce, bosse s vlastními schopnostmi.</p><p>Někteří strážci přivolávají štítové koule: dokud kolem strážce obíhá koule, nedostává žádné poškození, takže nejdřív znič koule.</p><p>Každý zásah ubere jen malou část strážcova zdraví, takže na něm udržuj stálý proud paketů.</p><p>Poraz strážce dřív, než vyprší čas vrstvy, a dokonči tak vrstvu. Každý strážce upustí Fragmenty.</p></div>
-    <div class="topic" id="topic-layers"><h3>Vrstvy</h3><p>Každá vrstva je nové procedurálně generované město s vlastními zónami a barvami.</p><p>Dokončení vrstvy roztaví město do další, hlubší vrstvy.</p><p>Hlubší vrstvy vynášejí víc BIT, ale přinášejí odolnější materiály a silnější agenty.</p><p>Od druhé vrstvy má každá vrstva časový limit.</p><p>Za první dokončení vrstvy v běhu si vybereš pasivum.</p></div>
-    <div class="topic" id="topic-deadline"><h3>Čas vrstvy</h3><p>Od druhé vrstvy má každá vrstva časový limit. Časovač pod názvem vrstvy ukazuje zbývající čas a zčervená, když ho zbývá málo.</p><p>Poraz strážce vrstvy dřív, než čas vyprší. Časovač běží přes všechny sektory vrstvy a jen tehdy, když hraješ.</p><p>Když čas vyprší, vrátíš se o jednu vrstvu zpět a musíš ji dokončit znovu. Nikdy se nevrátíš o víc než jednu vrstvu od nejhlubší vrstvy tohoto běhu; tam to prostě zkusíš znovu.</p><p>Po vypršení času si ponecháš BIT, vylepšení i pasiva. Město se znovu postaví a tvé pakety se vrátí.</p><p>Odklad na kartě ZDROJ, pasivum Půjčený čas a větev Hodiny ve stromu dovedností ti dají víc času.</p></div>
-    <div class="topic" id="topic-passives"><h3>Pasiva</h3><p>Pasiva se odemknou, když dokončíš svou první vrstvu. Každá vrstva, kterou v běhu dokončíš poprvé, ti dá jednu volbu pasiva.</p><p>Otevři tlačítko pasiv na spodní liště a vyber jednu ze tří karet. Volby na tebe počkají; hra se kvůli nim nikdy nepozastaví.</p><p>Karty jsou běžné, vzácné nebo legendární. Většina pasiv se sčítá; legendární se objevují jen v hlubokých vrstvách.</p><p>Pasiva platí až do dalšího Restartu. Opětovné dokončení vrstvy po vypršení času novou volbu nedává.</p><p>Vylepšení Zdroje Šťastný tah a Nahlédnutí do výběru zlepšují tvé volby.</p></div>
-    <div class="topic" id="topic-skilltree"><h3>Strom dovedností a Fragmenty</h3><p>Agenti občas upustí fialové Fragmenty, elitní agenti častěji a každý strážce vždy nějaké upustí. Fragmenty jsou trvalé: Restart ti je nikdy nevezme.</p><p>Jakmile se dostaneš dost hluboko, objeví se na spodní liště tlačítko stromu dovedností.</p><p>Od jádra utrácej Fragmenty za uzly propojené s těmi, které už vlastníš. Šest větví posiluje poškození, BIT, pakety, speciální exploity, lov agentů a čas vrstvy.</p><p>Klíčové uzly na vnějším kruhu jsou silné, ale mají nevýhodu zobrazenou červeně.</p><p>Resetovat vrátí všechny Fragmenty zdarma. Strom zůstává i po každém Restartu.</p></div>
-    <div class="topic" id="topic-elites"><h3>Elitní agenti</h3><p>Hlubší vrstvy posílají elitní agenty s extra schopnostmi, jako je pancíř, regenerace, štíty nebo teleportace.</p><p>Jejich jméno vypisuje jejich schopnosti. Soustřeď na ně palbu, než zničí tvou práci.</p></div>
-    <div class="topic" id="topic-source"><h3>Zdroj</h3><p>Za Zdroj si na kartě ZDROJ kupuješ trvalá vylepšení. Přežijí každý Restart.</p><p>Zdroj také zvyšuje tvůj příjem BIT.</p></div>
-    <div class="topic" id="topic-offline"><h3>Offline výdělek</h3><p>Z města uniká BIT, i když je hra zavřená.</p><p>Když se po čase vrátíš, čeká na tebe část tvého příjmu.</p></div>
-    <div class="topic" id="topic-controls"><h3>Ovládání</h3><p>Levým kliknutím nebo podržením na prázdném místě střílíš.</p><p>Otáčením kolečka myši nad městem přibližuješ a oddaluješ. Při úplném oddálení vidíš celý sektor.</p><p>Po přiblížení podrž kolečko myši a táhni, abys posunul pohled.</p><p>Kde to nápověda nabízí, podrž Shift a uvidíš vzorec.</p><p>Většinu panelů a karet lze otevřít i z klávesnice. Opětovným stiskem stejné klávesy panel zavřeš.</p><p>Esc zavře horní panel.</p><p>Když píšeš do textového pole, zkratky se ignorují.</p></div>
-  </section>
-  <section id="agents">
-    <h2>AGENTI</h2>
-    <dl class="entries agents">
+<main class="wrap" id="top">
+<div class="guide">
+  <nav class="guide-toc" aria-label="Obsah">
+    <p class="toc-label">Obsah</p>
+    <ol>
+      <li><a href="#howto"><span class="toc-num">01</span><span>PRŮVODCE</span></a></li>
+      <li><a href="#agents"><span class="toc-num">02</span><span>AGENTI</span></a></li>
+      <li><a href="#elites"><span class="toc-num">03</span><span>ELITA</span></a></li>
+      <li><a href="#exploits"><span class="toc-num">04</span><span>EXPLOITY</span></a></li>
+      <li><a href="#upgrades"><span class="toc-num">05</span><span>VYLEPŠENÍ</span></a></li>
+      <li><a href="#source"><span class="toc-num">06</span><span>ZDROJ &middot; TRVALÁ VYLEPŠENÍ</span></a></li>
+      <li><a href="#achievements"><span class="toc-num">07</span><span>ÚSPĚCHY</span></a></li>
+      <li><a href="#leaderboards"><span class="toc-num">08</span><span>ŽEBŘÍČKY</span></a></li>
+    </ol>
+  </nav>
+  <div class="guide-main">
+    <header class="guide-head">
+      <a class="kicker" href="cs/" lang="en" translate="no">Pixel Glitch</a>
+      <h1>PŘÍRUČKA</h1>
+      
+    </header>
+    <details class="guide-toc-mobile">
+      <summary>Obsah</summary>
+      <ol>
+      <li><a href="#howto"><span class="toc-num">01</span><span>PRŮVODCE</span></a></li>
+      <li><a href="#agents"><span class="toc-num">02</span><span>AGENTI</span></a></li>
+      <li><a href="#elites"><span class="toc-num">03</span><span>ELITA</span></a></li>
+      <li><a href="#exploits"><span class="toc-num">04</span><span>EXPLOITY</span></a></li>
+      <li><a href="#upgrades"><span class="toc-num">05</span><span>VYLEPŠENÍ</span></a></li>
+      <li><a href="#source"><span class="toc-num">06</span><span>ZDROJ &middot; TRVALÁ VYLEPŠENÍ</span></a></li>
+      <li><a href="#achievements"><span class="toc-num">07</span><span>ÚSPĚCHY</span></a></li>
+      <li><a href="#leaderboards"><span class="toc-num">08</span><span>ŽEBŘÍČKY</span></a></li>
+      </ol>
+    </details>
+    <section class="guide-section" id="howto">
+      <div class="section-head"><span class="section-num">01</span><h2>PRŮVODCE</h2></div>
+      <div class="topic" id="topic-basics"><h3>Pakety a BIT</h3><p>Klikni nebo podrž na prázdném místě v sektoru, třeba na obloze nebo v dírách, které jsi prorazil, a pal salvy exploitových paketů. Kliknutí na pevnou budovu nevystřelí nic.</p><p>Pakety se odrážejí mezi budovami a poškozují každou buňku, kterou zasáhnou.</p><p>Rozbitá buňka se promění v glyf a rozpustí se na BIT, měnu běhu.</p><p>Trvalé pakety se odrážejí samy, takže se město drolí, i když se jen díváš. Když nějaký zničí agent, přiletí nový.</p><p>Když začne vrstva nebo vyprší čas vrstvy, obrazovka se vyčistí a tvé trvalé pakety se vrátí jeden po druhém.</p></div>
+      <div class="topic" id="topic-bandwidth"><h3>Šířka pásma</h3><p>Každá vypálená salva spotřebuje jedno nabití pásma, které ukazují oranžové body v horní liště.</p><p>Nabití se časem doplňují. Když dojdou, kliknutí nic nevypálí, dokud se nabití nevrátí.</p><p>Vylepšení Šířka pásma přidává nabití a rychleji je doplňuje.</p></div>
+      <div class="topic" id="topic-upgrades"><h3>Vylepšení</h3><p>Utrácej BIT na kartě VYLEPŠENÍ. Každý nákup zvýší úroveň vylepšení i jeho další cenu.</p><p>Nová vylepšení se objevují, jak se dostáváš do hlubších sektorů.</p><p>Vylepšení běhu se při Restartu resetují.</p></div>
+      <div class="topic" id="topic-corruption"><h3>Narušení a sektory</h3><p>Ukazatel narušení zobrazuje, kolik z aktuálního sektoru je už zničeno.</p><p>Dostaň ho za zlatou značku, prolom sektor a postup do dalšího.</p><p>Pozdější sektory jsou větší a postavené z odolnějších materiálů, ale vynášejí víc BIT.</p></div>
+      <div class="topic" id="topic-combo"><h3>Kombo</h3><p>Jakmile máš vylepšení Kombo motor, zhroucení mnoha buněk rychle po sobě buduje kombo násobič tvého příjmu BIT.</p><p>Když ničení zpomalí, násobič slábne.</p><p>Další úrovně vylepšení Kombo motor, pasivum Hybnost a některé uzly stromu dovedností ho zesilují.</p></div>
+      <div class="topic" id="topic-materials"><h3>Materiály a pancíř</h3><p>Budovy jsou z různých materiálů. Odolnější potřebují víc zásahů a vynášejí víc BIT.</p><p>Pancéřované materiály slabé pakety ignorují: zvyš poškození Payload nebo kup Průraz pancíře a prorazíš je.</p><p>Generátory štítů chrání okolní budovy, takže nejdřív znič generátor.</p><ul><li>PANCÉŘOVÉ ZDI · velmi odolné překážky</li><li>ZRCADLOVÉ ZDI · nezničitelné, odrážejí pakety zpět</li><li>REGENERUJÍCÍ BUDOVY · zřícené části se jednou vrátí</li><li>GENERÁTORY ŠTÍTŮ · nejdřív znič generátor</li></ul></div>
+      <div class="topic" id="topic-agents"><h3>Agenti</h3><p>Agentní programy brání město. Některé záplatují rozbité buňky, jiné loví nebo blokují tvé pakety.</p><p>Zasáhni agenta pakety, znič ho a seber odměnu v BIT.</p><p>Každý nový typ agenta ohlásí banner, když se poprvé objeví.</p><p>Počítadlo v horní liště ukazuje, kolik agentů je aktivních.</p></div>
+      <div class="topic" id="topic-reboot"><h3>Restart</h3><p>Jakmile se dostaneš dost hluboko, karta ZDROJ ti umožní Restart.</p><p>Restart ukončí běh a vrátí tě do první vrstvy: BIT, vylepšení běhu a pasiva se resetují a výdělek z běhu se promění na Zdroj.</p><p>Zdroj, vylepšení Zdroje, Fragmenty a strom dovedností zůstávají.</p><p>Čím víc během běhu vyděláš, tím víc Zdroje získáš.</p></div>
+      <div class="topic" id="topic-viruses"><h3>Speciální exploity</h3><p>Hlubší sektory odhalují na kartě VYLEPŠENÍ speciální exploity.</p><p>Místo posilování paketů přidávají nové způsoby útoku: řetězové reakce, dělicí se pakety, bomby, blesky a další.</p><p>Kombinuj je s vylepšeními paketů a prolamuj sektory rychleji.</p></div>
+      <div class="topic" id="topic-guardian"><h3>Strážci</h3><p>Prolomení posledního sektoru vrstvy přivolá jejího strážce, bosse s vlastními schopnostmi.</p><p>Někteří strážci přivolávají štítové koule: dokud kolem strážce obíhá koule, nedostává žádné poškození, takže nejdřív znič koule.</p><p>Každý zásah ubere jen malou část strážcova zdraví, takže na něm udržuj stálý proud paketů.</p><p>Poraz strážce dřív, než vyprší čas vrstvy, a dokonči tak vrstvu. Každý strážce upustí Fragmenty.</p></div>
+      <div class="topic" id="topic-layers"><h3>Vrstvy</h3><p>Každá vrstva je nové procedurálně generované město s vlastními zónami a barvami.</p><p>Dokončení vrstvy roztaví město do další, hlubší vrstvy.</p><p>Hlubší vrstvy vynášejí víc BIT, ale přinášejí odolnější materiály a silnější agenty.</p><p>Od druhé vrstvy má každá vrstva časový limit.</p><p>Za první dokončení vrstvy v běhu si vybereš pasivum.</p></div>
+      <div class="topic" id="topic-deadline"><h3>Čas vrstvy</h3><p>Od druhé vrstvy má každá vrstva časový limit. Časovač pod názvem vrstvy ukazuje zbývající čas a zčervená, když ho zbývá málo.</p><p>Poraz strážce vrstvy dřív, než čas vyprší. Časovač běží přes všechny sektory vrstvy a jen tehdy, když hraješ.</p><p>Když čas vyprší, vrátíš se o jednu vrstvu zpět a musíš ji dokončit znovu. Nikdy se nevrátíš o víc než jednu vrstvu od nejhlubší vrstvy tohoto běhu; tam to prostě zkusíš znovu.</p><p>Po vypršení času si ponecháš BIT, vylepšení i pasiva. Město se znovu postaví a tvé pakety se vrátí.</p><p>Odklad na kartě ZDROJ, pasivum Půjčený čas a větev Hodiny ve stromu dovedností ti dají víc času.</p></div>
+      <div class="topic" id="topic-passives"><h3>Pasiva</h3><p>Pasiva se odemknou, když dokončíš svou první vrstvu. Každá vrstva, kterou v běhu dokončíš poprvé, ti dá jednu volbu pasiva.</p><p>Otevři tlačítko pasiv na spodní liště a vyber jednu ze tří karet. Volby na tebe počkají; hra se kvůli nim nikdy nepozastaví.</p><p>Karty jsou běžné, vzácné nebo legendární. Většina pasiv se sčítá; legendární se objevují jen v hlubokých vrstvách.</p><p>Pasiva platí až do dalšího Restartu. Opětovné dokončení vrstvy po vypršení času novou volbu nedává.</p><p>Vylepšení Zdroje Šťastný tah a Nahlédnutí do výběru zlepšují tvé volby.</p></div>
+      <div class="topic" id="topic-skilltree"><h3>Strom dovedností a Fragmenty</h3><p>Agenti občas upustí fialové Fragmenty, elitní agenti častěji a každý strážce vždy nějaké upustí. Fragmenty jsou trvalé: Restart ti je nikdy nevezme.</p><p>Jakmile se dostaneš dost hluboko, objeví se na spodní liště tlačítko stromu dovedností.</p><p>Od jádra utrácej Fragmenty za uzly propojené s těmi, které už vlastníš. Šest větví posiluje poškození, BIT, pakety, speciální exploity, lov agentů a čas vrstvy.</p><p>Klíčové uzly na vnějším kruhu jsou silné, ale mají nevýhodu zobrazenou červeně.</p><p>Resetovat vrátí všechny Fragmenty zdarma. Strom zůstává i po každém Restartu.</p></div>
+      <div class="topic" id="topic-elites"><h3>Elitní agenti</h3><p>Hlubší vrstvy posílají elitní agenty s extra schopnostmi, jako je pancíř, regenerace, štíty nebo teleportace.</p><p>Jejich jméno vypisuje jejich schopnosti. Soustřeď na ně palbu, než zničí tvou práci.</p></div>
+      <div class="topic" id="topic-source"><h3>Zdroj</h3><p>Za Zdroj si na kartě ZDROJ kupuješ trvalá vylepšení. Přežijí každý Restart.</p><p>Zdroj také zvyšuje tvůj příjem BIT.</p></div>
+      <div class="topic" id="topic-offline"><h3>Offline výdělek</h3><p>Z města uniká BIT, i když je hra zavřená.</p><p>Když se po čase vrátíš, čeká na tebe část tvého příjmu.</p></div>
+      <div class="topic" id="topic-controls"><h3>Ovládání</h3><p>Levým kliknutím nebo podržením na prázdném místě střílíš.</p><p>Otáčením kolečka myši nad městem přibližuješ a oddaluješ. Při úplném oddálení vidíš celý sektor.</p><p>Po přiblížení podrž kolečko myši a táhni, abys posunul pohled.</p><p>Kde to nápověda nabízí, podrž Shift a uvidíš vzorec.</p><p>Většinu panelů a karet lze otevřít i z klávesnice. Opětovným stiskem stejné klávesy panel zavřeš.</p><p>Esc zavře horní panel.</p><p>Když píšeš do textového pole, zkratky se ignorují.</p></div>
+    </section>
+    <section class="guide-section" id="agents">
+      <div class="section-head"><span class="section-num">02</span><h2>AGENTI</h2></div>
+      <dl class="entries agents">
       <dt>SENTINEL</dt><dd>záplatuje narušení, maže pakety paprskem</dd>
       <dt>HUNTER</dt><dd>honí a požírá tvé pakety</dd>
       <dt>FIREWALL</dt><dd>staví zdi ve volném prostoru, blokuje injekci</dd>
@@ -508,10 +132,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>DRONE</dt><dd>dron lovící pakety, vypouští ho Carrier</dd>
       <dt>ŠTÍTOVÁ KOULE</dt><dd>obíhá strážce, který nedostává poškození, dokud koule žije</dd>
     </dl>
-  </section>
-  <section id="elites">
-    <h2>ELITA</h2>
-    <dl class="entries agents">
+    </section>
+    <section class="guide-section" id="elites">
+      <div class="section-head"><span class="section-num">03</span><h2>ELITA</h2></div>
+      <dl class="entries agents">
       <dt>PANCÉŘOVANÝ</dt><dd>pohltí 65% poškození</dd>
       <dt>REGENERUJÍCÍ</dt><dd>opravuje se</dd>
       <dt>DĚLÍCÍ SE</dt><dd>po smrti se rozdělí na dva</dd>
@@ -521,10 +145,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>NESTABILNÍ</dt><dd>po smrti odpálí blízké pakety</dd>
       <dt>BLIKAJÍCÍ</dt><dd>teleportuje se</dd>
     </dl>
-  </section>
-  <section id="exploits">
-    <h2>EXPLOITY</h2>
-    <dl class="entries ">
+    </section>
+    <section class="guide-section" id="exploits">
+      <div class="section-head"><span class="section-num">04</span><h2>EXPLOITY</h2></div>
+      <dl class="entries ">
       <dt>Paket</dt><dd>Tvůj základní exploit paket. Odráží se donekonečna a kazí každý pixel, který zasáhne.</dd>
       <dt>Injekce</dt><dd>Klikni na prázdné místo a vystřel salvu paketů. Vydrží jen omezený počet odrazů.</dd>
       <dt>Zadní vrátka</dt><dd>Skrytý odpalovač, který sám vystřeluje salvy.</dd>
@@ -538,10 +162,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>Daemon věž</dt><dd>Věž na vrcholu sektoru, která střílí na agenty.</dd>
       <dt>Černá díra</dt><dd>Černá díra, která trhá město a pohlcuje pixely kolem sebe.</dd>
     </dl>
-  </section>
-  <section id="upgrades">
-    <h2>VYLEPŠENÍ</h2>
-    <dl class="entries ">
+    </section>
+    <section class="guide-section" id="upgrades">
+      <div class="section-head"><span class="section-num">05</span><h2>VYLEPŠENÍ</h2></div>
+      <dl class="entries ">
       <dt>Paket</dt><dd>+1 trvalý odrážející se paket exploitu</dd>
       <dt>Šířka pásma</dt><dd>Nabití injekce +2, rychlost dobíjení +30%</dd>
       <dt>Injekce</dt><dd>Salva kliknutí +1 paket</dd>
@@ -568,10 +192,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>Daemon věž</dt><dd>+1 věž, střílí agenty automaticky</dd>
       <dt>Černá díra</dt><dd>Singularita, která přitahuje pakety a pohlcuje budovy</dd>
     </dl>
-  </section>
-  <section id="source">
-    <h2>ZDROJ &middot; TRVALÁ VYLEPŠENÍ</h2>
-    <dl class="entries source">
+    </section>
+    <section class="guide-section" id="source">
+      <div class="section-head"><span class="section-num">06</span><h2>ZDROJ &middot; TRVALÁ VYLEPŠENÍ</h2></div>
+      <dl class="entries source">
       <dt>Startovní cache</dt><dd>+2 trvalé pakety každý běh</dd>
       <dt>Startovní fond</dt><dd>Počáteční BIT po restartu (150 · 600 · 2.4K…)</dd>
       <dt>Takt</dt><dd>Rychlost paketů +8%</dd>
@@ -584,10 +208,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>Šťastný tah</dt><dd>Vzácné pasivum +15%, legendární +25%</dd>
       <dt>Nahlédnutí do výběru</dt><dd>Výběr pasiva nabídne 4 karty</dd>
     </dl>
-  </section>
-  <section id="achievements">
-    <h2>ÚSPĚCHY</h2>
-    <div class="achievements">
+    </section>
+    <section class="guide-section" id="achievements">
+      <div class="section-head"><span class="section-num">07</span><h2>ÚSPĚCHY</h2></div>
+      <div class="achievements">
       <div class="achievement"><img src="assets/achievements/ACH_FIRST_BREACH.png" alt="" width="48" height="48" loading="lazy"><div><strong>První průnik</strong><span>Injektuj svůj první exploit.</span></div></div>
       <div class="achievement"><img src="assets/achievements/ACH_FIRST_SECTOR.png" alt="" width="48" height="48" loading="lazy"><div><strong>Sektor padl</strong><span>Vyčisti svůj první sektor.</span></div></div>
       <div class="achievement"><img src="assets/achievements/ACH_SECTORS_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>Městský rozklad</strong><span>Vyčisti 100 sektorů.</span></div></div>
@@ -623,17 +247,18 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <div class="achievement"><img src="assets/achievements/ACH_PLAY_1H.png" alt="" width="48" height="48" loading="lazy"><div><strong>Přihlášen</strong><span>Hraj 1 hodinu.</span></div></div>
       <div class="achievement"><img src="assets/achievements/ACH_PLAY_10H.png" alt="" width="48" height="48" loading="lazy"><div><strong>Proces na pozadí</strong><span>Hraj 10 hodin.</span></div></div>
     </div>
-  </section>
-  <section id="leaderboards">
-    <h2>ŽEBŘÍČKY</h2>
-    <ul class="boards"><li>Čas dohrání</li><li>Poražení strážci</li><li>Zničení agenti</li></ul>
-  </section>
-  <p class="sources" lang="en" dir="ltr">Jazyk: <a href="player_guide_en.html" hreflang="en">English</a> <a href="player_guide_tr.html" hreflang="tr">Türkçe</a> <a href="player_guide_fr.html" hreflang="fr">Français</a> <a href="player_guide_it.html" hreflang="it">Italiano</a> <a href="player_guide_de.html" hreflang="de">Deutsch</a> <a href="player_guide_es.html" hreflang="es">Español</a> <a href="player_guide_es_la.html" hreflang="es-419">Español (Latinoamérica)</a> <a href="player_guide_pt.html" hreflang="pt-PT">Português</a> <a href="player_guide_pt_br.html" hreflang="pt-BR">Português (Brasil)</a> <a href="player_guide_nl.html" hreflang="nl">Nederlands</a> <a href="player_guide_da.html" hreflang="da">Dansk</a> <a href="player_guide_no.html" hreflang="nb">Norsk</a> <a href="player_guide_sv.html" hreflang="sv">Svenska</a> <a href="player_guide_fi.html" hreflang="fi">Suomi</a> <a href="player_guide_pl.html" hreflang="pl">Polski</a> <a href="player_guide_hu.html" hreflang="hu">Magyar</a> <a href="player_guide_ro.html" hreflang="ro">Română</a> <a href="player_guide_bg.html" hreflang="bg">Български</a> <a href="player_guide_el.html" hreflang="el">Ελληνικά</a> <a href="player_guide_ru.html" hreflang="ru">Русский</a> <a href="player_guide_uk.html" hreflang="uk">Українська</a> <a href="player_guide_zh_hans.html" hreflang="zh-Hans">简体中文</a> <a href="player_guide_zh_hant.html" hreflang="zh-Hant">繁體中文</a> <a href="player_guide_ja.html" hreflang="ja">日本語</a> <a href="player_guide_ko.html" hreflang="ko">한국어</a> <a href="player_guide_th.html" hreflang="th">ไทย</a> <a href="player_guide_vi.html" hreflang="vi">Tiếng Việt</a> <a href="player_guide_id.html" hreflang="id">Bahasa Indonesia</a> <a href="player_guide_ms.html" hreflang="ms">Bahasa Melayu</a> <a href="player_guide_ar.html" hreflang="ar">العربية</a></p>
+    </section>
+    <section class="guide-section" id="leaderboards">
+      <div class="section-head"><span class="section-num">08</span><h2>ŽEBŘÍČKY</h2></div>
+      <ul class="boards"><li>Čas dohrání</li><li>Poražení strážci</li><li>Zničení agenti</li></ul>
+    </section>
+  </div>
+</div>
 </main>
 <div class="wrap">
   <footer class="site">
-    <span>&copy; 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> &middot; <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
-    <span><a href="privacy-policy.html">Zásady ochrany soukromí</a> &middot; <a href="terms-of-service.html">Podmínky služby</a></span>
+    <span>© 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> · <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
+    <span><a href="privacy-policy.html" hreflang="en">Zásady ochrany osobních údajů</a> · <a href="terms-of-service.html" hreflang="en">Podmínky služby</a></span>
   </footer>
 </div>
 </body>

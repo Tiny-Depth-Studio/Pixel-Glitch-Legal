@@ -2,18 +2,16 @@
 <html lang="zh-Hans">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark light">
 <title>Pixel Glitch - 手册</title>
-<meta name="description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta name="description" content="向一座完美的像素城市发射漏洞数据包，看着它溶解成代码。代理程序会修补损伤、追杀你的数据包并展开反击。升级你的漏洞攻击，击破每一层的守护者，一路腐蚀到 100 层深处。">
 <meta property="og:title" content="Pixel Glitch - 手册">
-<meta property="og:description" content="Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch your damage, hunt your packets and fight back. Upgrade your exploits, break each layer&#x27;s guardian and corrupt your way 100 layers deep.">
+<meta property="og:description" content="向一座完美的像素城市发射漏洞数据包，看着它溶解成代码。代理程序会修补损伤、追杀你的数据包并展开反击。升级你的漏洞攻击，击破每一层的守护者，一路腐蚀到 100 层深处。">
 <meta property="og:image" content="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/assets/header.jpg">
-<meta property="og:type" content="website">
-<link rel="icon" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_zh_hans.html">
 <link rel="alternate" hreflang="en" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_en.html">
 <link rel="alternate" hreflang="tr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_tr.html">
 <link rel="alternate" hreflang="fr" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_fr.html">
@@ -45,450 +43,76 @@
 <link rel="alternate" hreflang="id" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_id.html">
 <link rel="alternate" hreflang="ms" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ms.html">
 <link rel="alternate" hreflang="ar" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_ar.html">
-<style>
-  :root {
-    --font: "Segoe UI Variable Text", "Segoe UI", ui-sans-serif, system-ui, -apple-system, Inter, Roboto,
-            "Helvetica Neue", Arial, sans-serif;
-    --font-display: "Segoe UI Variable Display", "Segoe UI", ui-sans-serif, system-ui, -apple-system, Inter, Roboto,
-                    "Helvetica Neue", Arial, sans-serif;
-    --font-mono: "Cascadia Mono", "SF Mono", "JetBrains Mono", Menlo, Consolas, ui-monospace, monospace;
-    --radius: 14px;
-    --radius-sm: 12px;
-    --radius-btn: 10px;
-    --radius-chip: 999px;
-    --wrap: 1120px;
-  }
-
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: var(--font);
-    font-size: 17px;
-    line-height: 1.6;
-    text-align: center;
-    -webkit-font-smoothing: antialiased;
-  }
-  img { max-width: 100%; height: auto; display: block; }
-  a { color: var(--link, var(--accent-strong)); text-decoration: none; }
-  a:hover { color: var(--link-hover, var(--accent)); }
-  a:focus-visible, .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
-  h1, h2, h3 {
-    margin: 0;
-    font-family: var(--font-display);
-    font-weight: 700;
-    line-height: 1.15;
-    letter-spacing: -0.02em;
-    text-wrap: balance;
-  }
-
-  .wrap {
-    width: min(var(--wrap), 100%);
-    margin: 0 auto;
-    padding: 0 clamp(1.1rem, 5vw, 2.6rem);
-  }
-  .narrow { --wrap: 820px; }
-
-  /* ---------- top bar ---------- */
-  .topbar {
-    position: sticky;
-    top: 0;
-    z-index: 30;
-    background: color-mix(in srgb, var(--bg) 85%, transparent);
-    border-bottom: 1px solid var(--line);
-    backdrop-filter: blur(14px) saturate(140%);
-  }
-  .topbar-inner {
-    width: min(var(--wrap), 100%);
-    min-height: 3.6rem;
-    margin: 0 auto;
-    padding: 0.6rem clamp(1.1rem, 5vw, 2.6rem);
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    align-items: center;
-    gap: 1rem;
-  }
-  .topbar-brand {
-    justify-self: start;
-    display: inline-flex;
-    align-items: center;
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: 0.98rem;
-    color: var(--text);
-  }
-  .topbar-brand:hover { color: var(--text); }
-  .topbar-brand img { width: 28px; height: 28px; margin-inline-end: 0.55rem; }
-  .topbar-nav { display: flex; gap: 1.4rem; font-size: 0.9rem; font-weight: 500; }
-  .topbar-nav a { color: var(--text-dim); }
-  .topbar-nav a:hover { color: var(--text); }
-  .topbar-cta { justify-self: end; }
-
-  /* ---------- buttons ---------- */
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    font-family: inherit;
-    font-size: 0.95rem;
-    font-weight: 600;
-    line-height: 1.3;
-    padding: 0.7rem 1.4rem;
-    border-radius: var(--radius-btn);
-    border: 1px solid transparent;
-    background: var(--accent);
-    color: var(--on-accent);
-    transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
-  }
-  .btn:hover { color: var(--on-accent); transform: translateY(-1px); }
-  .btn.sm { padding: 0.45rem 1rem; font-size: 0.86rem; }
-  .btn.ghost { background: var(--card); color: var(--text); border-color: var(--line-strong); box-shadow: none; }
-  .btn.ghost:hover { background: var(--card-hover); color: var(--text); }
-  .btn.soon, .btn.soon:hover {
-    cursor: default;
-    transform: none;
-    background: var(--card);
-    color: var(--text-dim);
-    border: 1px dashed var(--line-strong);
-    box-shadow: none;
-  }
-
-  /* ---------- hero ---------- */
-  .hero {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    padding: clamp(4rem, 11vw, 7rem) 0 clamp(3rem, 8vw, 5rem);
-  }
-  .hero-bg {
-    position: absolute;
-    inset: 0;
-    z-index: -2;
-    background-size: cover;
-    background-position: center;
-  }
-  .kicker {
-    display: inline-block;
-    font-size: 0.74rem;
-    font-weight: 600;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 1rem;
-  }
-  .hero h1 { font-size: clamp(2.6rem, 8vw, 4.6rem); line-height: 1.04; margin-bottom: 1rem; }
-  .lede {
-    color: var(--text-dim);
-    font-size: clamp(1.02rem, 2.3vw, 1.2rem);
-    max-width: 58ch;
-    margin: 0 auto 1.8rem;
-  }
-  .hero-actions {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-bottom: 1.7rem;
-  }
-  .chips { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.4rem; }
-  .chip {
-    font-size: 0.77rem;
-    font-weight: 500;
-    padding: 0.27rem 0.72rem;
-    border-radius: var(--radius-chip);
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: var(--text-dim);
-  }
-  .chip.hot { color: var(--accent-strong); border-color: var(--line-strong); }
-  .hero-art {
-    display: block;
-    width: min(760px, 100%);
-    margin: clamp(2.2rem, 6vw, 3.4rem) auto 0;
-    border-radius: var(--radius);
-    overflow: hidden;
-    border: 1px solid var(--line-strong);
-  }
-
-  /* ---------- sections ---------- */
-  section.block { padding: clamp(3rem, 8vw, 5rem) 0; }
-  section.block + section.block { border-top: 1px solid var(--line); }
-  .block-head { margin-bottom: clamp(1.6rem, 4vw, 2.4rem); }
-  .block-head .kicker { margin-bottom: 0.6rem; }
-  .block-head h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); }
-  .block-dek { color: var(--text-dim); font-size: 1rem; max-width: 58ch; margin: 0.7rem auto 0; }
-  .block-more { margin-top: clamp(1.6rem, 4vw, 2.2rem); }
-
-  /* ---------- cards ---------- */
-  .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 1rem; }
-  .card {
-    display: flex;
-    flex-direction: column;
-    gap: 0.6rem;
-    text-align: left;
-    padding: 1.4rem 1.5rem;
-    border-radius: var(--radius);
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: inherit;
-    transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
-  }
-  a.card:hover, .card.lift:hover {
-    color: inherit;
-    transform: translateY(-3px);
-    background: var(--card-hover);
-    border-color: var(--line-strong);
-  }
-  .card h3 { font-size: 1.06rem; line-height: 1.32; }
-  .card p { margin: 0; font-size: 0.93rem; color: var(--text-dim); }
-  .card-meta { display: flex; gap: 0.55rem; flex-wrap: wrap; font-size: 0.75rem; color: var(--text-faint); }
-  .card .more { margin-top: auto; font-size: 0.86rem; font-weight: 600; color: var(--link, var(--accent-strong)); }
-
-  /* ---------- media ---------- */
-  .media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(248px, 100%), 1fr)); gap: 0.85rem; }
-  .shot {
-    position: relative;
-    display: block;
-    border-radius: var(--radius-sm);
-    overflow: hidden;
-    border: 1px solid var(--line);
-    background: var(--bg-soft);
-    transition: transform 0.18s ease, border-color 0.18s ease;
-  }
-  .shot:hover { transform: translateY(-3px); border-color: var(--line-strong); }
-  .shot img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform 0.35s ease; }
-  .shot:hover img { transform: scale(1.04); }
-  .shot.trailer { grid-column: span 2; }
-  .shot.trailer::after {
-    content: "\25B6";
-    position: absolute;
-    inset: 0;
-    display: grid;
-    place-items: center;
-    font-size: 2.2rem;
-    color: #ffffff;
-    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.6);
-    background: linear-gradient(180deg, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.4));
-  }
-
-  /* ---------- languages ---------- */
-  .lang-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 0.7rem; }
-  .lang-card {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    text-align: left;
-    padding: 0.85rem 1rem;
-    border-radius: var(--radius-sm);
-    border: 1px solid var(--line);
-    background: var(--card);
-    color: var(--text);
-    transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease;
-  }
-  .lang-card:hover { color: var(--text); transform: translateY(-2px); background: var(--card-hover); border-color: var(--line-strong); }
-
-  /* ---------- legal row + footer ---------- */
-  .legal-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.7rem; }
-  footer.site {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.45rem;
-    padding: 2.4rem 0 3.4rem;
-    border-top: 1px solid var(--line);
-    color: var(--text-faint);
-    font-size: 0.86rem;
-  }
-  footer.site a { color: var(--text-dim); }
-  footer.site a:hover { color: var(--text); }
-
-  /* ---------- long text pages ---------- */
-  .doc { text-align: start; padding: clamp(2rem, 5vw, 3.5rem) 0 2rem; }
-
-  @media (max-width: 860px) {
-    .topbar-inner { grid-template-columns: 1fr auto; }
-    .topbar-nav { display: none; }
-    .shot.trailer { grid-column: span 1; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .btn, .card, .shot, .shot img, .lang-card { transition: none; }
-  }
-
-:root {
-  --bg: #050b08;
-  --bg-soft: #0a140f;
-  --card: #0c1912;
-  --card-hover: #102117;
-  --text: #d8f5e2;
-  --text-dim: #8fb89d;
-  --text-faint: #5d7f69;
-  --accent: #3dff7a;
-  --accent-strong: #7dffa6;
-  --on-accent: #04110a;
-  --agent: #ff4d6d;
-  --amber: #ffb347;
-  --line: #12261a;
-  --line-strong: #1c3a28;
-  --font-display: var(--font-mono);
-  --radius: 6px;
-  --radius-sm: 4px;
-  --radius-btn: 4px;
-  --radius-chip: 3px;
-}
-@media (prefers-color-scheme: light) {
-  :root {
-    --bg: #eef5f0;
-    --bg-soft: #e2ece5;
-    --card: #f6fbf8;
-    --card-hover: #ffffff;
-    --text: #0f2418;
-    --text-dim: #3f5d4a;
-    --text-faint: #6b8574;
-    --accent: #0e8a3c;
-    --accent-strong: #0a6b2e;
-    --on-accent: #ffffff;
-    --agent: #c4243f;
-    --amber: #a85d00;
-    --line: #d6e4da;
-    --line-strong: #c3d6c9;
-  }
-}
-::selection { background: var(--accent); color: var(--on-accent); }
-h1, h2, h3 { letter-spacing: 0.01em; }
-.kicker { font-family: var(--font-mono); }
-
-.topbar-brand { letter-spacing: 0.06em; }
-.topbar-brand span { color: var(--accent); }
-
-.btn {
-  font-family: var(--font-mono); font-weight: 700; letter-spacing: 0.04em;
-  box-shadow: 0 0 24px color-mix(in srgb, var(--accent) 28%, transparent);
-}
-.btn:hover { background: var(--accent-strong); }
-.btn.ghost { background: transparent; color: var(--accent-strong); border-color: var(--line-strong); }
-.btn.ghost:hover { background: transparent; color: var(--accent-strong); border-color: var(--accent); }
-
-.hero::after {
-  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background:
-    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.18) 0 1px, transparent 1px 3px),
-    linear-gradient(180deg, transparent 40%, var(--bg) 100%);
-}
-.hero-bg { opacity: 0.38; filter: saturate(1.1); }
-.hero-logo { width: min(560px, 90%); margin: 0 auto; image-rendering: pixelated; }
-.hero h1.title { color: var(--accent); }
-.lede { color: var(--text); }
-.chip { font-family: var(--font-mono); letter-spacing: 0.05em; }
-.chip.hot { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--line-strong)); }
-
-.card.feature h3 { color: var(--accent-strong); }
-.card.feature.agent h3 { color: var(--agent); }
-.card.feature.amber h3 { color: var(--amber); }
-.shot { background: #000; }
-.lang-card:hover { border-color: var(--accent); }
-.lang-code {
-  font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; color: var(--on-accent); background: var(--accent);
-  padding: 0.15rem 0.35rem; border-radius: 2px; min-width: 3.2rem; text-align: center; text-transform: uppercase;
-}
-
-.doc a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--accent-strong) 40%, transparent); }
-.doc a:hover { text-decoration-color: var(--accent-strong); }
-.doc a.kicker, .doc .guide-nav a { text-decoration: none; }
-.doc h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); margin: 0 0 0.4rem; color: var(--accent); }
-.doc h2 { font-size: clamp(1.3rem, 3vw, 1.6rem); margin: 0 0 0.6rem; }
-.doc h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
-.doc .updated { font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-faint); margin: 0 0 2rem; }
-.doc .intro {
-  color: var(--text-dim); padding: 1rem 1.2rem; background: var(--card);
-  border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; margin: 0 0 2.4rem;
-}
-.doc section { margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
-.doc section:last-of-type { border-bottom: none; }
-.doc section h2 { font-size: 1.35rem; display: flex; gap: 0.7rem; align-items: baseline; color: var(--text); margin-bottom: 1.2rem; }
-.doc h2 .num { color: var(--accent); font-size: 0.85rem; font-weight: 400; }
-.doc p { margin: 0 0 0.9rem; }
-.doc ul { margin: 0.5rem 0 0.9rem; padding-left: 1.3rem; }
-.doc li { margin-bottom: 0.45rem; }
-.doc strong { color: var(--accent-strong); font-weight: 600; }
-.contact {
-  background: var(--card); border: 1px solid var(--line-strong); border-radius: 6px; padding: 1rem 1.2rem;
-  font-family: var(--font-mono);
-}
-
-.guide-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 2.4rem; }
-.guide-nav a {
-  font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.05em;
-  padding: 0.3rem 0.7rem; border: 1px solid var(--line-strong); border-radius: 3px; color: var(--text-dim);
-}
-.guide-nav a:hover { color: var(--accent-strong); border-color: var(--accent); }
-.topic { margin-bottom: 1.6rem; }
-.topic h3 { color: var(--accent-strong); font-size: 1.1rem; }
-.topic p { margin: 0 0 0.5rem; }
-dl.entries { display: grid; grid-template-columns: minmax(150px, max-content) 1fr; gap: 0.55rem 1.4rem; margin: 0; }
-dl.entries dt { font-family: var(--font-mono); font-weight: 700; color: var(--accent-strong); }
-dl.entries.agents dt { color: var(--agent); }
-dl.entries.source dt { color: var(--amber); }
-dl.entries dd { margin: 0; color: var(--text-dim); }
-.achievements { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 0.6rem; }
-.achievement {
-  display: flex; gap: 0.8rem; align-items: center; padding: 0.6rem 0.8rem;
-  background: var(--card); border: 1px solid var(--line); border-radius: 4px;
-}
-.achievement img { width: 48px; height: 48px; image-rendering: pixelated; border-radius: 3px; flex: none; }
-.achievement strong { display: block; font-family: var(--font-mono); font-size: 0.92rem; color: var(--text); }
-.achievement span { color: var(--text-dim); font-size: 0.88rem; }
-.boards { margin: 0; padding-left: 1.2rem; }
-.sources { color: var(--text-faint); font-size: 0.85rem; margin-top: 2.4rem; }
-
-[dir="rtl"] .doc .intro { border-left: none; border-right: 3px solid var(--accent); border-radius: 6px 0 0 6px; }
-[dir="rtl"] .doc ul, [dir="rtl"] .boards { padding-left: 0; padding-right: 1.3rem; }
-
-@media (max-width: 640px) {
-  dl.entries { grid-template-columns: 1fr; gap: 0.1rem; }
-  dl.entries dd { margin-bottom: 0.7rem; }
-}
-</style>
+<link rel="alternate" hreflang="x-default" href="https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/player_guide_en.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="topbar">
   <div class="topbar-inner">
-    <a class="topbar-brand" href="index.html">PIXEL<span>_</span>GLITCH</a>
-    <nav class="topbar-nav" aria-label="Sections"><a href="index.html">Home</a></nav>
-    <a class="btn sm topbar-cta" href="https://store.steampowered.com/app/5792760/">Wishlist</a>
+    <a class="topbar-brand" href="zh_hans/"><span lang="en" translate="no">Pixel Glitch</span></a>
+    <nav class="topbar-nav" aria-label="Pixel Glitch"><a href="zh_hans/">首页</a><a href="zh_hans/#guide">指南</a><a href="zh_hans/#legal">法律信息</a></nav>
+    <div class="topbar-end"><span class="btn sm soon topbar-cta" aria-disabled="true">即将推出</span><details class="lang-menu"><summary aria-label="语言: 简体中文"><img src="/assets/flags/zh_hans.svg" alt="" width="24" height="16"><span>ZH</span></summary><ul class="lang-list"><li><a href="player_guide_en.html" hreflang="en" lang="en"><img src="/assets/flags/en.svg" alt="" width="24" height="16" loading="lazy"><span>English</span></a></li><li><a href="player_guide_tr.html" hreflang="tr" lang="tr"><img src="/assets/flags/tr.svg" alt="" width="24" height="16" loading="lazy"><span>Türkçe</span></a></li><li><a href="player_guide_fr.html" hreflang="fr" lang="fr"><img src="/assets/flags/fr.svg" alt="" width="24" height="16" loading="lazy"><span>Français</span></a></li><li><a href="player_guide_it.html" hreflang="it" lang="it"><img src="/assets/flags/it.svg" alt="" width="24" height="16" loading="lazy"><span>Italiano</span></a></li><li><a href="player_guide_de.html" hreflang="de" lang="de"><img src="/assets/flags/de.svg" alt="" width="24" height="16" loading="lazy"><span>Deutsch</span></a></li><li><a href="player_guide_es.html" hreflang="es" lang="es"><img src="/assets/flags/es.svg" alt="" width="24" height="16" loading="lazy"><span>Español (España)</span></a></li><li><a href="player_guide_es_la.html" hreflang="es-419" lang="es-419"><img src="/assets/flags/es_la.svg" alt="" width="24" height="16" loading="lazy"><span>Español (Latinoamérica)</span></a></li><li><a href="player_guide_pt.html" hreflang="pt-PT" lang="pt-PT"><img src="/assets/flags/pt.svg" alt="" width="24" height="16" loading="lazy"><span>Português (Portugal)</span></a></li><li><a href="player_guide_pt_br.html" hreflang="pt-BR" lang="pt-BR"><img src="/assets/flags/pt_br.svg" alt="" width="24" height="16" loading="lazy"><span>Português (Brasil)</span></a></li><li><a href="player_guide_nl.html" hreflang="nl" lang="nl"><img src="/assets/flags/nl.svg" alt="" width="24" height="16" loading="lazy"><span>Nederlands</span></a></li><li><a href="player_guide_da.html" hreflang="da" lang="da"><img src="/assets/flags/da.svg" alt="" width="24" height="16" loading="lazy"><span>Dansk</span></a></li><li><a href="player_guide_no.html" hreflang="nb" lang="nb"><img src="/assets/flags/no.svg" alt="" width="24" height="16" loading="lazy"><span>Norsk</span></a></li><li><a href="player_guide_sv.html" hreflang="sv" lang="sv"><img src="/assets/flags/sv.svg" alt="" width="24" height="16" loading="lazy"><span>Svenska</span></a></li><li><a href="player_guide_fi.html" hreflang="fi" lang="fi"><img src="/assets/flags/fi.svg" alt="" width="24" height="16" loading="lazy"><span>Suomi</span></a></li><li><a href="player_guide_pl.html" hreflang="pl" lang="pl"><img src="/assets/flags/pl.svg" alt="" width="24" height="16" loading="lazy"><span>Polski</span></a></li><li><a href="player_guide_cs.html" hreflang="cs" lang="cs"><img src="/assets/flags/cs.svg" alt="" width="24" height="16" loading="lazy"><span>Čeština</span></a></li><li><a href="player_guide_hu.html" hreflang="hu" lang="hu"><img src="/assets/flags/hu.svg" alt="" width="24" height="16" loading="lazy"><span>Magyar</span></a></li><li><a href="player_guide_ro.html" hreflang="ro" lang="ro"><img src="/assets/flags/ro.svg" alt="" width="24" height="16" loading="lazy"><span>Română</span></a></li><li><a href="player_guide_bg.html" hreflang="bg" lang="bg"><img src="/assets/flags/bg.svg" alt="" width="24" height="16" loading="lazy"><span>Български</span></a></li><li><a href="player_guide_el.html" hreflang="el" lang="el"><img src="/assets/flags/el.svg" alt="" width="24" height="16" loading="lazy"><span>Ελληνικά</span></a></li><li><a href="player_guide_ru.html" hreflang="ru" lang="ru"><img src="/assets/flags/ru.svg" alt="" width="24" height="16" loading="lazy"><span>Русский</span></a></li><li><a href="player_guide_uk.html" hreflang="uk" lang="uk"><img src="/assets/flags/uk.svg" alt="" width="24" height="16" loading="lazy"><span>Українська</span></a></li><li><a href="player_guide_zh_hans.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="page"><img src="/assets/flags/zh_hans.svg" alt="" width="24" height="16" loading="lazy"><span>简体中文</span></a></li><li><a href="player_guide_zh_hant.html" hreflang="zh-Hant" lang="zh-Hant"><img src="/assets/flags/zh_hant.svg" alt="" width="24" height="16" loading="lazy"><span>繁體中文</span></a></li><li><a href="player_guide_ja.html" hreflang="ja" lang="ja"><img src="/assets/flags/ja.svg" alt="" width="24" height="16" loading="lazy"><span>日本語</span></a></li><li><a href="player_guide_ko.html" hreflang="ko" lang="ko"><img src="/assets/flags/ko.svg" alt="" width="24" height="16" loading="lazy"><span>한국어</span></a></li><li><a href="player_guide_th.html" hreflang="th" lang="th"><img src="/assets/flags/th.svg" alt="" width="24" height="16" loading="lazy"><span>ไทย</span></a></li><li><a href="player_guide_vi.html" hreflang="vi" lang="vi"><img src="/assets/flags/vi.svg" alt="" width="24" height="16" loading="lazy"><span>Tiếng Việt</span></a></li><li><a href="player_guide_id.html" hreflang="id" lang="id"><img src="/assets/flags/id.svg" alt="" width="24" height="16" loading="lazy"><span>Bahasa Indonesia</span></a></li><li><a href="player_guide_ms.html" hreflang="ms" lang="ms"><img src="/assets/flags/ms.svg" alt="" width="24" height="16" loading="lazy"><span>Bahasa Melayu</span></a></li><li><a href="player_guide_ar.html" hreflang="ar" lang="ar" dir="rtl"><img src="/assets/flags/ar.svg" alt="" width="24" height="16" loading="lazy"><span>العربية</span></a></li></ul></details></div>
   </div>
 </div>
-<main class="wrap narrow doc">
-  <a class="kicker" href="index.html">&larr; Pixel Glitch</a>
-  <h1>Pixel Glitch &middot; 手册</h1>
-  <nav class="guide-nav" aria-label="手册"><a href="#howto">指南</a><a href="#agents">特工</a><a href="#elites">精英</a><a href="#exploits">漏洞</a><a href="#upgrades">升级</a><a href="#source">源码</a><a href="#achievements">成就</a><a href="#leaderboards">排行榜</a></nav>
-  <section id="howto">
-    <h2>指南</h2>
-    <div class="topic" id="topic-basics"><h3>数据包与 BIT</h3><p>在扇区内的空白处（例如天空或你打穿的洞）点击或按住，即可齐射漏洞数据包。点击实心建筑不会发射任何东西。</p><p>数据包会在建筑间弹跳，对击中的每个单元造成伤害。</p><p>被破坏的单元会变成字符，并溶解为本轮的货币 BIT。</p><p>永久数据包会自行持续弹跳，即使你只是旁观，城市也会逐渐崩塌。特工摧毁一个后，会有新的落下补上。</p><p>一层开始或层计时耗尽时，屏幕会被清空，你的永久数据包会逐个重新落下。</p></div>
-    <div class="topic" id="topic-bandwidth"><h3>带宽</h3><p>每次齐射都会消耗一格带宽充能，充能以顶栏中的橙色圆点显示。</p><p>充能会随时间恢复。充能耗尽后，点击不会发射任何东西，直到充能恢复。</p><p>“带宽”升级可增加充能数量并加快恢复速度。</p></div>
-    <div class="topic" id="topic-upgrades"><h3>升级</h3><p>在“升级”标签页中花费 BIT。每次购买都会提升该升级的等级和下次价格。</p><p>抵达更深的扇区后会出现新的升级。</p><p>本轮升级会在重启时重置。</p></div>
-    <div class="topic" id="topic-corruption"><h3>腐化与扇区</h3><p>腐化条显示你已摧毁当前扇区的多少。</p><p>将其推过金色标记即可突破该扇区，进入下一个扇区。</p><p>后面的扇区更大，由更坚固的材料构成，但会给予更多 BIT。</p></div>
-    <div class="topic" id="topic-combo"><h3>连击</h3><p>拥有“连击引擎”升级后，在短时间内连续摧毁大量单元，会为你的 BIT 收入叠加连击倍率。</p><p>破坏速度放缓时，倍率会逐渐消退。</p><p>提升“连击引擎”等级、“势能”被动以及部分技能树节点都能强化它。</p></div>
-    <div class="topic" id="topic-materials"><h3>材料与装甲</h3><p>建筑由不同材料构成。越坚固的材料需要越多次命中，但给予的 BIT 也越多。</p><p>装甲材料对弱小的数据包毫不在意：提升“载荷”伤害或购买“穿甲”即可突破。</p><p>护盾发生器会保护周围的建筑，因此请先摧毁发生器。</p><ul><li>装甲墙 · 极其坚固的障碍</li><li>镜面墙 · 无法摧毁，会反弹数据包</li><li>再生建筑 · 倒塌部分会恢复一次</li><li>护盾发生器 · 先摧毁发生器</li></ul></div>
-    <div class="topic" id="topic-agents"><h3>特工</h3><p>特工程序守卫着城市。有的修复被破坏的单元，有的追猎或拦截你的数据包。</p><p>用数据包击中特工即可将其摧毁，并获得 BIT 赏金。</p><p>每种新特工首次出现时，都会有横幅提示。</p><p>顶栏中的计数器显示当前活跃的特工数量。</p></div>
-    <div class="topic" id="topic-reboot"><h3>重启</h3><p>深入到足够深处后，即可在“源码”标签页中重启。</p><p>重启会结束本轮并让你回到第一层：BIT、本轮升级和被动将被重置，本轮收益将转化为源码。</p><p>源码、源码升级、碎片和技能树会保留。</p><p>本轮赚得越多，获得的源码就越多。</p></div>
-    <div class="topic" id="topic-viruses"><h3>特殊漏洞</h3><p>更深的扇区会在“升级”标签页中解锁特殊漏洞。</p><p>它们不会强化数据包，而是带来新的攻击方式：连锁反应、分裂数据包、炸弹、闪电等等。</p><p>将它们与数据包升级搭配使用，更快突破扇区。</p></div>
-    <div class="topic" id="topic-guardian"><h3>守护者</h3><p>突破一层的最后一个扇区会召唤该层的守护者，一个拥有独特技能的首领。</p><p>部分守护者会召唤护盾球：护盾球环绕守护者时，它不受伤害，因此要先摧毁护盾球。</p><p>每次命中只能削减守护者一小部分生命值，所以要持续向它倾泻数据包。</p><p>在层计时耗尽前击败守护者即可完成该层。每个守护者都会掉落碎片。</p></div>
-    <div class="topic" id="topic-layers"><h3>层</h3><p>每一层都是一座全新的程序生成城市，拥有各自的区域和色彩。</p><p>完成一层后，城市会融化，进入下一个更深的层。</p><p>更深的层会给予更多 BIT，但材料更坚固，特工也更强。</p><p>从第二层起，每一层都有时间限制。</p><p>在一轮中首次通关某层，可获得一次被动选择。</p></div>
-    <div class="topic" id="topic-deadline"><h3>层计时</h3><p>从第二层起，每一层都有时间限制。层名称下方的计时器显示剩余时间，时间不多时会变红。</p><p>在时间耗尽前击败该层的守护者。计时器在该层所有扇区中连续计时，且只在你游玩时运行。</p><p>如果时间耗尽，你会退回上一层并需要再次通关。你最多只会退到本轮最深层的上一层；在那里只需重新挑战。</p><p>超时不会让你失去 BIT、升级和被动。城市会重建，你的数据包会重新落下。</p><p>“源码”标签页中的“宽限期”、“借来的时间”被动以及技能树的“时钟”分支都能给你更多时间。</p></div>
-    <div class="topic" id="topic-passives"><h3>被动</h3><p>通关第一层后解锁被动。在一轮中每首次通关一层，可获得一次被动选择。</p><p>点击底部栏中的被动按钮，从三张卡牌中选择一张。选择机会会一直保留；游戏不会因此暂停。</p><p>卡牌分为普通、稀有和传说。大多数被动可以叠加；传说卡牌只会在深层出现。</p><p>被动持续到下一次重启。超时后再次通关某层不会获得新的选择。</p><p>源码升级“幸运抽取”和“选择洞察”可提升你的选择。</p></div>
-    <div class="topic" id="topic-skilltree"><h3>技能树与碎片</h3><p>特工有时会掉落紫色碎片，精英特工掉落得更频繁，而每个守护者必定会掉落一些。碎片是永久的：重启永远不会拿走它们。</p><p>深入到足够深处后，底部栏中会出现技能树按钮。</p><p>从核心开始，将碎片花在与你已拥有节点相连的节点上。六个分支分别强化伤害、BIT、数据包、特殊漏洞、猎杀特工和层计时。</p><p>外圈的基石效果强大，但带有以红色显示的代价。</p><p>重置可免费返还所有碎片。技能树在每次重启后都会保留。</p></div>
-    <div class="topic" id="topic-elites"><h3>精英特工</h3><p>更深的层会派出拥有额外技能的精英特工，例如装甲、再生、护盾或传送。</p><p>它们的名称会列出其技能。在它们抹除你的成果之前，集中火力消灭它们。</p></div>
-    <div class="topic" id="topic-source"><h3>源码</h3><p>源码可在“源码”标签页中购买永久升级，这些升级在每次重启后都会保留。</p><p>源码还会提升你的 BIT 收入。</p></div>
-    <div class="topic" id="topic-offline"><h3>离线收益</h3><p>游戏关闭期间，城市仍会持续泄漏 BIT。</p><p>离开一段时间后回来，部分收入正等着你领取。</p></div>
-    <div class="topic" id="topic-controls"><h3>操作</h3><p>在空白处单击或按住鼠标左键即可开火。</p><p>在城市上滚动鼠标滚轮可放大和缩小。完全缩小时可看到整个扇区。</p><p>放大时，按住鼠标滚轮并拖动可移动视角。</p><p>在提示框中有相应说明时，按住 Shift 可查看公式。</p><p>大多数面板和标签页也可以用键盘打开。再次按下同一个键即可关闭面板。</p><p>Esc 键关闭最上层的面板。</p><p>在文本框中输入时，快捷键不会生效。</p></div>
-  </section>
-  <section id="agents">
-    <h2>特工</h2>
-    <dl class="entries agents">
+<main class="wrap" id="top">
+<div class="guide">
+  <nav class="guide-toc" aria-label="目录">
+    <p class="toc-label">目录</p>
+    <ol>
+      <li><a href="#howto"><span class="toc-num">01</span><span>指南</span></a></li>
+      <li><a href="#agents"><span class="toc-num">02</span><span>特工</span></a></li>
+      <li><a href="#elites"><span class="toc-num">03</span><span>精英</span></a></li>
+      <li><a href="#exploits"><span class="toc-num">04</span><span>漏洞</span></a></li>
+      <li><a href="#upgrades"><span class="toc-num">05</span><span>升级</span></a></li>
+      <li><a href="#source"><span class="toc-num">06</span><span>源码 &middot; 永久升级</span></a></li>
+      <li><a href="#achievements"><span class="toc-num">07</span><span>成就</span></a></li>
+      <li><a href="#leaderboards"><span class="toc-num">08</span><span>排行榜</span></a></li>
+    </ol>
+  </nav>
+  <div class="guide-main">
+    <header class="guide-head">
+      <a class="kicker" href="zh_hans/" lang="en" translate="no">Pixel Glitch</a>
+      <h1>手册</h1>
+      
+    </header>
+    <details class="guide-toc-mobile">
+      <summary>目录</summary>
+      <ol>
+      <li><a href="#howto"><span class="toc-num">01</span><span>指南</span></a></li>
+      <li><a href="#agents"><span class="toc-num">02</span><span>特工</span></a></li>
+      <li><a href="#elites"><span class="toc-num">03</span><span>精英</span></a></li>
+      <li><a href="#exploits"><span class="toc-num">04</span><span>漏洞</span></a></li>
+      <li><a href="#upgrades"><span class="toc-num">05</span><span>升级</span></a></li>
+      <li><a href="#source"><span class="toc-num">06</span><span>源码 &middot; 永久升级</span></a></li>
+      <li><a href="#achievements"><span class="toc-num">07</span><span>成就</span></a></li>
+      <li><a href="#leaderboards"><span class="toc-num">08</span><span>排行榜</span></a></li>
+      </ol>
+    </details>
+    <section class="guide-section" id="howto">
+      <div class="section-head"><span class="section-num">01</span><h2>指南</h2></div>
+      <div class="topic" id="topic-basics"><h3>数据包与 BIT</h3><p>在扇区内的空白处（例如天空或你打穿的洞）点击或按住，即可齐射漏洞数据包。点击实心建筑不会发射任何东西。</p><p>数据包会在建筑间弹跳，对击中的每个单元造成伤害。</p><p>被破坏的单元会变成字符，并溶解为本轮的货币 BIT。</p><p>永久数据包会自行持续弹跳，即使你只是旁观，城市也会逐渐崩塌。特工摧毁一个后，会有新的落下补上。</p><p>一层开始或层计时耗尽时，屏幕会被清空，你的永久数据包会逐个重新落下。</p></div>
+      <div class="topic" id="topic-bandwidth"><h3>带宽</h3><p>每次齐射都会消耗一格带宽充能，充能以顶栏中的橙色圆点显示。</p><p>充能会随时间恢复。充能耗尽后，点击不会发射任何东西，直到充能恢复。</p><p>“带宽”升级可增加充能数量并加快恢复速度。</p></div>
+      <div class="topic" id="topic-upgrades"><h3>升级</h3><p>在“升级”标签页中花费 BIT。每次购买都会提升该升级的等级和下次价格。</p><p>抵达更深的扇区后会出现新的升级。</p><p>本轮升级会在重启时重置。</p></div>
+      <div class="topic" id="topic-corruption"><h3>腐化与扇区</h3><p>腐化条显示你已摧毁当前扇区的多少。</p><p>将其推过金色标记即可突破该扇区，进入下一个扇区。</p><p>后面的扇区更大，由更坚固的材料构成，但会给予更多 BIT。</p></div>
+      <div class="topic" id="topic-combo"><h3>连击</h3><p>拥有“连击引擎”升级后，在短时间内连续摧毁大量单元，会为你的 BIT 收入叠加连击倍率。</p><p>破坏速度放缓时，倍率会逐渐消退。</p><p>提升“连击引擎”等级、“势能”被动以及部分技能树节点都能强化它。</p></div>
+      <div class="topic" id="topic-materials"><h3>材料与装甲</h3><p>建筑由不同材料构成。越坚固的材料需要越多次命中，但给予的 BIT 也越多。</p><p>装甲材料对弱小的数据包毫不在意：提升“载荷”伤害或购买“穿甲”即可突破。</p><p>护盾发生器会保护周围的建筑，因此请先摧毁发生器。</p><ul><li>装甲墙 · 极其坚固的障碍</li><li>镜面墙 · 无法摧毁，会反弹数据包</li><li>再生建筑 · 倒塌部分会恢复一次</li><li>护盾发生器 · 先摧毁发生器</li></ul></div>
+      <div class="topic" id="topic-agents"><h3>特工</h3><p>特工程序守卫着城市。有的修复被破坏的单元，有的追猎或拦截你的数据包。</p><p>用数据包击中特工即可将其摧毁，并获得 BIT 赏金。</p><p>每种新特工首次出现时，都会有横幅提示。</p><p>顶栏中的计数器显示当前活跃的特工数量。</p></div>
+      <div class="topic" id="topic-reboot"><h3>重启</h3><p>深入到足够深处后，即可在“源码”标签页中重启。</p><p>重启会结束本轮并让你回到第一层：BIT、本轮升级和被动将被重置，本轮收益将转化为源码。</p><p>源码、源码升级、碎片和技能树会保留。</p><p>本轮赚得越多，获得的源码就越多。</p></div>
+      <div class="topic" id="topic-viruses"><h3>特殊漏洞</h3><p>更深的扇区会在“升级”标签页中解锁特殊漏洞。</p><p>它们不会强化数据包，而是带来新的攻击方式：连锁反应、分裂数据包、炸弹、闪电等等。</p><p>将它们与数据包升级搭配使用，更快突破扇区。</p></div>
+      <div class="topic" id="topic-guardian"><h3>守护者</h3><p>突破一层的最后一个扇区会召唤该层的守护者，一个拥有独特技能的首领。</p><p>部分守护者会召唤护盾球：护盾球环绕守护者时，它不受伤害，因此要先摧毁护盾球。</p><p>每次命中只能削减守护者一小部分生命值，所以要持续向它倾泻数据包。</p><p>在层计时耗尽前击败守护者即可完成该层。每个守护者都会掉落碎片。</p></div>
+      <div class="topic" id="topic-layers"><h3>层</h3><p>每一层都是一座全新的程序生成城市，拥有各自的区域和色彩。</p><p>完成一层后，城市会融化，进入下一个更深的层。</p><p>更深的层会给予更多 BIT，但材料更坚固，特工也更强。</p><p>从第二层起，每一层都有时间限制。</p><p>在一轮中首次通关某层，可获得一次被动选择。</p></div>
+      <div class="topic" id="topic-deadline"><h3>层计时</h3><p>从第二层起，每一层都有时间限制。层名称下方的计时器显示剩余时间，时间不多时会变红。</p><p>在时间耗尽前击败该层的守护者。计时器在该层所有扇区中连续计时，且只在你游玩时运行。</p><p>如果时间耗尽，你会退回上一层并需要再次通关。你最多只会退到本轮最深层的上一层；在那里只需重新挑战。</p><p>超时不会让你失去 BIT、升级和被动。城市会重建，你的数据包会重新落下。</p><p>“源码”标签页中的“宽限期”、“借来的时间”被动以及技能树的“时钟”分支都能给你更多时间。</p></div>
+      <div class="topic" id="topic-passives"><h3>被动</h3><p>通关第一层后解锁被动。在一轮中每首次通关一层，可获得一次被动选择。</p><p>点击底部栏中的被动按钮，从三张卡牌中选择一张。选择机会会一直保留；游戏不会因此暂停。</p><p>卡牌分为普通、稀有和传说。大多数被动可以叠加；传说卡牌只会在深层出现。</p><p>被动持续到下一次重启。超时后再次通关某层不会获得新的选择。</p><p>源码升级“幸运抽取”和“选择洞察”可提升你的选择。</p></div>
+      <div class="topic" id="topic-skilltree"><h3>技能树与碎片</h3><p>特工有时会掉落紫色碎片，精英特工掉落得更频繁，而每个守护者必定会掉落一些。碎片是永久的：重启永远不会拿走它们。</p><p>深入到足够深处后，底部栏中会出现技能树按钮。</p><p>从核心开始，将碎片花在与你已拥有节点相连的节点上。六个分支分别强化伤害、BIT、数据包、特殊漏洞、猎杀特工和层计时。</p><p>外圈的基石效果强大，但带有以红色显示的代价。</p><p>重置可免费返还所有碎片。技能树在每次重启后都会保留。</p></div>
+      <div class="topic" id="topic-elites"><h3>精英特工</h3><p>更深的层会派出拥有额外技能的精英特工，例如装甲、再生、护盾或传送。</p><p>它们的名称会列出其技能。在它们抹除你的成果之前，集中火力消灭它们。</p></div>
+      <div class="topic" id="topic-source"><h3>源码</h3><p>源码可在“源码”标签页中购买永久升级，这些升级在每次重启后都会保留。</p><p>源码还会提升你的 BIT 收入。</p></div>
+      <div class="topic" id="topic-offline"><h3>离线收益</h3><p>游戏关闭期间，城市仍会持续泄漏 BIT。</p><p>离开一段时间后回来，部分收入正等着你领取。</p></div>
+      <div class="topic" id="topic-controls"><h3>操作</h3><p>在空白处单击或按住鼠标左键即可开火。</p><p>在城市上滚动鼠标滚轮可放大和缩小。完全缩小时可看到整个扇区。</p><p>放大时，按住鼠标滚轮并拖动可移动视角。</p><p>在提示框中有相应说明时，按住 Shift 可查看公式。</p><p>大多数面板和标签页也可以用键盘打开。再次按下同一个键即可关闭面板。</p><p>Esc 键关闭最上层的面板。</p><p>在文本框中输入时，快捷键不会生效。</p></div>
+    </section>
+    <section class="guide-section" id="agents">
+      <div class="section-head"><span class="section-num">02</span><h2>特工</h2></div>
+      <dl class="entries agents">
       <dt>哨兵</dt><dd>修补腐化，用光束抹除数据包</dd>
       <dt>猎手</dt><dd>追逐并吞噬你的数据包</dd>
       <dt>防火墙</dt><dd>在空地筑墙，阻挡注入</dd>
@@ -508,10 +132,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>无人机</dt><dd>由母舰放出、猎杀数据包的无人机</dd>
       <dt>护盾球</dt><dd>环绕守护者，护盾球存在时守护者不受伤害</dd>
     </dl>
-  </section>
-  <section id="elites">
-    <h2>精英</h2>
-    <dl class="entries agents">
+    </section>
+    <section class="guide-section" id="elites">
+      <div class="section-head"><span class="section-num">03</span><h2>精英</h2></div>
+      <dl class="entries agents">
       <dt>装甲</dt><dd>吸收65%伤害</dd>
       <dt>再生</dt><dd>自我修复</dd>
       <dt>分裂</dt><dd>死亡时一分为二</dd>
@@ -521,10 +145,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>易爆</dt><dd>死亡时炸毁附近数据包</dd>
       <dt>闪烁</dt><dd>瞬间移动</dd>
     </dl>
-  </section>
-  <section id="exploits">
-    <h2>漏洞</h2>
-    <dl class="entries ">
+    </section>
+    <section class="guide-section" id="exploits">
+      <div class="section-head"><span class="section-num">04</span><h2>漏洞</h2></div>
+      <dl class="entries ">
       <dt>数据包</dt><dd>你的基础漏洞数据包。它会无限弹跳，并破坏它击中的每个像素。</dd>
       <dt>注入</dt><dd>点击空白处发射一轮数据包。它们只能弹跳有限次数。</dd>
       <dt>后门</dt><dd>一个隐藏的发射器，会自动发射数据包。</dd>
@@ -538,10 +162,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>守护进程炮塔</dt><dd>架设在扇区顶部、向特工开火的炮塔。</dd>
       <dt>黑洞</dt><dd>撕开城市并吞噬周围像素的黑洞。</dd>
     </dl>
-  </section>
-  <section id="upgrades">
-    <h2>升级</h2>
-    <dl class="entries ">
+    </section>
+    <section class="guide-section" id="upgrades">
+      <div class="section-head"><span class="section-num">05</span><h2>升级</h2></div>
+      <dl class="entries ">
       <dt>数据包</dt><dd>永久弹跳漏洞数据包 +1</dd>
       <dt>带宽</dt><dd>注入充能 +2，回充速度 +30%</dd>
       <dt>注入</dt><dd>点击齐射 +1 数据包</dd>
@@ -568,10 +192,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>守护进程炮塔</dt><dd>炮塔 +1，自动射击特工</dd>
       <dt>黑洞</dt><dd>吸引数据包、吞噬建筑的奇点</dd>
     </dl>
-  </section>
-  <section id="source">
-    <h2>源码 &middot; 永久升级</h2>
-    <dl class="entries source">
+    </section>
+    <section class="guide-section" id="source">
+      <div class="section-head"><span class="section-num">06</span><h2>源码 &middot; 永久升级</h2></div>
+      <dl class="entries source">
       <dt>启动缓存</dt><dd>每局永久数据包 +2</dd>
       <dt>种子基金</dt><dd>重启后的初始BIT（150 · 600 · 2.4K…）</dd>
       <dt>时钟频率</dt><dd>数据包速度 +8%</dd>
@@ -584,10 +208,10 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <dt>幸运抽取</dt><dd>稀有被动几率 +15%，传说 +25%</dd>
       <dt>选择洞察</dt><dd>选择被动时显示 4 张卡牌</dd>
     </dl>
-  </section>
-  <section id="achievements">
-    <h2>成就</h2>
-    <div class="achievements">
+    </section>
+    <section class="guide-section" id="achievements">
+      <div class="section-head"><span class="section-num">07</span><h2>成就</h2></div>
+      <div class="achievements">
       <div class="achievement"><img src="assets/achievements/ACH_FIRST_BREACH.png" alt="" width="48" height="48" loading="lazy"><div><strong>初次入侵</strong><span>注入你的第一个漏洞。</span></div></div>
       <div class="achievement"><img src="assets/achievements/ACH_FIRST_SECTOR.png" alt="" width="48" height="48" loading="lazy"><div><strong>扇区沦陷</strong><span>清除你的第一个扇区。</span></div></div>
       <div class="achievement"><img src="assets/achievements/ACH_SECTORS_100.png" alt="" width="48" height="48" loading="lazy"><div><strong>城市衰败</strong><span>清除100个扇区。</span></div></div>
@@ -623,17 +247,18 @@ dl.entries dd { margin: 0; color: var(--text-dim); }
       <div class="achievement"><img src="assets/achievements/ACH_PLAY_1H.png" alt="" width="48" height="48" loading="lazy"><div><strong>已登录</strong><span>游玩1小时。</span></div></div>
       <div class="achievement"><img src="assets/achievements/ACH_PLAY_10H.png" alt="" width="48" height="48" loading="lazy"><div><strong>后台进程</strong><span>游玩10小时。</span></div></div>
     </div>
-  </section>
-  <section id="leaderboards">
-    <h2>排行榜</h2>
-    <ul class="boards"><li>通关时间</li><li>击败守护者</li><li>摧毁特工</li></ul>
-  </section>
-  <p class="sources" lang="en" dir="ltr">语言: <a href="player_guide_en.html" hreflang="en">English</a> <a href="player_guide_tr.html" hreflang="tr">Türkçe</a> <a href="player_guide_fr.html" hreflang="fr">Français</a> <a href="player_guide_it.html" hreflang="it">Italiano</a> <a href="player_guide_de.html" hreflang="de">Deutsch</a> <a href="player_guide_es.html" hreflang="es">Español</a> <a href="player_guide_es_la.html" hreflang="es-419">Español (Latinoamérica)</a> <a href="player_guide_pt.html" hreflang="pt-PT">Português</a> <a href="player_guide_pt_br.html" hreflang="pt-BR">Português (Brasil)</a> <a href="player_guide_nl.html" hreflang="nl">Nederlands</a> <a href="player_guide_da.html" hreflang="da">Dansk</a> <a href="player_guide_no.html" hreflang="nb">Norsk</a> <a href="player_guide_sv.html" hreflang="sv">Svenska</a> <a href="player_guide_fi.html" hreflang="fi">Suomi</a> <a href="player_guide_pl.html" hreflang="pl">Polski</a> <a href="player_guide_cs.html" hreflang="cs">Čeština</a> <a href="player_guide_hu.html" hreflang="hu">Magyar</a> <a href="player_guide_ro.html" hreflang="ro">Română</a> <a href="player_guide_bg.html" hreflang="bg">Български</a> <a href="player_guide_el.html" hreflang="el">Ελληνικά</a> <a href="player_guide_ru.html" hreflang="ru">Русский</a> <a href="player_guide_uk.html" hreflang="uk">Українська</a> <a href="player_guide_zh_hant.html" hreflang="zh-Hant">繁體中文</a> <a href="player_guide_ja.html" hreflang="ja">日本語</a> <a href="player_guide_ko.html" hreflang="ko">한국어</a> <a href="player_guide_th.html" hreflang="th">ไทย</a> <a href="player_guide_vi.html" hreflang="vi">Tiếng Việt</a> <a href="player_guide_id.html" hreflang="id">Bahasa Indonesia</a> <a href="player_guide_ms.html" hreflang="ms">Bahasa Melayu</a> <a href="player_guide_ar.html" hreflang="ar">العربية</a></p>
+    </section>
+    <section class="guide-section" id="leaderboards">
+      <div class="section-head"><span class="section-num">08</span><h2>排行榜</h2></div>
+      <ul class="boards"><li>通关时间</li><li>击败守护者</li><li>摧毁特工</li></ul>
+    </section>
+  </div>
+</div>
 </main>
 <div class="wrap">
   <footer class="site">
-    <span>&copy; 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> &middot; <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
-    <span><a href="privacy-policy.html">隐私政策</a> &middot; <a href="terms-of-service.html">服务条款</a></span>
+    <span>© 2026 <a href="https://tiny-depth-studio.github.io/">Tiny Depth Studio</a> · <a href="mailto:tinydepthstudio@gmail.com">tinydepthstudio@gmail.com</a></span>
+    <span><a href="privacy-policy.html" hreflang="en">隐私政策</a> · <a href="terms-of-service.html" hreflang="en">服务条款</a></span>
   </footer>
 </div>
 </body>
