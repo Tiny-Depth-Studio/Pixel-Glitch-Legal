@@ -30,17 +30,18 @@ following:</p>
 Fragments, the skill tree, statistics, codex discoveries and your settings. They are saved on your device and, if Steam Cloud is enabled
 for your account, synchronised through your Steam Cloud storage. We do not receive them.</li>
 <li><strong>Steam features.</strong> The game uses Steamworks for achievements, leaderboards, screenshots and
-cloud saves. Steam knows which Steam account is playing; the game itself does not send your Steam ID anywhere
-else.</li>
+cloud saves. Steam knows which Steam account is playing; the game itself sends your Steam ID only with feedback you
+choose to send (below).</li>
 <li><strong>Leaderboards.</strong> When you reach a leaderboard result (full clear time, guardians defeated,
 agents destroyed), the score is uploaded to Steam and shown to other players together with your Steam profile
 name and avatar, as Steam leaderboards always are.</li>
 <li><strong>Photos.</strong> Photo mode and the clean screenshot key save PNG images to the Pixel Glitch
 folder in your Pictures folder and add them to your Steam screenshot library. They stay on your device and in
 Steam unless you share them yourself.</li>
-<li><strong>Feedback you choose to send.</strong> The in-game feedback page copies your text and opens the
-game&rsquo;s Steam Community discussions, or your email app. Nothing is sent until you post or send it
-yourself; a Steam discussion post is public under your Steam profile name.</li>
+<li><strong>Feedback you choose to send.</strong> When you press Send on the in-game feedback page, your
+message, the game version, your Steam ID and one line about where you are in the game (current layer and
+sector, highest layer, play time, reboots, upgrades bought and game language) are submitted to a Google Form
+and stored in Google&rsquo;s systems. Nothing is sent until you press Send, and feedback is not public.</li>
 <li><strong>Play statistics, only if you agree.</strong> See section 04.</li>
 </ul>
 """),
@@ -48,7 +49,8 @@ yourself; a Steam discussion post is public under your Steam profile name.</li>
 <ul>
 <li><strong>To run the game</strong> &mdash; keeping your save, unlocking achievements and showing
 leaderboards. Legal basis: performance of our agreement with you.</li>
-<li><strong>To answer your feedback</strong> &mdash; reading what you post or send us. Legal basis: our
+<li><strong>To answer your feedback</strong> &mdash; reading and following up on what you send us from the
+feedback page. Legal basis: our
 legitimate interest in improving the game, and your choice to send it.</li>
 <li><strong>To improve the game</strong> &mdash; balancing difficulty, seeing where players get stuck and
 fixing errors, using play statistics. Legal basis: your consent.</li>
@@ -71,7 +73,8 @@ advertising and we do not sell it.</p>
     ("Service Providers", """
 <ul>
 <li><strong>Valve / Steam</strong> &mdash; distribution, payment, sign-in, achievements, leaderboards, cloud
-saves, screenshots and community discussions, under Valve&rsquo;s own privacy policy.</li>
+saves and screenshots, under Valve&rsquo;s own privacy policy.</li>
+<li><strong>Google</strong> &mdash; Google Forms receives the feedback you choose to send from the game.</li>
 <li><strong>GameAnalytics</strong> &mdash; play statistics and error reports, only if you have agreed.</li>
 </ul>
 <p>We do not share your data with anyone else, and we do not sell it.</p>
@@ -88,8 +91,8 @@ with Settings &rarr; Reset or by removing the game&rsquo;s save folder.</li>
 <li><strong>Leaderboard scores</strong> &mdash; kept by Steam for as long as the leaderboard exists. We remove a
 score on request.</li>
 <li><strong>Play statistics</strong> &mdash; retained by GameAnalytics under its own retention schedule.</li>
-<li><strong>Feedback</strong> &mdash; Steam discussion posts stay until you or a moderator delete them; emails
-are deleted once they are no longer needed, or on request.</li>
+<li><strong>Feedback</strong> &mdash; kept in Google Forms for as long as we need it to follow up, and deleted
+on request.</li>
 </ul>
 """),
     ("Your Rights", """
