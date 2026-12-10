@@ -26,7 +26,7 @@
 <main class="wrap narrow doc">
   <a class="kicker" href="index.html">&larr; Pixel Glitch</a>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: December 2026</p>
+  <p class="updated">Last updated: 10 December 2026</p>
   <p class="intro">This Privacy Policy explains what data Pixel Glitch handles, why, who processes it, and the choices you have. Pixel Glitch is a single-player game: we run no game servers, you never create an account with us, and the game sells nothing inside itself. If you play in the European Economic Area or the United Kingdom, this policy also describes your rights under the GDPR.</p>
   <section><h2><span class="num">01</span>Who We Are</h2><p>Pixel Glitch is developed and published by Tiny Depth Studio (&ldquo;we&rdquo;, &ldquo;us&rdquo;). For the data
 described here we act as the data controller. You can reach us at the address in section 11.</p></section>
@@ -36,9 +36,15 @@ following:</p>
 <li><strong>Game progress and settings.</strong> Layers and sectors reached, upgrades, passives, Source,
 Fragments, the skill tree, statistics, codex discoveries and your settings. They are saved on your device and, if Steam Cloud is enabled
 for your account, synchronised through your Steam Cloud storage. We do not receive them.</li>
+<li><strong>Other files on your device.</strong> Next to the save, the game keeps a backup copy of it, a record of
+how long each step of the last quit took (<code>quit_trace.txt</code>), and copies of saves that could not be read
+or that were made by a different version of the game (<code>corrupt_save_*</code>, <code>future_save_*</code>,
+<code>migration_save_*</code>), so that progress can be recovered. Only the save and its backup are synchronised
+through Steam Cloud; the other files stay on your device. If the last quit did not finish, its step timings are
+included in an error report, but only if you agree to share play statistics (section 04).</li>
 <li><strong>Steam features.</strong> The game uses Steamworks for achievements, leaderboards, screenshots and
 cloud saves. Steam knows which Steam account is playing; the game itself sends your Steam ID only with feedback you
-choose to send (below).</li>
+choose to send and, if you agree, with play statistics (below).</li>
 <li><strong>Leaderboards.</strong> When you reach a leaderboard result (full clear time, guardians defeated,
 agents destroyed), the score is uploaded to Steam and shown to other players together with your Steam profile
 name and avatar, as Steam leaderboards always are.</li>
@@ -47,7 +53,7 @@ folder in your Pictures folder and add them to your Steam screenshot library. Th
 Steam unless you share them yourself.</li>
 <li><strong>Feedback you choose to send.</strong> When you press Send on the in-game feedback page, your
 message, the game version, your Steam ID and one line about where you are in the game (current layer and
-sector, highest layer, play time, reboots, upgrades bought and game language) are submitted to a Google Form
+sector, highest layer, total play time, current session length, reboots, upgrades bought and game language) are submitted to a Google Form
 and stored in Google&rsquo;s systems. Nothing is sent until you press Send, and feedback is not public.</li>
 <li><strong>Play statistics, only if you agree.</strong> See section 04.</li>
 </ul></section>
@@ -57,18 +63,40 @@ leaderboards. Legal basis: performance of our agreement with you.</li>
 <li><strong>To answer your feedback</strong> &mdash; reading and following up on what you send us from the
 feedback page. Legal basis: our
 legitimate interest in improving the game, and your choice to send it.</li>
-<li><strong>To improve the game</strong> &mdash; balancing difficulty, seeing where players get stuck and
-fixing errors, using play statistics. Legal basis: your consent.</li>
+<li><strong>To improve the game</strong> &mdash; balancing difficulty, seeing where players get stuck,
+checking how the game runs on different hardware and fixing errors, using play statistics. Legal basis: your consent.</li>
 </ul></section>
-  <section><h2><span class="num">04</span>Play Statistics and Your Consent</h2><p>A few minutes into your first session the game asks whether you want to share anonymous play statistics.
+  <section><h2><span class="num">04</span>Play Statistics and Your Consent</h2><p>A few seconds after the game first starts, it asks whether you want to share play statistics.
 Nothing is sent until you answer yes: if you decline, no analytics service starts, the statistics held in
 memory while the question was open are discarded and nothing leaves your device.</p>
-<p>If you agree, the game sends statistics to <strong>GameAnalytics</strong> (Denmark):
-progress milestones (layers and sectors cleared, layers failed, guardians, reboots, achievements), upgrades
-bought, passive and skill tree choices, tutorial, guide and photo mode use, offline earnings, session length,
-language and settings changes, the game version, your device type and operating system, and error reports. The statistics are not
-linked to your Steam account. GameAnalytics processes the IP address your device uses to reach it in order to
-deliver the data.</p>
+<p>If you agree, the game sends statistics to <strong>GameAnalytics</strong> (Denmark):</p>
+<ul>
+<li><strong>Progress</strong> &mdash; layers and sectors started, cleared and failed, guardians, reboots,
+achievements, tutorial steps, features unlocked, and how long you spend at the same point without moving forward.</li>
+<li><strong>Choices and use</strong> &mdash; upgrades bought, passive and skill tree choices, offline earnings,
+the guide topics you read and the first time you open each screen.</li>
+<li><strong>Sessions</strong> &mdash; when each session starts and ends, its length, your total play time, what a
+session contained (for example BIT and Fragments earned and agents destroyed) and how long you stay idle without
+quitting.</li>
+<li><strong>Settings</strong> &mdash; the settings you play with and change, such as language, graphics quality,
+frame rate limit, display mode and the on/off options.</li>
+<li><strong>Player group</strong> &mdash; two broad labels attached to every statistic: a range for your number of
+reboots and a range for the highest layer you have reached.</li>
+<li><strong>Demo and feedback</strong> &mdash; in the demo, where and when it ends and how you answer the wishlist
+and feedback questions; and whether feedback you send reached us (never its text).</li>
+<li><strong>Device and performance</strong> &mdash; the game version, your device type and operating system, your
+hardware in broad classes (memory, graphics memory, graphics card maker, number of processor cores and screen
+resolution range), and how smoothly the game runs (frame rate and stutters).</li>
+<li><strong>Error reports</strong> &mdash; the place in the game&rsquo;s code where an error happened, the error
+message and the game scene, with your user folder name removed from file paths, and short codes for problems caused
+by your computer rather than the game (for example a missing audio device or a full disk).</li>
+</ul>
+<p>Because the game sells nothing inside itself, no purchase data is sent.</p>
+<p>Once you have agreed, the game gives GameAnalytics your Steam ID as your user ID (or, if Steam is not running,
+GameAnalytics uses a random ID of its own), so the statistics are linked to your Steam account and are not
+anonymous. If you agreed to an earlier version of the question, which did not link statistics to your Steam ID,
+the game asks again and sends nothing until you answer. GameAnalytics processes the IP address your device uses to
+reach it in order to deliver the data.</p>
 <p>You can change your mind at any time with Settings &rarr; Share play statistics. Turning it off stops
 anything further from being sent; it does not affect the rest of the game. We do not use this data for
 advertising and we do not sell it.</p></section>
@@ -84,7 +112,8 @@ that happens, transfers rely on the safeguards those providers put in place, suc
 Commission&rsquo;s standard contractual clauses.</p></section>
   <section><h2><span class="num">07</span>How Long Data Is Kept</h2><ul>
 <li><strong>Save data</strong> &mdash; stays on your device and in Steam Cloud until you delete it, for example
-with Settings &rarr; Reset or by removing the game&rsquo;s save folder.</li>
+with Settings &rarr; Reset or by removing the game&rsquo;s save folder. The game keeps only the newest few copies of
+unreadable or other-version saves, and deletes the quit record the next time it starts.</li>
 <li><strong>Leaderboard scores</strong> &mdash; kept by Steam for as long as the leaderboard exists. We remove a
 score on request.</li>
 <li><strong>Play statistics</strong> &mdash; retained by GameAnalytics under its own retention schedule.</li>
@@ -94,9 +123,8 @@ on request.</li>
   <section><h2><span class="num">08</span>Your Rights</h2><p>Depending on where you live, you may have the right to access the data we hold about you, to have it
 corrected or deleted, to restrict or object to its use, to receive a copy in a portable format, and to
 withdraw consent you have given.</p>
-<p>To exercise any of these, email us at the address in section 11. Because the statistics are anonymous, we
-may be unable to find data that belongs to you; we will tell you if that is the case. We will reply within 30
-days. If you are in the EEA or the UK and are unhappy with our reply, you may complain to your local data
+<p>To exercise any of these, email us at the address in section 11 and include your Steam ID so we can find
+the statistics and feedback linked to it. We will reply within 30 days. If you are in the EEA or the UK and are unhappy with our reply, you may complain to your local data
 protection authority.</p></section>
   <section><h2><span class="num">09</span>Children&rsquo;s Privacy</h2><p>The game is not directed at children under 13, or under the minimum age of digital consent in your country
 (up to 16 in parts of the European Economic Area). We do not knowingly collect data from children below that
