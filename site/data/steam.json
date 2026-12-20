@@ -1,0 +1,79 @@
+{
+  "app": {
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/9bce7a57d1dabdb89dc52eda446b3001f9b26360/capsule_231x87.jpg",
+    "developers": [
+      "Tiny Depth Studio"
+    ],
+    "genres": [
+      "Casual",
+      "Indie",
+      "Strategy"
+    ],
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/c363d3d5c62b04140821c2fe1cf8e2fbe2ef747a/header.jpg",
+    "id": 5792760,
+    "is_free": false,
+    "name": "Pixel Glitch",
+    "platforms": [
+      "windows"
+    ],
+    "release_date": "1 Mar 2027",
+    "short_description": "Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch the damage and hunt your packets. Upgrade your exploits, break each layer's guardian and dive 100 layers deep, then keep going into endless depth.",
+    "store_url": "https://store.steampowered.com/app/5792760/"
+  },
+  "news": [
+    {
+      "date": 1797578245,
+      "excerpt": "Hi everyone, Pixel Glitch now has its own page on Steam, and you can add it to your wishlist today. It comes out on March 1, 2027. What is Pixel Glitch? The simulation is perfect: a calm pixel city, every window lit…",
+      "feedlabel": "Community Announcements",
+      "gid": "1852363463735609",
+      "title": "Pixel Glitch is now on Steam: wishlist today",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463735609"
+    }
+  ],
+  "screenshots": [
+    {
+      "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/e7abb221543c21e3c8b863d000ac4b85a982258c/ss_e7abb221543c21e3c8b863d000ac4b85a982258c.1920x1080.jpg",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/e7abb221543c21e3c8b863d000ac4b85a982258c/ss_e7abb221543c21e3c8b863d000ac4b85a982258c.600x338.jpg"
+    },
+    {
+      "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/a94bfea5ec474adfd9854f49ea0bda44c14d4dac/ss_a94bfea5ec474adfd9854f49ea0bda44c14d4dac.1920x1080.jpg",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/a94bfea5ec474adfd9854f49ea0bda44c14d4dac/ss_a94bfea5ec474adfd9854f49ea0bda44c14d4dac.600x338.jpg"
+    },
+    {
+      "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/28301a9f320077903407ca6b1589cfe7cfb4bb6a/ss_28301a9f320077903407ca6b1589cfe7cfb4bb6a.1920x1080.jpg",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/28301a9f320077903407ca6b1589cfe7cfb4bb6a/ss_28301a9f320077903407ca6b1589cfe7cfb4bb6a.600x338.jpg"
+    },
+    {
+      "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/c7766b10cfacb356ef768a995bcb6a616faad263/ss_c7766b10cfacb356ef768a995bcb6a616faad263.1920x1080.jpg",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/c7766b10cfacb356ef768a995bcb6a616faad263/ss_c7766b10cfacb356ef768a995bcb6a616faad263.600x338.jpg"
+    },
+    {
+      "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/683b2d32155ec2acd43ef00bc39018b04712df59/ss_683b2d32155ec2acd43ef00bc39018b04712df59.1920x1080.jpg",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/683b2d32155ec2acd43ef00bc39018b04712df59/ss_683b2d32155ec2acd43ef00bc39018b04712df59.600x338.jpg"
+    },
+    {
+      "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/7ea392479810b2e6b8e66e60ff3398a2bd0426d0/ss_7ea392479810b2e6b8e66e60ff3398a2bd0426d0.1920x1080.jpg",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/7ea392479810b2e6b8e66e60ff3398a2bd0426d0/ss_7ea392479810b2e6b8e66e60ff3398a2bd0426d0.600x338.jpg"
+    },
+    {
+      "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/8ee74f51676dbf2aa46003536d4906ba1b5df3c3/ss_8ee74f51676dbf2aa46003536d4906ba1b5df3c3.1920x1080.jpg",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/8ee74f51676dbf2aa46003536d4906ba1b5df3c3/ss_8ee74f51676dbf2aa46003536d4906ba1b5df3c3.600x338.jpg"
+    },
+    {
+      "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/cd384250a1bf3567e05e0d82392cc3f82e87de0c/ss_cd384250a1bf3567e05e0d82392cc3f82e87de0c.1920x1080.jpg",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/cd384250a1bf3567e05e0d82392cc3f82e87de0c/ss_cd384250a1bf3567e05e0d82392cc3f82e87de0c.600x338.jpg"
+    },
+    {
+      "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/ef860121cbc80d8fffd2703eca8f718552afe6aa/ss_ef860121cbc80d8fffd2703eca8f718552afe6aa.1920x1080.jpg",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/ef860121cbc80d8fffd2703eca8f718552afe6aa/ss_ef860121cbc80d8fffd2703eca8f718552afe6aa.600x338.jpg"
+    },
+    {
+      "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/47e827e9ef0dd95170b2b2547bd283dee3b41a25/ss_47e827e9ef0dd95170b2b2547bd283dee3b41a25.1920x1080.jpg",
+      "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/47e827e9ef0dd95170b2b2547bd283dee3b41a25/ss_47e827e9ef0dd95170b2b2547bd283dee3b41a25.600x338.jpg"
+    }
+  ],
+  "trailer": {
+    "name": "Pixel Glitch Trailer",
+    "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257533776/22480ffc4975737df7e5e0fa0eaf7f41cdde24d5/movie_600x337.jpg"
+  }
+}

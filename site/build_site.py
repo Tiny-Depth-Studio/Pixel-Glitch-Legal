@@ -6,10 +6,14 @@ sentence from site/data/game.json, which site/extract.py pulls out of the game) 
 from site/data/store_text.json (the store page text, written by site/store_text.py) and site/data/i18n/. The privacy
 policy and terms (site/legal.py) are English only. Never hand-edit the HTML; the next build overwrites it.
 
-STORE_LIVE turns the "coming soon" buttons into store links once the Steam page of STEAM_APP_ID is public.
+site/data/steam.json (written by site/steam.py, committed) holds the store state: once it exists the buttons link to
+the store page, the release date and genres come from Steam, and the landing page shows the Steam announcements.
+Those are in English only, so the updates section shows on the English page. Without the file the buttons say
+"coming soon". The store art stays the copies in assets/.
 
-Run:  python site/build_site.py
+Run:  python site/steam.py && python site/build_site.py
 """
+import datetime
 import io
 import json
 import os
@@ -27,13 +31,26 @@ from i18n import esc
 
 GAME = "Pixel Glitch"
 STEAM_APP_ID = 5792760
-STORE_LIVE = False
+PLATFORMS = ["windows", "deck"]
 PAGE_CODE = {"es_419": "es_la"}
 EMAIL = game_site.EMAIL
 STUDIO = game_site.STUDIO
 SITE_URL = "https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/"
 SHOTS = ["01_spread_hud", "02_swarm_hud", "03_boss_hud", "04_exploits_hud", "05_swarm_zoom", "06_overrun_hud",
          "07_layer_32_hud", "08_layer_10_hud", "09_melt", "10_early_hud"]
+
+
+def load_steam():
+    """Store data and announcements from site/data/steam.json, or None before the store page is public."""
+    path = os.path.join(HERE, "data", "steam.json")
+    if not os.path.exists(path):
+        return None
+    return json.load(io.open(path, encoding="utf-8"))
+
+
+def coming_soon(release):
+    parsed = game_site.parse_release(release)
+    return not (parsed and parsed[0] == "day" and parsed[1] <= datetime.date.today())
 
 
 def page_code(code):
@@ -108,6 +125,11 @@ def main():
     guide_codes = [page_code(language["code"]) for language in data["languages"]]
     guide_site = i18n.Site(HERE, guide_codes)
     store = "https://store.steampowered.com/app/%d/" % STEAM_APP_ID
+    steam = load_steam()
+    app = steam["app"] if steam else {}
+    live = steam is not None
+    news = [{"title": item["title"], "summary": item["excerpt"], "date": item["date"], "url": item["url"]}
+            for item in sorted(steam["news"] if steam else [], key=lambda item: item["date"], reverse=True)]
     game = {
         "name": GAME,
         "slug": "pixel-glitch",
@@ -118,13 +140,13 @@ def main():
         "guide_codes": guide_codes,
         "store": {
             "url": store,
-            "live": STORE_LIVE,
-            "free": False,
-            "coming_soon": True,
-            "release": "",
-            "platforms": ["windows", "deck"],
-            "genres": [],
-            "discussions": "https://steamcommunity.com/app/%d/discussions/" % STEAM_APP_ID if STORE_LIVE else "",
+            "live": live,
+            "free": bool(app.get("is_free")),
+            "coming_soon": coming_soon(app.get("release_date")),
+            "release": app.get("release_date", ""),
+            "platforms": PLATFORMS,
+            "genres": app.get("genres", []),
+            "discussions": "https://steamcommunity.com/app/%d/discussions/" % STEAM_APP_ID if live else "",
         },
         "header": "assets/header.jpg",
         "hero": "assets/hero.jpg",
@@ -132,7 +154,8 @@ def main():
         "image_hosts": [],
         "chips": ["controller", "cloud"],
         "store_text": json.load(io.open(os.path.join(HERE, "data", "store_text.json"), encoding="utf-8"))["pixel-glitch"],
-        "news": {},
+        "news": {"en": news},
+        "news_hub": "https://steamcommunity.com/app/%d/allnews/" % STEAM_APP_ID,
         "media": [{"thumb": "assets/shots/%s_thumb.jpg" % name, "full": "assets/shots/%s.jpg" % name} for name in SHOTS],
     }
     game_site.build(game, style.CSS)
@@ -146,7 +169,8 @@ def main():
         i18n.write(ROOT, "player_guide_%s.html" % code, page)
     legal_page(game, "privacy-policy.html", "Privacy Policy", legal.PRIVACY_INTRO, legal.PRIVACY)
     legal_page(game, "terms-of-service.html", "Terms of Service", legal.TERMS_INTRO, legal.TERMS)
-    print("Pixel Glitch: %d landing pages, %d guides, privacy, terms, 404" % (len(codes), len(guide_codes)))
+    print("Pixel Glitch (%s, %d news): %d landing pages, %d guides, privacy, terms, 404"
+          % ("store" if live else "pre-launch", len(news), len(codes), len(guide_codes)))
 
 
 if __name__ == "__main__":

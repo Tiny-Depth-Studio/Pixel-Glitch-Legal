@@ -13,6 +13,7 @@ Every `.html` file and `assets/site.css` are **generated**; never hand-edit them
 ```bash
 python site/extract.py [../Pixel-Glitch-Game]   # game texts and content order -> site/data/game.json
 python site/store_text.py                       # store description + feature list per language (marketing repo)
+python site/steam.py                            # store state and Steam announcements -> site/data/steam.json
 python site/build_site.py                       # render every page and assets/site.css
 ```
 
@@ -23,7 +24,8 @@ python site/build_site.py                       # render every page and assets/s
 | `site/extract.py` | reads the game project's localization tables (through its `Tools/Localization/loclib.py`) and content catalogs (`Tools/Steam/steam_metadata.py`), writes `site/data/game.json`. |
 | `site/data/game.json` | **generated, committed.** Guide topic order, agents, elite skills, exploits, run and Source upgrades, achievements, leaderboards, and every text in all 31 languages. Committed so a build needs no game checkout. |
 | `site/store_text.py` | reads the store page text per language from `../Tiny-Depth-Studio-Marketing/PixelGlitch/StoreText/` into `site/data/store_text.json` (**generated, committed**): the landing page's description and feature list. |
-| `site/build_site.py` | gathers Pixel Glitch's data and renders every page through `site/game_site.py`: the landing pages, `player_guide_<code>.html` (codes as in the game except Latin American Spanish, `es_la` on every studio site, `PAGE_CODE`), `privacy-policy.html`, `terms-of-service.html`, `404.html`. `STORE_LIVE` switches the Steam buttons from "coming soon" to the store page. |
+| `site/steam.py` | fetches the store data (release date, genres, store state) and the Steam announcements for app 5792760 into `site/data/steam.json` (**generated, committed**, so a build needs no network). Leaves the file alone if Steam stops answering for the app. |
+| `site/build_site.py` | gathers Pixel Glitch's data and renders every page through `site/game_site.py`: the landing pages, `player_guide_<code>.html` (codes as in the game except Latin American Spanish, `es_la` on every studio site, `PAGE_CODE`), `privacy-policy.html`, `terms-of-service.html`, `404.html`. With `site/data/steam.json` the Steam buttons link to the store page and the English landing page shows the latest announcements (Steam has them in English only); without it they say "coming soon". |
 | `site/game_site.py` | the page layout of every Tiny Depth Studio game site. The same file in all three `<Game>-Legal` repositories: change it in all three together. |
 | `site/i18n.py`, `site/data/i18n/common.json` | languages, dates and the page text every studio site shares, in every language; the same files in all four site repositories. A build fails when a language misses a key, so no page mixes two languages. |
 | `site/legal.py` | Privacy Policy and Terms of Service sections and their date. |
@@ -42,7 +44,9 @@ python site/build_site.py                       # render every page and assets/s
 
 ## How it stays current
 
-No scheduled workflow yet: the store page is not public, so there is no Steam data to fetch. After a change to the
-game's texts, `site/legal.py` or the stylesheets, run the two commands above and push. Once the store page is public,
-this site gets `site/steam.py` and `.github/workflows/steam-refresh.yml` like `Button-Islands-Legal`, and the store art
-in `assets/` gives way to Steam's CDN. Dependabot (`.github/dependabot.yml`) keeps the workflow actions current from then on.
+`.github/workflows/steam-refresh.yml` runs twice a day (and on every push that touches `site/`): it runs
+`site/steam.py` and `site/build_site.py` and commits the pages and `site/data/steam.json` when anything changed, so a
+new Steam announcement reaches the landing page by itself. After a change to the game's texts, `site/legal.py` or the
+stylesheets, run the build commands above and push. The store art stays the copies in `assets/`, unlike
+`Button-Islands-Legal` and `Clicker-Ore-Legal`, which load it from Steam's CDN. Dependabot (`.github/dependabot.yml`)
+keeps the workflow actions current.
