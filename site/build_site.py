@@ -8,8 +8,8 @@ policy and terms (site/legal.py) are English only. Never hand-edit the HTML; the
 
 site/data/steam.json (written by site/steam.py, committed) holds the store state: once it exists the buttons link to
 the store page, the release date and genres come from Steam, and the landing page shows the Steam announcements.
-Those are in English only, so the updates section shows on the English page. Without the file the buttons say
-"coming soon". The store art stays the copies in assets/.
+Steam has those in English only; every language's landing page shows them as they are, under its own headings.
+Without the file the buttons say "coming soon". The store art stays the copies in assets/.
 
 Run:  python site/steam.py && python site/build_site.py
 """
@@ -154,7 +154,7 @@ def main():
         "image_hosts": [],
         "chips": ["controller", "cloud"],
         "store_text": json.load(io.open(os.path.join(HERE, "data", "store_text.json"), encoding="utf-8"))["pixel-glitch"],
-        "news": {"en": news},
+        "news": {code: news for code in codes},
         "news_hub": "https://steamcommunity.com/app/%d/allnews/" % STEAM_APP_ID,
         "media": [{"thumb": "assets/shots/%s_thumb.jpg" % name, "full": "assets/shots/%s.jpg" % name} for name in SHOTS],
     }
