@@ -128,7 +128,7 @@ def main():
     steam = load_steam()
     app = steam["app"] if steam else {}
     live = steam is not None
-    news = [{"title": item["title"], "summary": item["excerpt"], "date": item["date"], "url": item["url"]}
+    news = [{"title": item["title"], "summary": item["excerpt"], "date": item["date"], "url": item["url"], "lang": "en"}
             for item in sorted(steam["news"] if steam else [], key=lambda item: item["date"], reverse=True)]
     game = {
         "name": GAME,
