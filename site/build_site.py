@@ -6,10 +6,10 @@ sentence from site/data/game.json, which site/extract.py pulls out of the game) 
 from site/data/store_text.json (the store page text, written by site/store_text.py) and site/data/i18n/. The privacy
 policy and terms (site/legal.py) are English only. Never hand-edit the HTML; the next build overwrites it.
 
-site/data/steam.json (written by site/steam.py, committed) holds the store state: once it exists the buttons link to
-the store page, the release date and genres come from Steam, and the landing page shows the Steam announcements.
-Steam has those in English only; every language's landing page shows them as they are, under its own headings.
-Without the file the buttons say "coming soon". The store art stays the copies in assets/.
+site/data/steam.json (written by site/steam.py, committed) holds what comes from Steam: the release date and genres,
+the store art (header, screenshots, trailer still; the images stay on Steam's CDN) and the announcements. Steam has
+the announcements in English only; every language's landing page shows them as they are, under its own headings.
+The hero background (assets/hero.jpg) is the site's own and stays here.
 
 Run:  python site/steam.py && python site/build_site.py
 """
@@ -36,16 +36,29 @@ PAGE_CODE = {"es_419": "es_la"}
 EMAIL = game_site.EMAIL
 STUDIO = game_site.STUDIO
 SITE_URL = "https://tiny-depth-studio.github.io/Pixel-Glitch-Legal/"
-SHOTS = ["01_spread_hud", "02_swarm_hud", "03_boss_hud", "04_exploits_hud", "05_swarm_zoom", "06_overrun_hud",
-         "07_layer_32_hud", "08_layer_10_hud", "09_melt", "10_early_hud"]
+STEAM_IMAGE_HOSTS = [
+    "https://shared.akamai.steamstatic.com",
+    "https://cdn.akamai.steamstatic.com",
+    "https://shared.fastly.steamstatic.com",
+    "https://shared.cloudflare.steamstatic.com",
+]
 
 
 def load_steam():
-    """Store data and announcements from site/data/steam.json, or None before the store page is public."""
+    """Store data, store art and announcements from site/data/steam.json."""
     path = os.path.join(HERE, "data", "steam.json")
     if not os.path.exists(path):
-        return None
+        raise SystemExit("site/data/steam.json is missing: run python site/steam.py first")
     return json.load(io.open(path, encoding="utf-8"))
+
+
+def media(steam):
+    """The trailer (its still, linking to the store page where it plays) and the screenshots, in the store's order."""
+    tiles = []
+    if steam.get("trailer"):
+        tiles.append({"thumb": steam["trailer"]["thumb"], "full": steam["app"]["store_url"], "trailer": True})
+    tiles += [{"thumb": shot["thumb"], "full": shot["full"]} for shot in steam.get("screenshots", [])]
+    return tiles
 
 
 def coming_soon(release):
@@ -126,10 +139,11 @@ def main():
     guide_site = i18n.Site(HERE, guide_codes)
     store = "https://store.steampowered.com/app/%d/" % STEAM_APP_ID
     steam = load_steam()
-    app = steam["app"] if steam else {}
-    live = steam is not None
+    app = steam["app"]
+    if not app.get("header_image"):
+        raise SystemExit("site/data/steam.json has no header image")
     news = [{"title": item["title"], "summary": item["excerpt"], "date": item["date"], "url": item["url"], "lang": "en"}
-            for item in sorted(steam["news"] if steam else [], key=lambda item: item["date"], reverse=True)]
+            for item in sorted(steam["news"], key=lambda item: item["date"], reverse=True)]
     game = {
         "name": GAME,
         "slug": "pixel-glitch",
@@ -140,23 +154,23 @@ def main():
         "guide_codes": guide_codes,
         "store": {
             "url": store,
-            "live": live,
+            "live": True,
             "free": bool(app.get("is_free")),
             "coming_soon": coming_soon(app.get("release_date")),
             "release": app.get("release_date", ""),
             "platforms": PLATFORMS,
             "genres": app.get("genres", []),
-            "discussions": "https://steamcommunity.com/app/%d/discussions/" % STEAM_APP_ID if live else "",
+            "discussions": "https://steamcommunity.com/app/%d/discussions/" % STEAM_APP_ID,
         },
-        "header": "assets/header.jpg",
+        "header": app["header_image"],
         "hero": "assets/hero.jpg",
         "favicon": "assets/favicon.png",
-        "image_hosts": [],
+        "image_hosts": STEAM_IMAGE_HOSTS,
         "chips": ["controller", "cloud"],
         "store_text": json.load(io.open(os.path.join(HERE, "data", "store_text.json"), encoding="utf-8"))["pixel-glitch"],
         "news": {code: news for code in codes},
         "news_hub": "https://steamcommunity.com/app/%d/allnews/" % STEAM_APP_ID,
-        "media": [{"thumb": "assets/shots/%s_thumb.jpg" % name, "full": "assets/shots/%s.jpg" % name} for name in SHOTS],
+        "media": media(steam),
     }
     game_site.build(game, style.CSS)
     for language in data["languages"]:
@@ -169,8 +183,8 @@ def main():
         i18n.write(ROOT, "player_guide_%s.html" % code, page)
     legal_page(game, "privacy-policy.html", "Privacy Policy", legal.PRIVACY_INTRO, legal.PRIVACY)
     legal_page(game, "terms-of-service.html", "Terms of Service", legal.TERMS_INTRO, legal.TERMS)
-    print("Pixel Glitch (%s, %d news): %d landing pages, %d guides, privacy, terms, 404"
-          % ("store" if live else "pre-launch", len(news), len(codes), len(guide_codes)))
+    print("Pixel Glitch (%d news, %d media): %d landing pages, %d guides, privacy, terms, 404"
+          % (len(news), len(game["media"]), len(codes), len(guide_codes)))
 
 
 if __name__ == "__main__":
